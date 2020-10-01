@@ -1,0 +1,1 @@
+This is a placeholder for a decision about the layout of the cmcs eregs implementation

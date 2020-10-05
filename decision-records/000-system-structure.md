@@ -26,7 +26,7 @@ eRegs will be deployed under the MACPRO umbrella. This means that certain aws re
 
 **Amazon Aurora**: Will store the parsed regulations and context information that is managed by regulations-core
 
-![system structure](system-structure/cmcs-eRegs-infra.svg)
+![system structure](system-structure/cmcs-eRegs-infra.png)
 
 
 

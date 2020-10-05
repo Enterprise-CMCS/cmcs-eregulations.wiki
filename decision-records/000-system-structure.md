@@ -12,7 +12,7 @@ eRegs will be deployed under the MACPRO umbrella. This means that certain aws re
 
 **API Gateway**: Will route browser requests to the regulations-site lambda.
 
-**AWS Lambda**: Will run the [regulations-site]() system. It will communicate with the regulations-core API Gateway for data.
+**AWS Lambda**: Will run the [regulations-site](https://github.com/eregs/regulations-site) system. It will communicate with the regulations-core API Gateway for data.
 
 **Amazon cloudfront**: Will serve the assets for the regulations-site web pages. (css, js)
 
@@ -22,7 +22,7 @@ eRegs will be deployed under the MACPRO umbrella. This means that certain aws re
 
 **API Gateway**: Will route requests to the regulations-core lambda.
 
-**AWS Lambda**: Will run the [regulations-core]() system.
+**AWS Lambda**: Will run the [regulations-core](https://github.com/eregs/regulations-core) system.
 
 **Amazon Aurora**: Will store the parsed regulations and context information that is managed by regulations-core
 

@@ -34,8 +34,8 @@ functions:
 
 custom:
   wsgi:
-    core: wsgi.application
-    site: wsgi.application
+    core: wsgi_site.application
+    site: wsgi_core.application
 ```
 - [ ] TODO: we need to show that we can do this with the existing programs.
 

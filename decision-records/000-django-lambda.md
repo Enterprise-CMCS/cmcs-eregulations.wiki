@@ -9,6 +9,7 @@ AWS Lambda is being encouraged as the runtime for eRegs. Being a Django project,
 ## Decision
 
 https://www.serverless.com/blog/django-serverless-framework-a-match-made-in-heaven
+https://medium.com/@matias.forbord/starting-serverless-with-django-1b3dda1fb6a
 
 ```
 service: example

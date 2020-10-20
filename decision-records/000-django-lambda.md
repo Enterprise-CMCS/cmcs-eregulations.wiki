@@ -12,31 +12,35 @@ https://www.serverless.com/blog/django-serverless-framework-a-match-made-in-heav
 https://medium.com/@matias.forbord/starting-serverless-with-django-1b3dda1fb6a
 
 ```
-service: example
+service: cmcs-eregs
 
 provider:
   name: aws
   runtime: python3.6
 
-plugins:
-  - serverless-wsgi
-
 functions:
-  core:
-    handler: wsgi_handler.handler
+  reg_core:
+    environment: ${self:custom}
+    handler: handler.reg_core
+    package:
+      include:
+        - /app/src/handler.py
     events:
       - http: ANY /
       - http: ANY {proxy+}
-  site:
-    handler: wsgi_handler.handler
+  reg_site:
+    environment: ${self:custom}
+    handler: handler.reg_site
+    package:
+      include:
+        - /app/src/regulations/handler.py
     events:
       - http: ANY /
       - http: ANY {proxy+}
 
-custom:
-  wsgi:
-    core: wsgi_site.application
-    site: wsgi_core.application
+plugins:
+  - serverless-python-requirements
+  - serverless-wsgi
 ```
 - [ ] TODO: we need to show that we can do this with the existing programs.
 

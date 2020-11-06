@@ -48,7 +48,7 @@ There are a few link types used in regulations tools: internal links, external l
 ATF eRegs
 * Internal links are underlined in blue and open in the same tab.
 * External links are in blue text with an external link icon and open in a new tab.
-* Words with definitions *  are underlined in gray and open up in the right sidebar.
+* Words with definitions  are underlined in gray and open up in the right sidebar.
 
 FEC eRegs
 * Internal links are underlined in blue and open in the same tab.

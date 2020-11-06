@@ -3,25 +3,25 @@
 ## Key findings
 
 ### Overview
-eRegulations (eRegs) is an open-source web-based application built by the Consumer Financial Protection Bureau and 18F. The eRegs platform makes regulations easier for agencies, states, and individuals to find, read, and understand. CMCS has initiated a pilot project to adapt eRegs for the needs of CMCS and State Medicaid staff.
+eRegulations (eRegs) is an [open-source web-based application](https://docs.google.com/document/d/13lEJ8AQjSGKcZYNJex_LQ6J08hiuzGvFTjjnpxqtX6U/edit#) built by the [Consumer Financial Protection Bureau](http://consumerfinance.gov/) and [18F](https://18f.gsa.gov/). The eRegs platform makes regulations easier for agencies, states, and individuals to find, read, and understand. CMCS has initiated a pilot project to adapt eRegs for the needs of CMCS and State Medicaid staff.
 
 ### Process
-In order to gain a better understanding of what regulation tools people currently use, we performed a comparative review with a focus on navigability, supporting content, and search. We reviewed the following online tools:
+In order to gain a better understanding of what regulation tools people currently use, we performed a [comparative review](https://methods.18f.gov/decide/comparative-analysis/) with a focus on navigability, supporting content, and search. We reviewed the following online tools:
 
 Regulation tools owned by individual agencies 
-* CFPB interactive regulations 
-* ATF eRegs 
-* FEC eRegs
+* [CFPB interactive regulations](https://www.consumerfinance.gov/policy-compliance/rulemaking/regulations/) 
+* [ATF eRegs](https://atf-eregs.18f.gov/) 
+* [FEC eRegs](https://www.fec.gov/legal-resources/regulations/)
 
 The Government Printing Office
-* eCFR
-* Beta eCFR 
-* CFR online book
+* [eCFR](https://www.ecfr.gov/cgi-bin/ECFR?page=browse)
+* [Beta eCFR](https://ecfr.federalregister.gov/) 
+* [CFR online book](https://www.govinfo.gov/app/collection/cfr/2019/-)
 
 A third-party university
-* Legal Information Institute CFR
+* [Legal Information Institute CFR](https://www.law.cornell.edu/cfr/text)
 
-For a spreadsheet version of this review, please refer to the comparative review spreadsheet.
+For a spreadsheet version of this review, please refer to the [comparative review spreadsheet](https://drive.google.com/a/a1msolutions.com/open?id=1XOaH4ht6s1YvpmcdkIWnE6POk_8Y0QjKBE7YOENwv_M).
             
 # Key findings
 
@@ -29,13 +29,13 @@ For a spreadsheet version of this review, please refer to the comparative review
 
 ### Section headings and structure
 
-* Regulations have a particular structure and have numbers (sometimes as Roman numerals) and names that describe the subject area within the regulation. 
+* Regulations have a particular [structure](https://eregs.github.io/introduction/#structure) and have numbers (sometimes as Roman numerals) and names that describe the subject area within the regulation. 
 * eCFR has a mix of numbers and names everywhere. The navigation is structured by subchapter, but exposes (and emphasizes) parts as the main entry-point for browsing. Full-text displays of parts are the default.
   * The table of contents indicates where to go for CMS programs, but users would need to know the number of the correct part and that “Medical Assistance Programs” means Medicaid. 
 * Beta eCFR does the opposite and leaves out the numbers too often. Once a user selects Title 42, it brings them to chapters and subchapters, and then to parts. The structure is very much like an outline, but a user would need to know to click on the full name of a part (vs the part number) to get its full-text.
 * Agency-owned eRegs use a combination of section numbers and names, though the emphasis is on section numbers. Similar to beta eCFR, the navigation emphasis is by subchapter, not part, but instead of an outline format, the left sidebar is used for navigation.
 
-_**Areas to consider**_
+_**Areas to consider:**_
 * Aim for displaying the part & section numbers prominently for navigation, and ensure that numbers are prominent enough to support our target users’ information seeking needs. 
 * Show wherever possible the names as well for users who are less familiar with regulations, including plain language additions that further comprehension, such as showing the official names and supplemental information in different places.
   * For example, showing names next to numbers whenever possible, while putting plain language in the sidebars or reg part homepages.
@@ -67,7 +67,7 @@ Online reg book
 Cornell Law 
 * Section symbol cross-references link to a section within the site for navigation.   * Non-section symbol links go to a citation link maker.
 
-_**Areas to consider**_
+_**Areas to consider:**_
 * Differentiating between internal and external links needs further research around when it might be appropriate to link internally vs link externally to beta eCFR.
   * For example, one option to consider is linking internally within eRegs whenever we cover that reg part or section within eRegs & link to beta eCFR for parts we don't cover (like Title 45).
 
@@ -83,7 +83,7 @@ Beta eCFR uses the daily version of the regs, so it can only go back a few years
 
 CFPB offers current and past versions of regulations, but does not have the ability to pick a date or compare revisions between dates.
 
-_**Areas to consider**_
+_**Areas to consider:**_
 * Identify a set of specific realistic user needs for interacting with regulation changes over time.
 * Test whether the eRegs timeline and comparison feature is sufficient for our target users.
 
@@ -106,7 +106,7 @@ eCFR beta
 Cornell Law’s regulations tool 
 * There are linked definitions that appear in a popup with a source and an attempt to crowdsource feedback. Some definitions are missing (i.e., the popups are empty).
 
-_**Areas to consider**_
+_**Areas to consider:**_
 * Research user needs around definitions. 
 * Test the stock definition feature of eRegs to see if it is sufficient or whether a different handling of a glossary is needed (such as a site-wide glossary).
 
@@ -126,7 +126,7 @@ All but one of the regs tools we reviewed highlights a search query term on the 
 
 Only one regs tool was the opposite: the original eCFR does not highlight the search query term in the search results, but the search query term appears in red on the result.
 
-_**Areas to consider**_
+_**Areas to consider:**_
 * Highlight search query terms on Search Results as well as on the result. 
 
 ### Search aids
@@ -152,5 +152,5 @@ Online reg book
 Cornell Law
 * There is a persistent search box in the upper right corner, but there are no search aids for users.
 
-_**Areas to consider**_
+_**Areas to consider:**_
 * Research information needs to determine appropriate search aids, such as suggested search topics and help tips.

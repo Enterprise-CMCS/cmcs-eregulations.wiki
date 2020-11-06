@@ -143,7 +143,8 @@ CFPB
 * Search is available via a link on each subpart (or individual section), and takes the user to a separate page (vs a persistent search box in the sidebar or above the main content).
 eCFR
 * There is simple or advanced (proximity or Boolean) search. 
-  * Simple search to search the entire CFR, limited to one CFR title. * *  Proximity search adds the ability to search for words near/not near other words or followed by/not followed by other words within 2, 5, 10, 20, 30, or 50 words.
+  * Simple search to search the entire CFR, limited to one CFR title.
+   *  Proximity search adds the ability to search for words near/not near other words or followed by/not followed by other words within 2, 5, 10, 20, 30, or 50 words.
   * Boolean goes further: you can ask for up to three terms to be retrieved only when they appear within specific regions of the CFR.
 beta eCFR
 * Search is complex, and there is help content for it under the Reader's Aid guides.

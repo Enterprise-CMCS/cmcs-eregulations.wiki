@@ -46,23 +46,23 @@ _**Areas to consider:**_
 There are a few link types used in regulations tools: internal links, external links, and definition links. Definitions will be reviewed separately in the Supporting Content section.
 
 ATF eRegs
-* Internal links are underlined in blue and open in the same tab
- * External links are in blue text with an external link icon and open in a new tab
-* Words with definitions  are underlined in gray and open up in the right sidebar
+* Internal links are underlined in blue and open in the same tab.
+ * External links are in blue text with an external link icon and open in a new tab.
+* Words with definitions  are underlined in gray and open up in the right sidebar.
 
 FEC eRegs
-* Internal links are underlined in blue and open in the same tab
-* External links are underlined in gray with an external link icon and open in a new tab
-* Words with definitions *  are blue and open up in the right sidebar
+* Internal links are underlined in blue and open in the same tab.
+* External links are underlined in gray with an external link icon and open in a new tab.
+* Words with definitions *  are blue and open up in the right sidebar.
 
 CFPB interactive regulations
-* Internal links are in blue text; visited links change from blue to green
+* Internal links are in blue text; visited links change from blue to green.
 * There are no external links within the regulations, but there is a dedicated page that links to eCFR for CFPB-specific regulations
-eCFR 
+eCFR.
 * Links exist at the Title, Part, Subpart, and Section levels for navigation, but within the main content there doesn't seem to be linkage.
-beta eCFR 
+beta eCFR. 
 * There are no links out, so just one style of links, since the site contains all the regulations within itself.   If you hover over a subparagraph notation (for lack of a better word), you can click to copy the citation url.
-Online reg book 
+Online reg book. 
 * The only linking function is a share button for Facebook, Twitter, email, or copying the url.
 Cornell Law 
 * Section symbol cross-references link to a section within the site for navigation.   * Non-section symbol links go to a citation link maker.
@@ -133,12 +133,12 @@ _**Areas to consider:**_
 Most of the online regulations tools we reviewed have search aids for users. These aids come in a few different forms.  Aids can be found within close proximity to a search box, such as suggested search topics, a tooltip near a search box, or help text within the search box itself. More involved search aids come in the form of search tips or a guide found elsewhere on a regulation website.
 
 ATF eRegs
-* For every title, there is a home page of “quick links” for important topics as well as example topic searches below the search box.  *  
+* For every title, there is a home page of “quick links” for important topics as well as example topic searches below the search box.    
 * On the About page, there are search instructions (which could probably be linked to from the search sidebar tab).
 FEC
-* A keyword example is visible underneath the search box in the left sidebar
-* There is a “more info” tool tip for refining keywords above search box on results page
-* “More keyword options" link displays on the search results page and opens a modal with a kind of advanced search
+* A keyword example is visible underneath the search box in the left sidebar.
+* There is a “more info” tool tip for refining keywords above search box on results page.
+* “More keyword options" link displays on the search results page and opens a modal with a kind of advanced search.
 CFPB
 * Search is available via a link on each subpart (or individual section), and takes the user to a separate page (vs a persistent search box in the sidebar or above the main content).
 eCFR

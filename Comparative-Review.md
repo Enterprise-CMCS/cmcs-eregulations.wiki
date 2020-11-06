@@ -3,7 +3,7 @@
 ## Key findings
 
 ### Overview
-eRegulations (eRegs) is an [open-source web-based application](https://docs.google.com/document/d/13lEJ8AQjSGKcZYNJex_LQ6J08hiuzGvFTjjnpxqtX6U/edit#) built by the [Consumer Financial Protection Bureau](http://consumerfinance.gov/) and [18F](https://18f.gsa.gov/). The eRegs platform makes regulations easier for agencies, states, and individuals to find, read, and understand. CMCS has initiated a pilot project to adapt eRegs for the needs of CMCS and State Medicaid staff.
+eRegulations (eRegs) is an [open-source web-based application](https://eregs.github.io/contributing/) built by the [Consumer Financial Protection Bureau](http://consumerfinance.gov/) and [18F](https://18f.gsa.gov/). The eRegs platform makes regulations easier for agencies, states, and individuals to find, read, and understand. CMCS has initiated a pilot project to adapt eRegs for the needs of CMCS and State Medicaid staff.
 
 ### Process
 In order to gain a better understanding of what regulation tools people currently use, we performed a [comparative review](https://methods.18f.gov/decide/comparative-analysis/) with a focus on navigability, supporting content, and search. We reviewed the following online tools:

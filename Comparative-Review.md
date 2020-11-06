@@ -53,7 +53,7 @@ ATF eRegs
 FEC eRegs
 * Internal links are underlined in blue and open in the same tab.
 * External links are underlined in gray with an external link icon and open in a new tab.
-* Words with definitions *  are blue and open up in the right sidebar.
+* Words with definitions  are blue and open up in the right sidebar.
 
 CFPB interactive regulations
 * Internal links are in blue text; visited links change from blue to green.

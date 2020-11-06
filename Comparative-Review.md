@@ -75,7 +75,7 @@ _**Areas to consider:**_
 Users interact with online regulation tools to answer questions around effective dates or to compare changes between two versions. ATF, CFPB, and the beta eCFR offered some variations on how users can do this.
 ATF eRegs uses the annual edition of the regs, and can go back several years. It supports two ways of viewing regulations changes across time:
 * The timeline **Date Picker** allows users to find what revision was effective on a specific date. 
-* Compare any two revisions of the regulation by selecting a date and clicking **Show Differences**. A combination of colors and text treatments indicate a diff”: green italicized text for additions; gray strikethrough text for deletions.
+* Compare any two revisions of the regulation by selecting a date and clicking **Show Differences**. A combination of colors and text treatments indicate a "diff”: green italicized text for additions and gray strikethrough text for deletions.
 
 Beta eCFR uses the daily version of the regs, so it can only go back a few years. Similar to ATF, it supports two main ways of viewing regulations changes across time:
 * The **Change View** - a timeline date picker that allows users to find what a section looked like on a specific date, as well as any specific changes in the section (which can be many). 

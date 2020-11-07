@@ -95,14 +95,19 @@ It’s standard for regulations to have words defined within a definition sectio
 
 ATF eRegs
 * Within the regulations text, ATF eRegs has underlined definitions in gray for users to click and open up in a supporting content sidebar.
+
 FEC eRegs 
 * There is a site-wide glossary as well as gray underlined words that open to a definition in the sidebar, but they don’t appear to match (“meeting” is not defined in the site-wide glossary, but it does appear in the sidebar when selected in the section).
+
 CFPB interactive regulations
 * There are no definition aids other than the definitions within the text itself. 
+
 eCFR
 * There are no definition aids other than the definitions within the text itself. 
+
 eCFR beta 
 * There are no definition aids other than the definitions within the text itself. 
+
 Cornell Law’s regulations tool 
 * There are linked definitions that appear in a popup with a source and an attempt to crowdsource feedback. Some definitions are missing (i.e., the popups are empty).
 
@@ -135,21 +140,27 @@ Most of the online regulations tools we reviewed have search aids for users. The
 ATF eRegs
 * For every title, there is a home page of “quick links” for important topics as well as example topic searches below the search box.    
 * On the About page, there are search instructions (which could probably be linked to from the search sidebar tab).
+
 FEC
 * A keyword example is visible underneath the search box in the left sidebar.
 * There is a “more info” tool tip for refining keywords above search box on results page.
 * “More keyword options" link displays on the search results page and opens a modal with a kind of advanced search.
+
 CFPB
 * Search is available via a link on each subpart (or individual section), and takes the user to a separate page (vs a persistent search box in the sidebar or above the main content).
+
 eCFR
 * There is simple or advanced (proximity or Boolean) search. 
   * Simple search to search the entire CFR, limited to one CFR title.
    *  Proximity search adds the ability to search for words near/not near other words or followed by/not followed by other words within 2, 5, 10, 20, 30, or 50 words.
   * Boolean goes further: you can ask for up to three terms to be retrieved only when they appear within specific regions of the CFR.
-beta eCFR
+
+Beta eCFR
 * Search is complex, and there is help content for it under the Reader's Aid guides.
+
 Online reg book
 * There is a persistent search box in the upper right corner, and users can refine results with filters such as publish date, collection, and more. There is also advanced search for refining by date, collection, and allows for changing the scope from full-text to branch, category, citation, government author, series, SuDoc class number, and title.
+
 Cornell Law
 * There is a persistent search box in the upper right corner, but there are no search aids for users.
 

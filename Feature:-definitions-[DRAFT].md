@@ -22,7 +22,10 @@ Sometimes the reg says for a specific term “as defined by x (part, subpart, se
 
 # Feature hypothesis
 
-TBD
+* **We believe that**: giving people an indication that a term has an official definition within the reg (and what the definition is or how to find it)
+* **For**: most people reading regs, especially people who are less familiar with the piece that they're reading (whether they're learning to read regs in general, or whether they're not familiar with that specific piece)
+* **Will result in**: more confidence and more accurate interpretations
+* **We will know we are right when**: less experienced people can find the definitions + more experienced people consider the definitions accurate
 
 # Decisions
 

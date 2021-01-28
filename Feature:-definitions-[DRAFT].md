@@ -9,7 +9,7 @@ Out of scope: Lots of words in regs might be useful to explain/define that aren�
 # Resources informing this
 
 * Comparative review: [how other eRegs instances do definitions](Comparative-Review#definition-aids)
-* Subject matter context below
+* [Subject matter context](#subject-matter-context)
 * [Definitions tag on research quotes](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/tags/9d843838-59bf-47e0-aaf2-a913d4f7a0b3#v=ewAiAHEAIgA6ACIAIgB9AA) + [collected insight from research](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/insights/5f61ab83-654b-491e-b2fd-c2ef3463d745)
 
 # Problem statement
@@ -29,7 +29,7 @@ Sometimes the reg says for a specific term “as defined by x (part, subpart, se
 
 # Decisions
 
-* [Date] The way that eRegs does definitions (precise matching with denylisting specific terms) has too much risk of misleading definitions. We want to at minimum do allowlisting instead.
+* The way that eRegs does definitions (precise matching with denylisting specific terms) has too much risk of misleading definitions. We want to (at minimum) do allowlisting instead.
 
 # Subject matter context
 
@@ -44,3 +44,42 @@ It’s common for a word in the middle of a reg to have been defined in an earli
 For example, an experienced reader may print out the list of definitions to have at hand while reading a reg, similar to how they may print out a related reg to cross-reference while reading a reg. This is part of the complex (and often unwieldy) manual cross-referencing involved in reading a reg with existing tooling.
 
 You typically don’t read the definitions section as a whole - you reference it from other sections.
+
+## How regulations provide definitions
+
+### Chapters
+
+Some titles provide a mega-list of general definitions for a whole chapter (that contains many parts). This is general background knowledge / context for reading the rest of the parts.
+
+Examples:
+
+* Title 42 Chapter IV (“Centers for Medicare & Medicaid Services, Department of Health and Human Services”) starts with Part 400, which contains definitions for Chapter IV. There is no other content in that part. This includes section 400.200, which says “In this chapter, unless the context indicates otherwise” and provides a list of definitions. Interesting note: 400.202 and 400.203 have two different definitions for the same term ("services"), because they are context-specific definitions.
+
+### Parts
+
+Many regulation parts include a list of definitions for key terms at the beginning of the part. These lists provide specific interpretations of those words for the rest of the regulation part.
+
+Examples:
+
+* In Title 42 Part 435, Subpart A is “General Provisions and Definitions”, and section 435.4 is “Definitions and use of terms.” 
+* In Title 27 Part 447, Subpart B is “Definitions”, and section 447.11 is “Meaning of terms.”
+
+### Subparts
+
+Some regulation subparts include a list of definitions for that particular subpart.
+
+We haven’t seen any examples of these definitions being in conflict with definitions for the rest of the part -- they’re just more relevant to that particular subpart. 
+
+Two patterns we’ve seen: there’s a general list of definitions for the part near the beginning of the part (like 435), or there’s a more specific list of definitions within each subpart (like 433). We haven’t seen both in one part.
+
+Examples:
+
+* In Title 42 Part 433 Subpart B Section 433.52 (“General definitions”), it says “As used in this subpart” and provides definitions.
+
+### Sections
+
+Some regulation sections include a list of definitions for that particular section.
+
+Examples:
+
+* In Title 42 Part 435 Section 435.603, there is a list of definitions framed as “For purposes of this section”. These definitions are a critical part of this section because the precise definition and interpretation of MAGI determines eligibility for many groups of people. The word "child" has a specific definition in this section that does not necessarily apply to uses of the word "child" in other sections of this part. Note also that "Tax dependent" is defined as a cross-reference to the main definitions list for Part 435: “has the meaning provided in § 435.4 of this part.”

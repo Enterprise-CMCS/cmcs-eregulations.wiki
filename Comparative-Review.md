@@ -10,7 +10,7 @@ In order to gain a better understanding of what regulation tools people currentl
 
 Regulation tools owned by individual agencies 
 * [CFPB interactive regulations](https://www.consumerfinance.gov/policy-compliance/rulemaking/regulations/) 
-* [ATF eRegs](https://atf-eregs.18f.gov/) 
+* [ATF eRegs](https://regulations.atf.gov/) 
 * [FEC eRegs](https://www.fec.gov/legal-resources/regulations/)
 * [GSA Acquisition.gov](https://www.acquisition.gov/browse/index/far) - FAR (Federal Acquisition Regulation)
 

@@ -12,13 +12,14 @@ Regulation tools owned by individual agencies
 * [CFPB interactive regulations](https://www.consumerfinance.gov/policy-compliance/rulemaking/regulations/) 
 * [ATF eRegs](https://atf-eregs.18f.gov/) 
 * [FEC eRegs](https://www.fec.gov/legal-resources/regulations/)
+* [GSA Acquisition.gov](https://www.acquisition.gov/browse/index/far) - FAR (Federal Acquisition Regulation)
 
 The Government Printing Office
 * [eCFR](https://www.ecfr.gov/cgi-bin/ECFR?page=browse)
 * [Beta eCFR](https://ecfr.federalregister.gov/) 
 * [CFR online book](https://www.govinfo.gov/app/collection/cfr/2019/-)
 
-A third-party university
+A third-party nonprofit hosted by a university
 * [Legal Information Institute CFR](https://www.law.cornell.edu/cfr/text)
 
 For a spreadsheet version of this review, please refer to the [comparative review spreadsheet](https://drive.google.com/a/a1msolutions.com/open?id=1XOaH4ht6s1YvpmcdkIWnE6POk_8Y0QjKBE7YOENwv_M).
@@ -34,6 +35,7 @@ For a spreadsheet version of this review, please refer to the [comparative revie
   * The table of contents indicates where to go for CMS programs, but users would need to know the number of the correct part and that “Medical Assistance Programs” means Medicaid. 
 * Beta eCFR does the opposite and leaves out the numbers too often. Once a user selects Title 42, it brings them to chapters and subchapters, and then to parts. The structure is very much like an outline, but a user would need to know to click on the full name of a part (vs the part number) to get its full-text.
 * Agency-owned eRegs use a combination of section numbers and names, though the emphasis is on section numbers. Similar to beta eCFR, the navigation emphasis is by subchapter, not part, but instead of an outline format, the left sidebar is used for navigation.
+* Acquisition.gov displays both numbers and names, but it emphasizes part and section numbers for navigation in both the left sidebar and top navigation bar.
 
 _**Areas to consider:**_
 * Aim for displaying the part & section numbers prominently for navigation, and ensure that numbers are prominent enough to support our target users’ information seeking needs. 
@@ -67,6 +69,10 @@ Online reg book.
 Cornell Law 
 * Section symbol cross-references link to a section within the site for navigation.   * Non-section symbol links go to a citation link maker.
 
+Acquisition.gov
+* Internal links are underlined in blue and open in the same tab.
+* External links are in blue text with an external link icon and open in a new tab.
+
 _**Areas to consider:**_
 * Differentiating between internal and external links needs further research around when it might be appropriate to link internally vs link externally to beta eCFR.
   * For example, one option to consider is linking internally within eRegs whenever we cover that reg part or section within eRegs & link to beta eCFR for parts we don't cover (like Title 45).
@@ -82,6 +88,8 @@ Beta eCFR uses the daily version of the regs, so it can only go back a few years
 * The **Compare View** where users can choose two versions that display the changes between them. Removals of content are displayed as strike-through text with a red background and additions feature a green background. This feature is customizable, as users can change the dates to compare as well as how the changes are visually displayed.
 
 CFPB offers current and past versions of regulations, but does not have the ability to pick a date or compare revisions between dates.
+
+Acquisition.gov offers its full navigation interface only for the current version of the regulations. It offers downloadable files for past versions under an "Archives" link in the header.
 
 _**Areas to consider:**_
 * Identify a set of specific realistic user needs for interacting with regulation changes over time.
@@ -111,6 +119,9 @@ eCFR beta
 Cornell Law’s regulations tool 
 * There are linked definitions that appear in a popup with a source and an attempt to crowdsource feedback. Some definitions are missing (i.e., the popups are empty).
 
+Acquisition.gov
+* There are no definition aids other than the definitions within the text itself. 
+
 _**Areas to consider:**_
 * Research user needs around definitions. 
 * Test the stock definition feature of eRegs to see if it is sufficient or whether a different handling of a glossary is needed (such as a site-wide glossary).
@@ -123,7 +134,7 @@ _**Areas to consider**_
 
 ## Search
 
-Two search patterns we investigated are search query term  highlighting and search aids.
+Two search patterns we investigated are search query term highlighting and search aids.
 
 ### Search query terms
 
@@ -163,6 +174,10 @@ Online reg book
 
 Cornell Law
 * There is a persistent search box in the upper right corner, but there are no search aids for users.
+
+Acquisition.gov
+* There is a persistent search box in the upper right corner.
+* The search results page offers filtering of search results by part number, along with filtering by "Document Type" (subtopic, part, index, appendix, subchapter) and other search filters.
 
 _**Areas to consider:**_
 * Research information needs to determine appropriate search aids, such as suggested search topics and help tips.

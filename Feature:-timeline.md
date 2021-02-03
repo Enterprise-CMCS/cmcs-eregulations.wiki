@@ -9,7 +9,7 @@ This tooling overlaps with viewing effective-in-the-future versions and proposed
 # Resources informing this
 
 * Comparative review: [how other regulations tools present changes over time](Comparative-Review#changes-over-time)
-* [Timeline tag on research quotes](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/tags/a0a03267-4237-4914-a153-3fe6f1cb7ad4#v=ewAiAHEAIgA6ACIAIgB9AA)
+* ["Timeline" tag in our research repository](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/tags/a0a03267-4237-4914-a153-3fe6f1cb7ad4#v=ewAiAHEAIgA6ACIAIgB9AA)
 
 # Problem statement
 

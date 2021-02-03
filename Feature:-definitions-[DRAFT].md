@@ -9,7 +9,6 @@ Out of scope: Lots of words in regs might be useful to explain/define that arenâ
 # Resources informing this
 
 * Comparative review: [how other eRegs instances do definitions](Comparative-Review#definition-aids)
-* [Subject matter context](#subject-matter-context)
 * [Definitions tag on research quotes](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/tags/9d843838-59bf-47e0-aaf2-a913d4f7a0b3#v=ewAiAHEAIgA6ACIAIgB9AA) + [collected insight from research](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/insights/5f61ab83-654b-491e-b2fd-c2ef3463d745)
 
 # Problem statement

@@ -1,4 +1,6 @@
 ### Product direction
+* [[Feature: definitions]]
+* [[Feature: timeline]]
 ### Research
 * [[Comparative review]]
 ### Development

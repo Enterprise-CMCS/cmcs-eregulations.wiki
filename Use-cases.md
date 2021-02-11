@@ -48,7 +48,7 @@ Learn about a topic and view related information:
 * I arrive on an eRegs reg content page out of context, because something linked me to a specific page.
 * I can confirm by looking at the eRegs page that I am viewing the piece of reg that I expected to see.
 * I read some of the content and view several of the resources and links it offers me, including definitions and cross-references.
-* I also manually/visually cross-reference the eRegs content to another resource I’m also looking at.
+* I also cross-reference the eRegs content to another resource I’m also looking at.
 * I save some of the materials eRegs offers me as tabs, downloads, bookmarks, and copy-and-paste text, as notes and resources to review and use later.
 * I need to navigate from one section to another section in the same part, several times.
 * I also need to navigate to a section in a different part or title that eRegs does not contain.

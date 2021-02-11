@@ -1,4 +1,5 @@
 ### Product direction
+* [[Use cases]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]
 ### Research

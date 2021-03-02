@@ -3,7 +3,7 @@
 * [[Feature: definitions]]
 * [[Feature: timeline]]
 ### Research
-* [[Comparative review]]
+* [[Comparative analysis]]
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]

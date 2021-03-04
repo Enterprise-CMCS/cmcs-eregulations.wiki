@@ -42,13 +42,9 @@ This reflects the importance of these groups to our decision-making, not necessa
 
 | Priority  | Role/Characteristics | Goal per feature |
 |-----------|----------------------|------------------|
-| Primary   | People who have expert knowledge of policy and take part in drafting and interpreting it. In the regs at least a few times a week, maybe every day.
-Examples: State Officer Team Leads, Policy Group members such as CAHPG or DEHPG, some DSG Leadership, Technical Director who oversees staff who process state submissions
-This includes our team’s domain SME, who has served in related roles at CMCS. | 1-2              |
-| Secondary | People at CMCS or states who are in the regs on a regular basis (at a few times a month) as part of doing their work, but usually don’t own the policy. They have varying levels of expertise in policy.
-Examples: Some DSG leadership, state submission SPA + waiver + APD) adjudicators, Product Owners, State Officers, State representatives (IT developers, state policy analyst), Contractors | 2                |
-| Tertiary  | People who use regs but are not part of federal or state government.
-Journalist, Advocates, Attorneys, FFS Providers, MCOs, Non-profits | 0-1              |
+| Primary   | People who have expert knowledge of policy and take part in drafting and interpreting it. In the regs at least a few times a week, maybe every day. <br><br>This includes our team’s domain SME, who has served in related roles at CMCS. <br><br>Examples: State Officer Team Leads, Policy Group members such as CAHPG or DEHPG, some DSG Leadership, Technical Director who oversees staff who process state submissions. | 1-2 |
+| Secondary | People at CMCS or states who are in the regs on a regular basis (at a few times a month) as part of doing their work, but usually don’t own the policy. They have varying levels of expertise in policy. <br><br>Examples: Some DSG leadership, state submission SPA + waiver + APD) adjudicators, Product Owners, State Officers, State representatives (IT developers, state policy analyst), Contractors. | 2 |
+| Tertiary  | People who use regs but are not part of federal or state government. <br><br>Examples: Journalist, Advocates, Attorneys, FFS Providers, MCOs, Non-profits. | 0-1 |
 
 **Rationale**
 

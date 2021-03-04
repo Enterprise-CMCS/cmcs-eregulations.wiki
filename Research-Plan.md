@@ -1,4 +1,5 @@
-# Research Plan
+_Note for external readers: Some links are to internal documents that aren't publicly accessible._
+
 ## **Project Overview**
 
 ### **Summary**

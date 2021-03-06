@@ -55,7 +55,7 @@ Can we figure out what date something was changed, so we can have the drop-down 
 
 It’s probably the right tradeoff to show the accurate annual changes even though they’re less specific — they’re more accurate and easier as a first iteration (not trying to do the granular diffs).
 
-**Option #2**: Annual historical versions + available monthly-ish versions from eCFR for more recent versions.
+We can add in the available monthly-ish versions from eCFR for more recent versions.
 
 ### What do we display for the current/latest content?
 
@@ -67,8 +67,10 @@ It’s probably the right tradeoff to show the accurate annual changes even thou
 
 ## Outcome (decision)
 
-So far we're thinking Option #2 for historical info and Option #2 for current info.
+So far we're thinking Option #1 for historical info and Option #2 for current info.
 
 ## Consequences
 
-We would need to implement historical timeline in a different way than we tested.
+We would need to implement historical timeline in a somewhat different way than the prototypes we tested.
+
+We would need to figure out how to add explanations for readers for reading the historical timeline.

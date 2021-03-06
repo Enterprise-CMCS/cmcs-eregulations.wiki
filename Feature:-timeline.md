@@ -1,5 +1,3 @@
-DRAFT
-
 # Description
 
 Tools for viewing how a piece of regulation has changed over time, with a focus on past versions of a regulation (the history of the regulation) and the current effective version. This includes viewing the differences between versions.
@@ -36,10 +34,6 @@ I sometimes want to look at differences between two old versions, such as the ve
 I want to look at the differences between the current effective version from Feb 1 2020 and the proposed rule from Feb 1 2021. This is so that I can do an interpretive task, such as planning for changes I need to make to something.
 
 I rarely have a reason to compare an old version to a potential future version, such as looking at the differences between the version that became effective on Feb 1 2019 and the reg as it would be modified by the proposed rule from Feb 1 2021. This is because I'm usually looking at how proposed or future-effective requirements are different from the current requirements that I work with (I'm comparing future versions to the current effective version). If I compare an outdated version by mistake, I'll come up with the wrong interpretation.
-
-# Decisions
-
-* 
 
 # Subject matter context
 

@@ -23,12 +23,21 @@ Reg content that is available to us to use (in machine-read format):
 * The eRegs open source repositories have some code for rule-by-rule parsing of Federal Register notices. This can produce versions at a day-by-day level of granularity. It’s inherently unreliable because the rules in the Federal Register are written by people and made to be read by people. People are naturally inconsistent in how they write these, so the automated parser creates approximate but inaccurate results. To produce reasonably accurate versions, a person would need to check and fix every parsed rule. Not usable in production.
 * The GPO produces detailed meta information for rules (including dates published, names, etc)
 
+User research so far:
+
+* CMCS staff have a variety of uses for historical regs comparison.
+
 ### Tradeoffs
 
 Current understanding of tradeoffs between maintenance needs and user goals:
 
 * For the basic version of things, we want to prioritize automated relatively-low-maintenance regs content parsing, to enable eRegs to work reliably for core user needs even if it has a skeleton crew.
 * We can also plan for enhancements that would deliver even more value to readers and be higher-maintenance, but that's second.
+
+People's needs:
+
+* Policy owners likely need eRegs to prioritize accuracy and reliability, to reduce misinterpretations, even if it's less detailed.
+* In general, many CMCS readers are likely to find any form of history view helpful, because there's no reasonable way to do that with current tools. But they'd prefer as granular as possible.
 
 ### Other notes
 
@@ -52,10 +61,14 @@ It’s probably the right tradeoff to show the accurate annual changes even thou
 
 **Option #1**: The current official published version is 2019. 2020 will come out in a month. That’s the only official version.
 
-**Option #2**: Match eCFR’s recency and accuracy, by using eCFR data.
+**Option #2**: Match eCFR’s recency and accuracy, by using eCFR data. CMCS people are used to eCFR.
 
 ## Action items for moving forward
 
 ## Outcome (decision)
 
+So far we're thinking Option #2 for historical info and Option #2 for current info.
+
 ## Consequences
+
+We have to adjust our prototypes for historical timeline.

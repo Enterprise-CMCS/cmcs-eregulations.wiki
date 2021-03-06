@@ -2,7 +2,7 @@ _[DRAFT, working out the template]_
 
 | Thing | Info |
 |-|-|
-| Relevant features | [Timeline](Feature:-timeline) |
+| Relevant features | [Timeline](https://github.com/CMSgov/cmcs-eregulations/wiki/Feature%3A-timeline) |
 | Date started | 2021-03-05 |
 | Date finished |  |
 | Decision status | In progress |

@@ -2,7 +2,7 @@ _[DRAFT, working out the template]_
 
 | Thing | Info |
 |-|-|
-| Relevant features | Timeline |
+| Relevant features | [Timeline](Feature:-timeline) |
 | Date started | 2021-03-05 |
 | Date finished |  |
 | Decision status | In progress |
@@ -25,7 +25,7 @@ Reg content that is available to us to use (in machine-read format):
 
 User research so far:
 
-* CMCS staff have a variety of uses for historical regs comparison.
+* [To be filled out]
 
 ### Tradeoffs
 

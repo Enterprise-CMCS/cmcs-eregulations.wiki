@@ -71,4 +71,4 @@ So far we're thinking Option #2 for historical info and Option #2 for current in
 
 ## Consequences
 
-We have to adjust our prototypes for historical timeline.
+We would need to implement historical timeline in a different way than we tested.

@@ -5,7 +5,7 @@ _[DRAFT, working out the template]_
 | Relevant features | [Timeline](https://github.com/CMSgov/cmcs-eregulations/wiki/Feature%3A-timeline) |
 | Date started | 2021-03-05 |
 | Date finished |  |
-| Decision status | In progress |
+| Decision status | In progress. Context: This is somewhat of a later thing. It's ok to work with the as-is stuff for now, it's just not automatable. |
 | Summary of outcome |  |
 
 ## Background/context

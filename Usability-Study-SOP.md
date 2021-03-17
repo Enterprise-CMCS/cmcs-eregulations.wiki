@@ -4,8 +4,6 @@
 
 **Why are we doing this**: We want to increase shared understanding around the steps it takes to plan, organize, carry out, and analyze results from a usability test. This will bring clarity on who leads each task and when/where people can pitch in on subtasks. 
 
-# SOP Outline
-
 ## Recruit usability test participants* 
 * Determine timeframe for testing
 * Identify who to recruit and how to recruit them (based on our research plan and informed by our personas)

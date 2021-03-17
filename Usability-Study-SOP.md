@@ -14,9 +14,7 @@ We want to increase shared understanding around the steps it takes to plan, orga
 * Identify who to recruit and how to recruit them (based on our research plan and informed by our personas)
 * Create Calendly invite
 * Determine who will be emailing the invitation 
-* Any combo of Justin, Rebecca, Kaitlin; with occasional support from Swapna
-* Send recruitment emails with Calendly link
-* Calendly auto generates a Zoom link
+* Send recruitment emails with Calendly link (Calendly auto-generates a Zoom link)
 * Duplicate the appointment to the eRegs CSC Team calendar
 * Schedule debrief sessions for each test
 * Update respondent list
@@ -31,18 +29,17 @@ We want to increase shared understanding around the steps it takes to plan, orga
 * Schedule planning meeting with product/research/design team members
 * During planning meeting, identify goals and what aspects of the design(s) we can test
 * Determine appropriate type of study
-* Evaluation type
-* Formative (primarily) or summative
-* Moderation technique
-* Primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques)
-* Occasionally unmoderated asynchronous
-* Methodology
-* Qualitative/mixed method
+ * Evaluation type
+   * Formative (primarily) or summative
+ * Moderation technique
+  * Primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques)
+  * Occasionally unmoderated asynchronous
+ * Methodology
+  * Qualitative/mixed method
 
 ## Draft usability plan 
 * Write test goals and research questions based on what we want to learn and what we can test
-* Write script (scenarios & tasks)
-* open-ended, simple, and short
+* Write script (scenarios with open-ended, simple, and short tasks)
 * Share draft for feedback
 * Refine draft and/or design(s) as needed
 
@@ -58,9 +55,9 @@ We want to increase shared understanding around the steps it takes to plan, orga
 * Create Mural Board for team note-taking
 * Upload recordings to Dovetail and initiate transcription
 * Tag recordings
-* Names of everyone who speaks
-* Quotes from participants
-* Research observations
+ * Names of everyone who speaks
+ * Quotes from participants
+ * Research observations
 * Add additional data to Mural board as needed
 * Take debrief information and add to Mural board
 
@@ -73,8 +70,8 @@ We want to increase shared understanding around the steps it takes to plan, orga
 ## Analyze research 
 * Compile data from all sessions
 * Conduct affinity mapping (synthesis)
-* positive and negative themes, participant suggestions, usability issues, and/or bugs
+ * Positive and negative themes, participant suggestions, usability issues, and/or bugs
 * Tally metrics
-* Typically the task success rate
+ * Typically the [task success rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
 * Share key findings and recommendations
 * Make product/content/design/development decisions as a team

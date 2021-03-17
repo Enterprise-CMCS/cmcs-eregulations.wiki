@@ -51,9 +51,9 @@ We want to increase shared understanding around the steps it takes to plan, orga
 * Create Mural Board for team note-taking
 * Upload recordings to Dovetail and initiate transcription
 * Tag recordings
- * Names of everyone who speaks
- * Quotes from participants
- * Research observations
+  * Names of everyone who speaks
+  * Quotes from participants
+  * Research observations
 * Add additional data to Mural board as needed
 * Take debrief information and add to Mural board
 

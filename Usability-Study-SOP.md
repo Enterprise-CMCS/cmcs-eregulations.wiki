@@ -69,4 +69,5 @@
 * Share key findings and recommendations
 * Make product/content/design/development decisions as a team
 
-*Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.
+### *Note
+Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.

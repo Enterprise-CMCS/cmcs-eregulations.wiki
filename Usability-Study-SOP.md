@@ -1,11 +1,8 @@
-## What this is
-[Wikipedia defines SOPs](https://en.wikipedia.org/wiki/Standard_operating_procedure) as “a set of step-by-step instructions compiled by an organization to help workers carry out routine operations. SOPs aim to achieve efficiency, quality output and uniformity of performance, while reducing miscommunication and failure to comply with industry regulations.” 
+**What this is**:[Wikipedia defines SOPs](https://en.wikipedia.org/wiki/Standard_operating_procedure) as “a set of step-by-step instructions compiled by an organization to help workers carry out routine operations. SOPs aim to achieve efficiency, quality output and uniformity of performance, while reducing miscommunication and failure to comply with industry regulations.” 
 
-## Who this is for
-Anyone on the eRegs team who takes a part in organizing and participating in usability testing 
+**Who this is for**: Anyone on the eRegs team who takes a part in organizing and participating in usability testing 
 
-## Why are we doing this
-We want to increase shared understanding around the steps it takes to plan, organize, carry out, and analyze results from a usability test. This will bring clarity on who leads each task and when/where people can pitch in on subtasks. 
+**Why are we doing this**: We want to increase shared understanding around the steps it takes to plan, organize, carry out, and analyze results from a usability test. This will bring clarity on who leads each task and when/where people can pitch in on subtasks. 
 
 # SOP Outline
 

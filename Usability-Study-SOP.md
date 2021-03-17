@@ -70,8 +70,8 @@ We want to increase shared understanding around the steps it takes to plan, orga
 ## Analyze research 
 * Compile data from all sessions
 * Conduct affinity mapping (synthesis)
- * Positive and negative themes, participant suggestions, usability issues, and/or bugs
+  * Positive and negative themes, participant suggestions, usability issues, and/or bugs
 * Tally metrics
- * Typically the [task success rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
+  * Typically the [task success rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
 * Share key findings and recommendations
 * Make product/content/design/development decisions as a team

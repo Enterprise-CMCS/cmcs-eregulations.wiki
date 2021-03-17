@@ -1,4 +1,3 @@
-# Description
 ## What this is
 [Wikipedia defines SOPs](https://en.wikipedia.org/wiki/Standard_operating_procedure) as “a set of step-by-step instructions compiled by an organization to help workers carry out routine operations. SOPs aim to achieve efficiency, quality output and uniformity of performance, while reducing miscommunication and failure to comply with industry regulations.” 
 

@@ -4,7 +4,8 @@
 
 **Why are we doing this**: We want to increase shared understanding around the steps it takes to plan, organize, carry out, and analyze results from a usability test. This will bring clarity on who leads each task and when/where people can pitch in on subtasks. 
 
-## Recruit usability test participants* 
+## Standard operating procedure 
+### Recruit usability test participants* 
 * Determine timeframe for testing
 * Identify who to recruit and how to recruit them (based on our research plan and informed by our personas)
 * Create Calendly invite
@@ -17,7 +18,7 @@
 * Close Calendly session registration once desired number is reached
 * After each completed usability test, send a thank you email to the participant
 
-## Plan research test 
+### Plan research test 
 * Identify what feature (or features) we are testing
 * Create Mural board and populate areas for learning goals and scope of test
 * Schedule time for researchers to discuss the study
@@ -28,20 +29,20 @@
   * **Moderation technique**: primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques), occasionally unmoderated asynchronous
   * **Methodology**: qualitative/mixed method
 
-## Draft usability plan 
+### Draft usability plan 
 * Write test goals and research questions based on what we want to learn and what we can test
 * Write script (scenarios with open-ended, simple, and short tasks)
 * Share draft for feedback
 * Refine draft and/or design(s) as needed
 
-## Conduct dry-run session 
+### Conduct dry-run session 
 * Recruit an internal A1M or Fearless participant 
 * Schedule session
 * Facilitate dry-run
 * Debrief after session
 * Refine draft and/or design(s) as needed - coordinate with plan drafter
 
-## Collect and manage data 
+### Collect and manage data 
 * Create prep docs for each participant, including organizational/role context
 * Create Mural Board for team note-taking
 * Upload recordings to Dovetail and initiate transcription
@@ -52,7 +53,7 @@
 * Add additional data to Mural board as needed
 * Take debrief information and add to Mural board
 
-## Conduct usability sessions
+### Conduct usability sessions
 * Determine facilitator and note-taker
 * Share Mural board and prep doc in the Slack channel
 * Facilitate session
@@ -67,5 +68,5 @@
 * Share key findings and recommendations
 * Make product/content/design/development decisions as a team
 
-### *Note
+***Note**
 Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.

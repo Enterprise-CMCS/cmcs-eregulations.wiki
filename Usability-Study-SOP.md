@@ -29,13 +29,13 @@ We want to increase shared understanding around the steps it takes to plan, orga
 * Schedule planning meeting with product/research/design team members
 * During planning meeting, identify goals and what aspects of the design(s) we can test
 * Determine appropriate type of study
- * Evaluation type
-   * Formative (primarily) or summative
- * Moderation technique
-  * Primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques)
-  * Occasionally unmoderated asynchronous
- * Methodology
-  * Qualitative/mixed method
+  * Evaluation type
+     * Formative (primarily) or summative
+  * Moderation technique
+   * Primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques)
+   * Occasionally unmoderated asynchronous
+  * Methodology
+    * Qualitative/mixed method
 
 ## Draft usability plan 
 * Write test goals and research questions based on what we want to learn and what we can test

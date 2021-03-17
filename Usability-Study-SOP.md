@@ -6,7 +6,7 @@
 
 # SOP Outline
 
-## Recruit usability test participants 
+## Recruit usability test participants* 
 * Determine timeframe for testing
 * Identify who to recruit and how to recruit them (based on our research plan and informed by our personas)
 * Create Calendly invite
@@ -68,3 +68,5 @@
   * Typically the [task success rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
 * Share key findings and recommendations
 * Make product/content/design/development decisions as a team
+
+*Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.

@@ -55,7 +55,7 @@ In addition to feedback on the timeline, respondents offered a wide range of tho
 | See additional diffs | 0 | 4 | 0 |
 | Stop comparing | 4 | 0 | 0 |
 
-| **Top bar **| Success |Partial Success* | Failure |
+| **Top bar** | Success |Partial Success* | Failure |
 | ------------|---------|----------------- | -------- |
 | Find an earlier reg | 0 | 0 | 4 |
 | Compare two regs | 4 | 0 | 0 |
@@ -106,7 +106,7 @@ Consider making the functionality of _Viewing a reg_ distinct from _Comparing a 
 | Prototype | Success |Partial Success | Failure |
 | ------------|---------|----------------- | -------- |
 | Modal | 4 | 0 | 0 |
-| Top bar | 4 |  | 0 |
+| Top bar | 4 | 0 | 0 |
 
 While most participants found this function accidentally when trying to complete the first task, generally they understood the concept of comparing two regs in both prototypes. However, there was some confusion around what they were seeing once the comparison was loaded.
 

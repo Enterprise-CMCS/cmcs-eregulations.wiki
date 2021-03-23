@@ -2,4 +2,5 @@ As part of our research plan, we conduct [formative and summative usability stud
 
 # Rounds
 * [Timeline study findings](https://github.com/CMSgov/cmcs-eregulations/wiki/Timeline-findings)
+  * [Script](https://github.com/CMSgov/cmcs-eregulations/wiki/Timeline-findings) (Google doc)
 * Navigation study

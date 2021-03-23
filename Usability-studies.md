@@ -2,6 +2,6 @@ As part of our research plan, we conduct [formative and summative evaluations](h
 
 # Rounds
 * Timeline study 
-  * [Findings & recommendations](https://github.com/CMSgov/cmcs-eregulations/wiki/Timeline-findings)
+  * [Findings & recommendations](https://github.com/CMSgov/cmcs-eregulations/wiki/Timeline-findings-&-recommendations)
   * [Script](https://github.com/CMSgov/cmcs-eregulations/wiki/Timeline-findings) (Google doc)
 * Navigation study

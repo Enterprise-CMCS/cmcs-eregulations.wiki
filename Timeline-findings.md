@@ -1,4 +1,4 @@
-Decision summary based on 3/23/21 team discussion 
+### Decision summary based on 3/23/21 team discussion 
 
 * Move forward with the Top bar approach
   * Revisit an earlier wireframe version with two regs side-by side

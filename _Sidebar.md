@@ -8,7 +8,7 @@
 * [[Research plan]]
 * [[Comparative analysis]]
 * [[Usability studies]]
-* [[Usability study SOP]]
+  * [[Usability study SOP]]
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]

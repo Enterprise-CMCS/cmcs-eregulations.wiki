@@ -20,14 +20,20 @@ Other tools:
 * The most popular view on classic eCFR seems to be part, but you can also find yourself in subpart view or section view - people seem to be a little confused and puzzled when they end up there though.
 * Beta eCFR also offers a somewhat dizzying range of options for viewing (part, subpart, section) and ways of navigating around them.
 
+Content:
+
+* Some of the parts in Title 42 are a single topic (like 435 and 438), while others have different subject areas among the subparts (like 433).
+
 Research so far:
 
-* Our team's domain SME prefers subpart view
+* Our domain SME prefers part view for single-topic parts and subpart view for multi-subject parts.
 * Only one or two people in our research seemed to prefer section view (and those that preferred it didn't have access to subpart or part view)
 * A couple of domain SMEs preferred part view (subpart seemed too short!)
 * Many people in our research so far liked the idea of subpart view
 
-We are able to offer all three or any subset of the three.
+Technical details:
+
+* We are able to offer all three or any subset of the three.
 
 ### Tradeoffs
 
@@ -50,7 +56,7 @@ Options:
 * Yes, both subpart and part
 * Yes, all three (section, subpart, part)
 
-Result: Probably for now we'll try displaying all the options?
+Result: Probably for now we'll try displaying all the options.
 
 ## Consequences
 

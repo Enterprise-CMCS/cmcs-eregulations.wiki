@@ -39,7 +39,7 @@ Technical details:
 
 * Some supplemental content (subreg guidance) is pretty specific to one section, some is general for a subpart (it applies to all sections in the subpart).
 * Offering all view options may be confusing.
-* Section view is probably good for search engine optimization (SEO) - people often search for a citation that includes both part and section, so if a page focuses on a specific section, it may be more likely to rank highly on a search results page.
+* Section view is probably good for search engine optimization (SEO) - people often search Google for a citation that includes both part and section, so if a page focuses on a specific section, it may be more likely to rank highly on a search results page.
 
 ## Things we need to decide + options for them
 

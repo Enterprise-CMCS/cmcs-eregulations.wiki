@@ -54,4 +54,6 @@ Result: Probably for now we'll try displaying all the options?
 
 ## Consequences
 
-We need to display supplemental content in a way that makes sense for subparts. We may need to eventually figure out how to better display supplemental content that is very specific to a section.
+We need to display supplemental content in a way that makes sense for subparts. This can be a large amount of supplemental content!
+
+We may need to eventually figure out how to better display supplemental content that is very specific to a section.

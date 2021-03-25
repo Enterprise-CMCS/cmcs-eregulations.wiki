@@ -1,5 +1,3 @@
-_[DRAFT, working out the template]_
-
 | Thing | Info |
 |-|-|
 | Relevant features | Content |

@@ -4,6 +4,7 @@
 * [[Feature: timeline]]
 * [[Feature: navigation]]
 * [[Decision: Historical content]]
+* [[Decision: Default content view]]
 ### Research
 * [[Research plan]]
 * [[Comparative analysis]]

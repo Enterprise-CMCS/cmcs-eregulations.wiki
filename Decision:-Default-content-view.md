@@ -41,7 +41,7 @@ We are able to offer all three or any subset of the three.
 
 Options: Part, subpart, or section
 
-We want to do subpart because it seems to meet the needs of most people (and at least tolerable for domain SMEs who preferred the whole part).
+Result: We want to do subpart because it seems to meet the needs of most people (and at least tolerable for domain SMEs who preferred the whole part).
 
 ### Should we offer multiple ways of viewing?
 
@@ -49,6 +49,8 @@ Options:
 
 * Yes, both subpart and part
 * Yes, all three (section, subpart, part)
+
+Result: Probably for now we'll try displaying all the options?
 
 ## Consequences
 

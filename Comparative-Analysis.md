@@ -41,8 +41,8 @@ _**Areas to consider:**_
 * Aim for displaying the part & section numbers prominently for navigation, and ensure that numbers are prominent enough to support our target users’ information seeking needs. 
 * Show wherever possible the names as well for users who are less familiar with regulations, including plain language additions that further comprehension, such as showing the official names and supplemental information in different places.
   * For example, showing names next to numbers whenever possible, while putting plain language in the sidebars or reg part homepages.
-* Determine whether it’s better to break up content by subchapter/subpart (eRegs default) or whether it should be structured differently.
-* Consider linking out to beta eCFR for a full-text view of parts when and where appropriate, since eRegs is designed to present content chunked out by subpart.
+* Determine whether it’s better to break up content by section (eRegs default) or whether it should be structured differently.
+* Consider linking out to beta eCFR for a full-text view of parts when and where appropriate, since eRegs is designed to present content chunked out by section.
 
 ### Internal and external links
 There are a few link types used in regulations tools: internal links, external links, and definition links. Definitions will be reviewed separately in the Supporting Content section.

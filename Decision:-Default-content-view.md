@@ -37,7 +37,7 @@ Technical details:
 
 ### Tradeoffs
 
-* Some supplemental content (subreg guidance) is pretty specific to one section, some is general for a subpart (it applies to all sections in the subpart).
+* Some supplemental content (subreg guidance) is pretty specific to one section, but often it's general for a subpart (it applies to all sections in the subpart).
 * Offering all view options may be confusing.
 * Section view is probably good for search engine optimization (SEO) - people often search Google for a citation that includes both part and section, so if a page focuses on a specific section, it may be more likely to rank highly on a search results page.
 
@@ -47,7 +47,7 @@ Technical details:
 
 Options: Part, subpart, or section
 
-Result: We want to do subpart because it seems to meet the needs of most people (and at least tolerable for domain SMEs who preferred the whole part).
+Result: We want to do subpart because it seems to meet the needs of most people (and at least tolerable for domain SMEs who preferred the whole part). It also enables more sensible display of supplemental content than either section view (often too specific) or part view (too broad).
 
 ### Should we offer multiple ways of viewing?
 

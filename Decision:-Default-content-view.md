@@ -16,7 +16,7 @@ What should be the default level of content when reading regs? (Part, subpart, o
 
 Other tools:
 
-* Section view is the default for classic eRegs (like ATF eRegs) and Cornell LII.
+* Section view is the only choice within classic eRegs (like ATF eRegs) and Cornell LII.
 * The most popular view on classic eCFR seems to be part, but you can also find yourself in subpart view or section view - people seem to be a little confused and puzzled when they end up there though.
 * Beta eCFR also offers a somewhat dizzying range of options for viewing (part, subpart, section) and ways of navigating around them.
 

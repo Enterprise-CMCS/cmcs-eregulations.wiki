@@ -59,7 +59,7 @@
 * Facilitate session
 * Debrief after session
 
-## Analyze research 
+### Analyze research 
 * Compile data from all sessions
 * Conduct affinity mapping (synthesis)
   * Positive and negative themes, participant suggestions, usability issues, and/or bugs

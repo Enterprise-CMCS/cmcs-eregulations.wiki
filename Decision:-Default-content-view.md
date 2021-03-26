@@ -4,7 +4,7 @@
 | Date started | 2020-10-21 |
 | Date finished | 2021-03-25 |
 | Decision status | Done, unless further research makes us change our mind |
-| Summary of outcome | Subpart default |
+| Summary of outcome | Subpart default, include option to view whole part |
 
 ## Background/context
 

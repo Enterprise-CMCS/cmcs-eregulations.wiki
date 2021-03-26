@@ -10,7 +10,7 @@
 * [[Comparative analysis]]
 * [[Usability studies]]
   * [[Usability study SOP]]
-  * [[Timeline findings & recommendations]]
+  * [[Timeline findings and recommendations]]
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]

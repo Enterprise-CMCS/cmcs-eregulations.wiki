@@ -18,6 +18,8 @@
 * Close Calendly session registration once desired number is reached
 * After each completed usability test, send a thank you email to the participant
 
+***Note**: Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.
+
 ### Plan research test 
 * Identify what feature (or features) we are testing
 * Create Mural board and populate areas for learning goals and scope of test
@@ -43,6 +45,13 @@
 * Refine draft and/or design(s) as needed - coordinate with plan drafter
 
 ### Collect and manage data 
+
+**Title:** Gather data for usability sessions ([KEYWORDS])
+
+In order to gather data about [KEYWORDS], we need to record our tests in structured ways for our analysis.
+
+**Implementation sketch**
+
 * Create prep docs for each participant, including organizational/role context
 * Create Mural Board for team note-taking
 * Upload recordings to Dovetail and initiate transcription
@@ -53,13 +62,37 @@
 * Add additional data to Mural board as needed
 * Take debrief information and add to Mural board
 
+**ACs**
+
+* Mural boards are completed (prepared for synthesis)
+* Dovetail recordings completed (prepared for synthesis)
+* Debrief docs are completed (prepared for synthesis)
+
 ### Conduct usability sessions
-* Determine facilitator and note-taker
+
+**Title:** Conduct usability sessions ([KEYWORDS])
+
+In order to gather data about [KEYWORDS], we need to test them with our participants.
+
+**Implementation sketch**
+
+Steps for each session:
+
+* Determine facilitator (by default, the owner of this story is the facilitator, but can delegate as needed)
+* Check with note-taker before session to make sure they're available (by default, this is the collect-and-manage-data person)
 * Share Mural board and prep doc in the Slack channel
 * Facilitate session
-* Debrief after session
+* Facilitate debrief after session, including first impressions of core research questions
 
-### Analyze research 
+**ACs**
+
+* Every planned session has a planned facilitator and note-taker
+* The sessions for this round are completed, including debrief sessions
+
+### Analyze research
+
+**Title:** Analyze usability sessions ([KEYWORDS])
+ 
 * Compile data from all sessions
 * Conduct affinity mapping (synthesis)
   * Positive and negative themes, participant suggestions, usability issues, and/or bugs
@@ -68,4 +101,3 @@
 * Share key findings and recommendations
 * Make product/content/design/development decisions as a team
 
-***Note**: Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.

@@ -1,4 +1,4 @@
-### Decision summary based on 3/23/21 team discussion 
+### Decisions based on 3/23/21 team discussion 
 
 **Move forward with changing to a subpart view (from the legacy section-by-section view)**
  * Change "See Next" difference from going section-by-section to jump links within a subpart

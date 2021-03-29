@@ -70,6 +70,8 @@ In order to gather data about [KEYWORDS], we need to record our tests in structu
 
 ### Conduct usability sessions
 
+*To consider: add list of sessions and who is facilitating/note-taking for each? Or add sub-tasks for each session?*
+
 **Title:** Conduct usability sessions ([KEYWORDS])
 
 In order to gather data about [KEYWORDS], we need to test them with our participants.

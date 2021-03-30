@@ -21,7 +21,7 @@
 
 ***
 
-### Key Findings
+## Summary of findings
 
 *   Participants preferred having the TOC in the middle vs just the whole part
 *   When displayed prominently in the supplemental sidebar, additional regulatory tools may detract from the utility of eRegs
@@ -31,8 +31,7 @@
 *   Participants were ready and willing to “jump” to other sections and parts
 *   Participants emphatically preferred labeled icons for the supplemental sidebar
 
-
-## eRegs Navigation Usability Study Findings & Recommendations
+## Findings in detail
 
 ### Participants preferred having the TOC in the middle
 

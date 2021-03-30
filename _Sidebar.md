@@ -2,7 +2,6 @@
 * [[Use cases]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]
-* [[Feature: navigation]]
 * [[Decision: Historical content]]
 * [[Decision: Default content view]]
 ### Research

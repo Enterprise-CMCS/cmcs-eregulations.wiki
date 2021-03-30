@@ -46,7 +46,7 @@ In addition to feedback on the timeline, respondents offered a wide range of tho
 *   The link to the final rule under the View and Compare could be a bit more prominent- easy to get overlooked- may want to make it more obvious this contains the preamble.
 
 
-### Overall Task Success
+### Overall task success
 
 | **Modal** | Success |Partial Success* | Failure |
 | ------------|---------|----------------- | -------- |
@@ -65,7 +65,7 @@ In addition to feedback on the timeline, respondents offered a wide range of tho
 *_We note partial success if a participant completes at least part of a task, but not all of it. We prefer to give context for partial successes instead of taking an absolute approach to success and failure in order to help the team understand the problem and collaboratively determine possible solutions if needed._
 
 
-## Findings & Recommendations
+## Findings in detail
 
 ### Viewing and comparing are easily confused
 

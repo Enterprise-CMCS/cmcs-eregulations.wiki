@@ -1,6 +1,23 @@
 ### Decisions based on 3/30/21 team discussion 
 
-[to be filled in]
+- Move forward with the following:
+    - Three ways to get to the TOC, which is great for multiple navigation styles 
+        - TOC in middle area of reg part homepage
+        - Default TOC view in nav sidebar TOC
+        - Expanded TOC option in nav sidebar
+    - Labeled icons in the nav sidebar 
+        - Generally default to labeled icons going forward)
+- Iterate on the following:
+    - "Jump-to" and enabling the feature to jump to another part
+    - TOC icon in the nav sidebar
+        - Could try moving it to right above the XYZ.1, possibly with some additional UI copy ("Expand Table of Contents")
+- Keep an eye on/revisit at a later date
+    - Type size for sidebar (readability issue may be an artifact of Figma)
+    - Location and treatment of the other reg tool links
+    - Topic box treatment as part of the reg part homepage (either as collapsible or in the supplemental sidebar). It may also be applicable as part of the "learning to use eRegs" work.
+- Process decision
+    - Keep existing format for findings but add screenshots
+
 
 ***
 

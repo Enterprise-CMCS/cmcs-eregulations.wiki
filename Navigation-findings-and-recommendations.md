@@ -21,7 +21,7 @@
 
 ***
 
-### Summary
+### Key Findings
 
 *   Participants preferred having the TOC in the middle vs just the whole part
 *   When displayed prominently in the supplemental sidebar, additional regulatory tools may detract from the utility of eRegs

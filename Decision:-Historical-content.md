@@ -27,22 +27,18 @@ Reg content that is available to us to use (in machine-read format):
 * The eRegs open source repositories have some code for rule-by-rule parsing of Federal Register notices. This can produce versions at a day-by-day level of granularity. It’s inherently unreliable because the rules in the Federal Register are written by people and made to be read by people. People are naturally inconsistent in how they write these, so the automated parser creates approximate but inaccurate results. To produce reasonably accurate versions, a person would need to check and fix every parsed rule. Not usable in production.
 * The GPO produces detailed meta information for rules (including dates published, names, etc)
 
-User research so far:
-
-* [To be filled out]
-
 ### Tradeoffs
+
+People's needs:
+
+* All users of current content need daily updates for current content.
+* Policy owners need eRegs to prioritize accuracy and reliability, to reduce misinterpretations, even if it's less detailed.
+* In general, many CMCS readers are likely to find any form of history view helpful, because there's no reasonable way to do that with current tools. But they'd prefer as granular as possible.
 
 Current understanding of tradeoffs between maintenance needs and user goals:
 
 * For the basic version of things, we want to prioritize automated relatively-low-maintenance regs content parsing, to enable eRegs to work reliably for core user needs even if it has a skeleton crew.
 * We can also plan for enhancements that would deliver even more value to readers and be higher-maintenance, but that's second.
-
-People's needs:
-
-* All users of current content need daily updates for current content.
-* Policy owners likely need eRegs to prioritize accuracy and reliability, to reduce misinterpretations, even if it's less detailed.
-* In general, many CMCS readers are likely to find any form of history view helpful, because there's no reasonable way to do that with current tools. But they'd prefer as granular as possible.
 
 ### Other notes
 
@@ -73,6 +69,24 @@ We can add in the available monthly-ish versions from eCFR for more recent versi
 ## Outcome (decision)
 
 So far we're thinking Option #1 for historical info and Option #2 for current info.
+
+### What source(s) of data do we use for current content?
+
+Annual versions are not enough.
+
+**Option #1**: eCFR
+
+Our users already use and trust eCFR are a source of truth for their research.
+
+We can pull daily current content from eCFR and we expect it would work reliably. For example, today's content from eCFR for part 433: https://ecfr.federalregister.gov/api/versioner/v1/full/2020-05-02/title-42.xml?part=433
+
+We expect this would continue to be the same format in the future, even if/when the GPO replaces classic eCFR with beta eCFR.
+
+**Option #2**: GPO annual data + Federal Register rules
+
+We could say: "eRegs pulls annual reg data from GPO, and then it parses changes from Federal Register rules for daily updates."
+
+We believe our users would not feel confident that the regs they're using for their research are the correct regs. (For good reason, because it can have errors.)
 
 ## Consequences
 

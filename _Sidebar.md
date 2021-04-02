@@ -3,7 +3,7 @@
 * [[Policy content]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]
-* [[Decision: Historical content]]
+* [[Decision: Reg content sources]]
 * [[Decision: Default content view]]
 ### Research
 * [[Research plan]]

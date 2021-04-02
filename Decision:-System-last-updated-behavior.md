@@ -39,7 +39,7 @@ Technical info:
 * eRegs makes an effort to parse new content from the Federal Register every day.
 * We plan for eRegs to use eCFR instead.
 
-Things we can do technically:
+Things we can do:
 
 * Record last successfully-updated date for each part.
 * We design something that makes sense, using that information.

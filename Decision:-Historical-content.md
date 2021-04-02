@@ -1,11 +1,10 @@
-_[DRAFT, working out the template]_
 
 | Thing | Info |
 |-|-|
 | Relevant features | [Timeline](https://github.com/CMSgov/cmcs-eregulations/wiki/Feature%3A-timeline) |
 | Date started | 2021-03-05 |
-| Date finished |  |
-| Decision status | In progress. Context: This is somewhat of a later thing. It's ok to work with the as-is stuff for now, it's just not automatable. |
+| Date finished | 2021-04-02 |
+| Decision status | Done |
 | Summary of outcome | No interpreting rules from Federal Register. Source info for current: eCFR dailies. Source for historical: use as much detailed historical data as eCFR gives us, then fill in the past as much as can with the annual data from GPO. |
 
 ## Background/context

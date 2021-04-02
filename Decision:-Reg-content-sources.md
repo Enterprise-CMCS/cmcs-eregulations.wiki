@@ -13,7 +13,7 @@
 
 What levels or kinds of information should we use for historical and current regs display?
 
-What is our source of information?
+What sources of information should we use?
 
 ### What we know
 

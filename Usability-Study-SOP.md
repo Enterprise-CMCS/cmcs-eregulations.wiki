@@ -176,7 +176,7 @@ List of sessions:
 
 In order to produce recommendations about [KEYWORDS], we need to analyze our data. This should be aligned with our usability study plan: [LINK]
 
-[Time estimate]
+This should be the week after the study.
 
 **Implementation sketch**
 

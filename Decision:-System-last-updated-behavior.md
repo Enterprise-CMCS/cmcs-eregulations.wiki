@@ -4,7 +4,7 @@
 | Date started | 2021-03-29 |
 | Date finished | 2021-04-02 |
 | Decision status | Done |
-| Summary of outcome |   |
+| Summary of outcome | Record last successfully-updated date for each part. Using that information, design a display that makes sense for our users. |
 
 ## Background/context
 

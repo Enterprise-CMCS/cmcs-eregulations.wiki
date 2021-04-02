@@ -14,7 +14,11 @@ _[DRAFT, working out the template]_
 
 What levels or kinds of information should we use for historical and current regs display?
 
+Related: what is our source of information?
+
 ### What we know
+
+Currently we use GPO GovInfo.gov (Federal Register) for annual data and pull in Federal Register notices for updates (using Federal Register API). Alternative is eCFR API.
 
 Reg content that is available to us to use (in machine-read format):
 

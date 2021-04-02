@@ -125,7 +125,7 @@ In order to gather data about [KEYWORDS], we need to record our tests in structu
 
 Context: [If available, link to feature page on wiki as well]
 
-* Create prep docs for each participant, including organizational/role context
+* Create prep docs for each participant, including organizational/role context (or make sure they've already been created)
 * Create Mural Board for team note-taking
 * Upload recordings to Dovetail and initiate transcription
 * Tag recordings

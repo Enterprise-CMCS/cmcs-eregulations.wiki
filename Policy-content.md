@@ -1,3 +1,5 @@
+This is an outline of core policy content work for this instance of eRegs.
+
 ## Parts in scope
 
 In priority order for supplemental content:

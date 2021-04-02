@@ -4,8 +4,11 @@
 
 **Why are we doing this**: We want to increase shared understanding around the steps it takes to plan, organize, carry out, and analyze results from a usability test. This will bring clarity on who leads each task and when/where people can pitch in on subtasks. 
 
-## Standard operating procedure 
-### Recruit usability test participants* 
+
+***
+
+
+## Recruit usability test participants* 
 * Determine timeframe for testing
 * Identify who to recruit and how to recruit them (based on our research plan and informed by our personas)
 * Create Calendly invite
@@ -20,7 +23,7 @@
 
 ***Note**: Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.
 
-### Plan research test 
+## Plan research test 
 * Identify what feature (or features) we are testing
 * Create Mural board and populate areas for learning goals and scope of test
 * Schedule time for researchers to discuss the study
@@ -31,20 +34,20 @@
   * **Moderation technique**: primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques), occasionally unmoderated asynchronous
   * **Methodology**: qualitative/mixed method
 
-### Draft usability plan 
+## Draft usability plan 
 * Write test goals and research questions based on what we want to learn and what we can test
 * Write script (scenarios with open-ended, simple, and short tasks)
 * Share draft for feedback
 * Refine draft and/or design(s) as needed
 
-### Conduct dry-run session 
+## Conduct dry-run session 
 * Recruit an internal A1M or Fearless participant 
 * Schedule session
 * Facilitate dry-run
 * Debrief after session
 * Refine draft and/or design(s) as needed - coordinate with plan drafter
 
-### Collect and manage data 
+## Collect and manage data 
 
 **Title:** Gather data for usability sessions ([KEYWORDS])
 
@@ -68,7 +71,7 @@ In order to gather data about [KEYWORDS], we need to record our tests in structu
 * Dovetail recordings completed (prepared for synthesis)
 * Debrief docs are completed (prepared for synthesis)
 
-### Conduct usability sessions
+## Conduct usability sessions
 
 *To consider: add list of sessions and who is facilitating/note-taking for each? Or add sub-tasks for each session?*
 
@@ -91,7 +94,7 @@ Steps for each session:
 * Every planned session has a planned facilitator and note-taker
 * The sessions for this round are completed, including debrief sessions
 
-### Analyze research
+## Analyze research
 
 **Title:** Analyze usability sessions ([KEYWORDS])
  

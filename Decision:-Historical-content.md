@@ -26,9 +26,10 @@ Reg content that is available to us to use (in machine-read format):
 * The eRegs open source repositories have some code for rule-by-rule parsing of Federal Register notices. This can produce versions at a day-by-day level of granularity. It’s inherently unreliable because the rules in the Federal Register are written by people and made to be read by people. People are naturally inconsistent in how they write these, so the automated parser creates approximate but inaccurate results. To produce reasonably accurate versions, a person would need to check and fix every parsed rule. Not usable in production.
 * The GPO produces detailed meta information for rules (including dates published, names, etc)
 
-Quotes from our user research:
+Quotes from user research:
 
-* “If this [eRegs content] is pulling from Medicaid.gov, the Medicaid.gov people need to be keeping it up to date. I’d feel more comfortable knowing that this was all coming from eCFR, instead of Medicaid.gov’s take on eCFR.”
+* "If this [eRegs content] is pulling from Medicaid.gov, the Medicaid.gov people need to be keeping it up to date. I’d feel more comfortable knowing that this was all coming from eCFR, instead of Medicaid.gov’s take on eCFR."
+* "The Cornell law site pops up for me [in Google] because I'm on my personal computer, but then you have to go verify anyway. I'm like, I better go to the Federal Register to make sure this is really the most updated version."
 
 ### Tradeoffs
 

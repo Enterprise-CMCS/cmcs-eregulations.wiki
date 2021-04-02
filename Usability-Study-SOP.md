@@ -4,6 +4,14 @@
 
 **Why are we doing this**: We want to increase shared understanding around the steps it takes to plan, organize, carry out, and analyze results from a usability test. This will bring clarity on who leads each task and when/where people can pitch in on subtasks. 
 
+***
+
+Notes to incorporate:
+- Scope x-4
+- Recruit x-3
+- Plan/Draft/Dry run (prep) x-1
+- Conduct.  x
+- Analyze x+1
 
 ***
 
@@ -12,6 +20,8 @@
 **Title:** Draft usability study topics for [round X]
 
 In order to recruit study participants aligned with our goals, we need to sketch our possibilities for what to test and make the best determination we can with the information that we have.
+
+This should happen 3-4 weeks ahead of target study week.
 
 **Implementation sketch**
 
@@ -23,13 +33,13 @@ In order to recruit study participants aligned with our goals, we need to sketch
 
 * We have documented our best guess at study scope + ideal participants
 
-## Recruit usability test participants* 
+## Recruit usability test participants
 
-**Title:** Recruit usability test participants ([KEYWORDS, if possible])
+**Title:** Recruit usability test participants ([KEYWORDS])
 
 In order to gather data, we need to line up sessions with appropriate user representatives. This should align with our upcoming likely features to test (guided by our design status board): [LINK]
 
-***Note**: Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.
+This should start 3-4 weeks ahead of target study week.
 
 **Implementation sketch**
 
@@ -47,7 +57,14 @@ Context: [If available, link to feature page on wiki as well]
 * Close Calendly session registration once desired number is reached
 * After each completed usability test, send a thank you email to the participant
 
+ACs:
+
+* We've filled sufficient interview spots with appropriate participants (ideal is 5; we do the best we can)
+
 ## Plan research test 
+
+[Time estimate here]
+
 * Identify what feature (or features) we are testing
 * Create Mural board and populate areas for learning goals and scope of test
 * Schedule time for researchers to discuss the study
@@ -60,12 +77,17 @@ Context: [If available, link to feature page on wiki as well]
 
 ## Draft usability plan 
 
+[Time estimate here]
+
 * Write test goals and research questions based on what we want to learn and what we can test
 * Write script (scenarios with open-ended, simple, and short tasks)
 * Share draft for feedback
 * Refine draft and/or design(s) as needed
 
 ## Conduct dry-run session 
+
+[Time estimate here]
+
 * Recruit an internal A1M or Fearless participant 
 * Schedule session
 * Facilitate dry-run
@@ -132,6 +154,8 @@ List of sessions:
 **Title:** Analyze usability sessions ([KEYWORDS])
 
 In order to produce recommendations about [KEYWORDS], we need to analyze our data. This should be aligned with our usability study plan: [LINK]
+
+[Time estimate]
 
 **Implementation sketch**
 

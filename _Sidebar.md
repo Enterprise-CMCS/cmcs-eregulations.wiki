@@ -5,6 +5,7 @@
 * [[Feature: timeline]]
 * [[Decision: Reg content sources]]
 * [[Decision: Default content view]]
+* [[Decision: System last updated behavior]]
 ### Research
 * [[Research plan]]
 * [[Comparative analysis]]

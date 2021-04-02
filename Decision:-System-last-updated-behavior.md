@@ -32,7 +32,7 @@ Users want:
 * One date for all reg text.
 * Is this the latest reg text (incorporating the stuff that is effective), as of yesterday or today?
 * When was the reg text last refreshed from a source that I trust?
-* It is much less important to display last updated info for subreg guidance - people want to understand how that updating process happens, but the specific updated date is less important - we can consider this out of scope for this decision.
+* It is much less important to display last updated info for subreg guidance - people want to understand how that updating process happens, but the specific updated date is less important, especially since most of the specific content will have dates associated with it - we can consider this out of scope for this decision.
 
 Technical info:
 

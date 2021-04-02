@@ -6,15 +6,6 @@
 
 ***
 
-Notes to incorporate:
-- Scope x-4
-- Recruit x-3
-- Plan/Draft/Dry run (prep) x-1
-- Conduct.  x
-- Analyze x+1
-
-***
-
 ## Draft usability study topics
 
 **Title:** Draft usability study topics for [round X]

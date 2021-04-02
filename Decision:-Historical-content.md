@@ -40,6 +40,7 @@ Current understanding of tradeoffs between maintenance needs and user goals:
 
 People's needs:
 
+* All users of current content need daily updates for current content.
 * Policy owners likely need eRegs to prioritize accuracy and reliability, to reduce misinterpretations, even if it's less detailed.
 * In general, many CMCS readers are likely to find any form of history view helpful, because there's no reasonable way to do that with current tools. But they'd prefer as granular as possible.
 

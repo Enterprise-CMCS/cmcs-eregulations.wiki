@@ -7,8 +7,34 @@
 
 ***
 
+## Draft usability study topics
+
+**Title:** Draft usability study topics for [round X]
+
+In order to recruit study participants aligned with our goals, we need to sketch our possibilities for what to test and make the best determination we can with the information that we have.
+
+**Implementation sketch**
+
+* Create Mural board (using template) and populate areas for learning goals and scope of test, using possibilities from design status board
+* Schedule planning meeting with product/research/design team members to discuss scope [30 min]
+* During planning meeting, identify best guess at scope together + identify likely appropriate types of participants or even names (and document it on the board)
+
+**ACs**
+
+* We have documented our best guess at study scope + ideal participants
 
 ## Recruit usability test participants* 
+
+**Title:** Recruit usability test participants ([KEYWORDS, if possible])
+
+In order to gather data, we need to line up sessions with appropriate user representatives. This should align with our upcoming likely features to test (guided by our design status board): [LINK]
+
+***Note**: Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.
+
+**Implementation sketch**
+
+Context: [If available, link to feature page on wiki as well]
+
 * Determine timeframe for testing
 * Identify who to recruit and how to recruit them (based on our research plan and informed by our personas)
 * Create Calendly invite
@@ -20,8 +46,6 @@
 * Send recruitment email reminder the day before
 * Close Calendly session registration once desired number is reached
 * After each completed usability test, send a thank you email to the participant
-
-***Note**: Typically recruitment occurs after planning the research study, but we have found it works better to get on our participants' calendars early so we've adjusted our process accordingly.
 
 ## Plan research test 
 * Identify what feature (or features) we are testing

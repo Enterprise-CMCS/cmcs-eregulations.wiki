@@ -106,12 +106,21 @@ List of sessions:
 ## Analyze research
 
 **Title:** Analyze usability sessions ([KEYWORDS])
- 
+
+In order to produce recommendations about [KEYWORDS], we need to analyze our data. This should be aligned with our usability study plan: [LINK]
+
+**Implementation sketch**
+
 * Compile data from all sessions
 * Conduct affinity mapping (synthesis)
   * Positive and negative themes, participant suggestions, usability issues, and/or bugs
 * Tally metrics
   * Typically the [task success rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
-* Share key findings and recommendations
-* Make product/content/design/development decisions as a team
+* Write key findings and recommendations document, including key screenshots
+* Find a time for a review with the team
 
+**ACs**
+
+* We've shared key findings and recommendations with the team in a document
+* We've reviewed this analysis with the team, so that the team can make product/content/design/development decisions
+* If we made decisions during the review, we recorded them in the analysis document

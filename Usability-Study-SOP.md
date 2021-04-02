@@ -35,6 +35,7 @@
   * **Methodology**: qualitative/mixed method
 
 ## Draft usability plan 
+
 * Write test goals and research questions based on what we want to learn and what we can test
 * Write script (scenarios with open-ended, simple, and short tasks)
 * Share draft for feedback
@@ -51,9 +52,11 @@
 
 **Title:** Gather data for usability sessions ([KEYWORDS])
 
-In order to gather data about [KEYWORDS], we need to record our tests in structured ways for our analysis.
+In order to gather data about [KEYWORDS], we need to record our tests in structured ways for our analysis. This should be aligned with our usability study plan: [LINK]
 
 **Implementation sketch**
+
+Context: [If available, link to feature page on wiki as well]
 
 * Create prep docs for each participant, including organizational/role context
 * Create Mural Board for team note-taking
@@ -73,21 +76,27 @@ In order to gather data about [KEYWORDS], we need to record our tests in structu
 
 ## Conduct usability sessions
 
-*To consider: add list of sessions and who is facilitating/note-taking for each? Or add sub-tasks for each session?*
-
 **Title:** Conduct usability sessions ([KEYWORDS])
 
-In order to gather data about [KEYWORDS], we need to test them with our participants.
+In order to gather data about [KEYWORDS], we need to test them with our participants. This should be aligned with our usability study plan: [LINK]
 
 **Implementation sketch**
 
+Context: [If available, link to feature page on wiki as well]
+
 Steps for each session:
 
-* Determine facilitator (by default, the owner of this story is the facilitator, but can delegate as needed)
+* Determine study facilitator (by default, the owner of this story is the facilitator, but can delegate as needed)
+* Determine intro person for each session (facilitator can do this or delegate)
 * Check with note-taker before session to make sure they're available (by default, this is the collect-and-manage-data person)
 * Share Mural board and prep doc in the Slack channel
-* Facilitate session
+* Facilitate study sessions
 * Facilitate debrief after session, including first impressions of core research questions
+
+List of sessions:
+
+* Session 1 - [DATE]. Study facilitator: [NAME]. Intro: [NAME].
+* Session 2 - [DATE]. Study facilitator: [NAME]. Intro: [NAME].
 
 **ACs**
 

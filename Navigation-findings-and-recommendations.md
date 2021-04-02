@@ -196,9 +196,9 @@ To observe and learn from users in order to
 
 #### Research questions
 
-*   **How users prefer to view/navigate content **
+*   **How users prefer to view/navigate content**
     *   What are participants’ general impressions of the layout of the whole part, subpart, and section live code prototypes?
-*   **Using the table of contents for navigation **
+*   **Using the table of contents for navigation**
     *   Is it helpful to have the TOC in the main content area or is it sufficient to just have the TOC just in the sidebar? 
     *   When users are researching regs, does having the TOC on the reg part homepage more efficient?
     *   How would you navigate sections in Part 433 Subpart C?

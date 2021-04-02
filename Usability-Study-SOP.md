@@ -57,42 +57,72 @@ Context: [If available, link to feature page on wiki as well]
 * Close Calendly session registration once desired number is reached
 * After each completed usability test, send a thank you email to the participant
 
-ACs:
+This includes identifying a dry run participant from our coworkers, reaching out to them, and scheduling with them as well.
+
+**ACs**
 
 * We've filled sufficient interview spots with appropriate participants (ideal is 5; we do the best we can)
 
-## Plan research test 
+## Sketch usability study
 
-[Time estimate here]
+**Title:** Sketch usability study ([KEYWORDS])
 
-* Identify what feature (or features) we are testing
-* Create Mural board and populate areas for learning goals and scope of test
-* Schedule time for researchers to discuss the study
-* Schedule planning meeting with product/research/design team members
-* During planning meeting, identify goals and what aspects of the design(s) we can test
+In order to gather the data that we need, we need to have a sketch for what to test and (broadly) how.
+
+This should be 2 weeks ahead of target study week.
+
+**Implementation sketch**
+
+* Review existing Mural board from our earlier drafting session
+* Schedule planning meeting with product/research/design team members, with link to Mural board
+* During planning meeting, review learning goals and scope of test (refine if needed), and identify what aspects of the design(s) we can test and potential ways to test them
 * Determine appropriate type of study
   * **Evaluation type**: formative (primarily) or summative
   * **Moderation technique**: primarily moderated/synchronous (usually using Concurrent Think Aloud and Concurrent Probing techniques), occasionally unmoderated asynchronous
   * **Methodology**: qualitative/mixed method
 
-## Draft usability plan 
+**ACs**
 
-[Time estimate here]
+* The team has documented shared goals and ideas for upcoming test (sufficient for people to start drafting the plan document)
+
+## Write usability plan 
+
+**Title:** Write usability plan ([KEYWORDS])
+
+In order to gather the data that we need, we need to have a specific plan for what to test and how.
+
+This should be a minimum of 1 week ahead of target study week.
+
+**Implementation sketch**
+
+Start work from a template [until we have a template, may be a previous doc].
 
 * Write test goals and research questions based on what we want to learn and what we can test
 * Write script (scenarios with open-ended, simple, and short tasks)
 * Share draft for feedback
 * Refine draft and/or design(s) as needed
 
-## Conduct dry-run session 
+**ACs**
 
-[Time estimate here]
+* We have a written usability plan that has been reviewed by at least another team member, sufficient for dry run.
 
-* Recruit an internal A1M or Fearless participant 
-* Schedule session
+## Conduct dry-run session
+
+In order to have well-planned usability study sessions, we want to try out our plan/script on a coworker before we use it with our key participants.
+
+**Implementation sketch**
+
+This should be a minimum of 1 week ahead of target study week.
+
+* Make sure we've recruited and scheduled an internal A1M or Fearless participant (usually done ahead of time)
 * Facilitate dry-run
 * Debrief after session
 * Refine draft and/or design(s) as needed - coordinate with plan drafter
+
+**ACs**
+
+* We've run a dry run session.
+* We've incorporated what we learned into our plan (and other materials as needed, such as designs).
 
 ## Collect and manage data 
 

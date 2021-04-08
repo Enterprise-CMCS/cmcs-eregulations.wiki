@@ -1,4 +1,4 @@
-Overall goal of this doc: agree upon feature set with stakeholders - minimize surprises.
+Overall goal of this doc: agree upon feature set - minimize surprises.
 
 # In pilot scope
 

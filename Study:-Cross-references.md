@@ -11,7 +11,6 @@
 | State Medicaid Manual | Linked to CMS.gov page |
 | Potential definitions not explicitly in text | Not linked |
 
-What about "section 508 of the Rehabilitation Act"?
 
 ### §433.112   FFP for design, development, installation or enhancement of mechanized processing and information retrieval systems.
 
@@ -41,7 +40,7 @@ What about "section 508 of the Rehabilitation Act"?
 
 (11) Align to, and advance increasingly, in MITA maturity for business, architecture, and data.
 
-(12) The agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator for Health IT in accordance with [45 CFR part 170, subpart B](https://www.ecfr.gov/cgi-bin/text-idx?SID=295babcc24e2a53e952d78070cb29d35&mc=true&node=pt45.2.170&rgn=div5#sp45.2.170.b): The HIPAA privacy, security and transaction standards; accessibility standards established under section 508 of the Rehabilitation Act, or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56); and standards and protocols adopted by the Secretary under [section 1561 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=187).
+(12) The agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator for Health IT in accordance with [45 CFR part 170, subpart B](https://www.ecfr.gov/cgi-bin/text-idx?SID=295babcc24e2a53e952d78070cb29d35&mc=true&node=pt45.2.170&rgn=div5#sp45.2.170.b): The HIPAA privacy, security and transaction standards; accessibility standards established under [section 508 of the Rehabilitation Act](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim), or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56); and standards and protocols adopted by the Secretary under [section 1561 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=187).
 
 (13) Promote sharing, leverage, and reuse of Medicaid technologies and systems within and among States.
 

@@ -6,8 +6,8 @@
 | Reg content not in eRegs | eCFR full part page, linked to relevant portion |
 | Old rules | FR website link that includes links to PDFs |
 | Newer rules | Same style of FR website link - directs reader to long URL version |
-| Social Security Act | House.gov web page |
-| Affordable Care Act | HHS.gov PDF |
+| Social Security Act | SSA.gov web page |
+| Affordable Care Act | HHS.gov PDF | Link contains a compilation of PPCA and HCERA
 | State Medicaid Manual | Linked to CMS.gov page |
 | Potential definitions not explicitly in text | Not linked |
 

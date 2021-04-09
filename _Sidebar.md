@@ -13,6 +13,7 @@
   * [[Usability study SOP]]
   * [[Timeline findings and recommendations]]
   * [[Navigation findings and recommendations]]
+* [[Study: Cross references]]
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]

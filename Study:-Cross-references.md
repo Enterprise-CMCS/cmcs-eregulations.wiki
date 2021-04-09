@@ -77,6 +77,6 @@
 
 (1) The findings of fact upon which the determination was made.
 
-(2) The procedures for appeal of the determination in the context of a reconsideration of the resulting disallowance to the Departmental Appeals Board.
+(2) The procedures for appeal of the determination in the context of a reconsideration of the resulting disallowance to the [Departmental Appeals Board](https://www.hhs.gov/about/agencies/dab/index.html).
 
 [[50 FR 30847](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1985/7/30/30834-30849.pdf#page=14), July 30, 1985, as amended at [54 FR 41973](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1989/10/13/41964-41974.pdf#page=10), Oct. 13, 1989; [76 FR 21974](https://www.federalregister.gov/citation/76-FR-21974), Apr. 19, 2011]

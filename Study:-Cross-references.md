@@ -1,12 +1,29 @@
+What do we want to change in variation #2? Ideas:
+
+| Thing | Choice |
+|-|-|
+| Reg content in eRegs | Same: eRegs link to relevant portion (in subpart view), except when it's in the same section |
+| Reg content not in eRegs | Different: Beta eCFR full part page, linked to relevant portion |
+| Old rules | Different: Federal Register citation URLs (requires reader to click a link there to get to the reg PDR) |
+| Newer rules | Different: Federal Register citation URLs (not long descriptive URLs) |
+| Social Security Act | Different: Relevant SSA.gov web page |
+| Rehabilitation Act | Same: House.gov (Office of the Law Revision Counsel) |
+| Affordable Care Act | Same: Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) |
+| State Medicaid Manual | Different: Linked directly to CMS.gov Word doc |
+| Names of government offices/departments | Different: Not linked |
+| Other potential definitions not explicitly in text | Same: Not linked |
+
+
 # Variation #1
 
 | Thing | Choice |
 |-|-|
-| Reg content in eRegs | eRegs link to relevant portion, except when it's in the same section |
+| Reg content in eRegs | eRegs link to relevant portion (in subpart view), except when it's in the same section |
 | Reg content not in eRegs | eCFR full part page, linked to relevant portion |
 | Old rules | PDFs from Federal Register or Library of Congress |
 | Newer rules | Federal Register links with long descriptive URLs |
-| Social Security Act | Relevant SSA.gov web page |
+| Social Security Act | House.gov (Office of the Law Revision Counsel) |
+| Rehabilitation Act | House.gov (Office of the Law Revision Counsel) |
 | Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) |
 | State Medicaid Manual | Linked to CMS.gov page |
 | Names of government offices/departments | Linked to their official websites (except CMS and HHS) |
@@ -80,3 +97,4 @@
 (2) The procedures for appeal of the determination in the context of a reconsideration of the resulting disallowance to the [Departmental Appeals Board](https://www.hhs.gov/about/agencies/dab/index.html).
 
 [[50 FR 30847](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1985/7/30/30834-30849.pdf#page=14), July 30, 1985, as amended at [54 FR 41973](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1989/10/13/41964-41974.pdf#page=10), Oct. 13, 1989; [76 FR 21974](https://www.federalregister.gov/documents/2011/04/19/2011-9340/medicaid-program-federal-funding-for-medicaid-eligibility-determination-and-enrollment-activities), Apr. 19, 2011]
+

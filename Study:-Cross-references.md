@@ -9,7 +9,7 @@
 | Social Security Act | SSA.gov web page |
 | Affordable Care Act | HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) |
 | State Medicaid Manual | Linked to CMS.gov page |
-| Names of government offices/departments | Linked to their official websites when it seems helpful |
+| Names of government offices/departments | Linked to their official websites (except CMS and HHS) |
 | Other potential definitions not explicitly in text | Not linked |
 
 

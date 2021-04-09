@@ -79,4 +79,4 @@
 
 (2) The procedures for appeal of the determination in the context of a reconsideration of the resulting disallowance to the Departmental Appeals Board.
 
-[[50 FR 30847](https://www.federalregister.gov/citation/50-FR-30847), July 30, 1985, as amended at [54 FR 41973](https://www.federalregister.gov/citation/54-FR-41973), Oct. 13, 1989; [76 FR 21974](https://www.federalregister.gov/citation/76-FR-21974), Apr. 19, 2011]
+[[50 FR 30847](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1985/7/30/30834-30849.pdf#page=14), July 30, 1985, as amended at [54 FR 41973](https://www.federalregister.gov/citation/54-FR-41973), Oct. 13, 1989; [76 FR 21974](https://www.federalregister.gov/citation/76-FR-21974), Apr. 19, 2011]

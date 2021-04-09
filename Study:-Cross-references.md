@@ -1,34 +1,18 @@
-What do we want to change in variation #2? Ideas:
 
-| Thing | Choice |
-|-|-|
-| Reg content in eRegs | Same: eRegs link to relevant portion (in subpart view), except when it's in the same section |
-| Reg content not in eRegs | Different: Beta eCFR full part page, linked to relevant portion |
-| Old rules | Different: Federal Register citation URLs (requires reader to click a link there to get to the reg PDR) |
-| Newer rules | Different: Federal Register citation URLs (not long descriptive URLs) |
-| Social Security Act | Different: Relevant SSA.gov web page |
-| Rehabilitation Act | Same: House.gov (Office of the Law Revision Counsel) |
-| Affordable Care Act | Same: Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) |
-| State Medicaid Manual | Different: Linked directly to CMS.gov Word doc |
-| Names of government offices/departments | Different: Not linked |
-| Other potential definitions not explicitly in text | Same: Not linked |
-
+| Type of thing | Variation #1 | Variation #2 |
+|-|-|-|
+| Reg content in eRegs | eRegs link to relevant portion (in subpart view), except when it's in the same section | Same |
+| Reg content not in eRegs | eCFR full part page, linked to relevant portion | Beta eCFR full part page, linked to relevant portion |
+| Old rules | PDFs from Federal Register or Library of Congress | Federal Register citation URLs (requires reader to click a link there to get to the reg PDF) |
+| Newer rules | Federal Register links with long descriptive URLs | Federal Register citation URLs (not long descriptive URLs) |
+| Social Security Act | House.gov (Office of the Law Revision Counsel) | Relevant SSA.gov web page |
+| Rehabilitation Act | House.gov (Office of the Law Revision Counsel) | Same |
+| Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) | Same |
+| State Medicaid Manual | Linked to CMS.gov page | Linked directly to CMS.gov Word doc |
+| Names of government offices/departments | Linked to their official websites (except CMS and HHS) | Not linked |
+| Other potential definitions not explicitly in text | Not linked | Same |
 
 # Variation #1
-
-| Thing | Choice |
-|-|-|
-| Reg content in eRegs | eRegs link to relevant portion (in subpart view), except when it's in the same section |
-| Reg content not in eRegs | eCFR full part page, linked to relevant portion |
-| Old rules | PDFs from Federal Register or Library of Congress |
-| Newer rules | Federal Register links with long descriptive URLs |
-| Social Security Act | House.gov (Office of the Law Revision Counsel) |
-| Rehabilitation Act | House.gov (Office of the Law Revision Counsel) |
-| Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) |
-| State Medicaid Manual | Linked to CMS.gov page |
-| Names of government offices/departments | Linked to their official websites (except CMS and HHS) |
-| Other potential definitions not explicitly in text | Not linked |
-
 
 ### §433.112   FFP for design, development, installation or enhancement of mechanized processing and information retrieval systems.
 

@@ -49,8 +49,10 @@ The reg text XML does not provide specific information about how to indent - it 
 Three experienced reg users talking about classic eCFR:
 
 * "The biggest problem here is that it's not nested. The indents are all the same, so it's hard to tell what sub-paragraph it's on, if you're looking in the middle of this subsection."
-* "It takes me a minute to actually figure out, oh, that's two of, one of, B of six-11. It's weird. This one [early eRegs demo] gives us a view into that, lets us see how that's nested, which I think is preferable."
+* "It takes me a minute to actually figure out, oh, that's two of, one of, B of 611. It's weird. This one [early eRegs demo] gives us a view into that, lets us see how that's nested, which I think is preferable."
 * "All regs have to be dry. But the way eCFR is set up - to understand what is a subparagraph of another section. It says paragraph a, subparagraphs I, II - but it’s not indented well - so you’re like wait, did I just move into a new subsection. The regs are so not user friendly...There are some subsections, like 45 CFR 95.611, that have many letters and many numbers under them. And you can go blind trying to figure out what falls under what, you know what I mean?"
+
+For reference: [45 CFR 95.611 in classic eCFR](https://www.ecfr.gov/cgi-bin/text-idx?SID=eb4efd55e05f958a3d38ee006cebcb9a&mc=true&node=pt45.1.95&rgn=div5#se45.1.95_1611) + [45 CFR 95.611 in beta eCFR](https://ecfr.federalregister.gov/current/title-45/subtitle-A/subchapter-A/part-95/subpart-F/subject-group-ECFR8ea7e78ba47a262/section-95.611#p-95.611(a)).
 
 #### User context
 

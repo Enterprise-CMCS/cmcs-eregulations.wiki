@@ -76,4 +76,4 @@ Currently we are matching eCFR and the book (no indents). This reduces our risk 
 
 ## Consequences
 
-Reg readers may find eRegs harder to read and get confused more often.
+Some reg readers will find eRegs harder to read and get confused more often.

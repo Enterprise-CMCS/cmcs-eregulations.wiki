@@ -60,11 +60,10 @@ A lot of CMCS staff use classic eCFR, and some use Cornell LII. So far, nobody h
 
 ## Things we need to decide + options for them
 
-What kind of indenting do we want to provide? None, small, large or something else?
+What kind of indenting do we want to provide? None, small, large, or something else?
 
-Currently we are matching eCFR and the book. This reduces our risk of errors and is likely to increase trust with key users (experienced reg readers). We may later try to figure out how to provide some assistance to reg learners as well.
+Currently we are matching eCFR and the book (no indents). This reduces our risk of errors and is likely to increase trust with key users (experienced reg readers). We may later try to figure out how to provide some assistance to reg learners as well.
 
 ## Consequences
 
-People who find the paragraph display in Cornell LII helpful may not find eRegs as helpful.
-
+Newer reg readers may get confused more often.

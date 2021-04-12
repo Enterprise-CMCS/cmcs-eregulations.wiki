@@ -42,11 +42,7 @@ What's the right balance between readability and accuracy?
 
 #### Technical info
 
-The reg text XML does not provide specific information about how to indent - it just provides what you see on classic eCFR (lists of paragraphs).
-
-Tools that provide indents need to interpret them and display their interpretations.
-
-Any automated interpretation can have errors and inconsistencies.
+The reg text XML does not provide specific information about how to indent - it just provides what you see on classic eCFR (lists of paragraphs). This means tools that provide indents need to interpret them and display their interpretations. Any automated interpretation can have errors and inconsistencies.
 
 #### Quotes from research
 

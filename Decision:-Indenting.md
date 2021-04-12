@@ -1,3 +1,5 @@
+DRAFT
+
 | Thing | Info |
 |-|-|
 | Relevant features | Content view |
@@ -10,14 +12,25 @@
 
 Reg text is structured into citable paragraphs that contain subparagraphs - for example, paragraph (a) can contain paragraphs 1-5, and paragraph 5 can include paragraphs i-iii.
 
-eCFR does not nest indents for paragraphs (every paragraph has the same indent), which matches the paper books:
+***
+
+Classic eCFR does not nest indents for paragraphs (every paragraph has the same indent), which matches the paper books:
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/paragraphs-eCFR.png]]
 
+***
+
 Beta eCFR has large indents:
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/paragraphs-beta-eCFR.png]]
 
-Cornell has small indents:
+***
+
+Cornell LII has small indents:
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/paragraphs-Cornell.png]]
+
+***
 
 ### Core questions
 

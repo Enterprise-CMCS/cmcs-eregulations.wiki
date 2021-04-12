@@ -56,8 +56,6 @@ Three experienced reg users talking about classic eCFR:
 * "It takes me a minute to actually figure out, oh, that's two of, one of, B of six-11. It's weird. This one [early eRegs demo] gives us a view into that, lets us see how that's nested, which I think is preferable."
 * "All regs have to be dry. But the way eCFR is set up - to understand what is a subparagraph of another section. It says paragraph a, subparagraphs I, II - but it’s not indented well - so you’re like wait, did I just move into a new subsection. The regs are so not user friendly...There are some subsections, like 45 CFR 95.611, that have many letters and many numbers under them. And you can go blind trying to figure out what falls under what, you know what I mean?"
 
-Our domain SME does not like the large indents in beta eCFR.
-
 #### User context
 
 Many experienced reg readers are likely to be accustomed to reading the formatting in classic eCFR and the book.

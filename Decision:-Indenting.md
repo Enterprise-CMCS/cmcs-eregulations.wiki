@@ -5,16 +5,16 @@ DRAFT
 | Relevant features | Content view |
 | Date started | 2021-04-12 |
 | Date finished |  |
-| Decision status | Tentative |
+| Decision status | Done, unless we get new info in user research that makes us want to revisit this |
 | Summary of outcome | Match eCFR and book indenting |
 
 ## Background/context
 
-Reg text is structured into citable paragraphs that contain subparagraphs - for example, paragraph (a) can contain paragraphs 1-5, and paragraph 5 can include paragraphs i-iii.
+Reg text is structured into citable paragraphs that contain sub-paragraphs. For example, paragraph (a) can contain paragraphs 1-5, and paragraph 5 can include paragraphs i-iii.
 
 ***
 
-Classic eCFR does not nest indents for paragraphs (every paragraph has the same indent), which matches the paper books:
+Classic eCFR does not nest indents for paragraphs (every paragraph has the same hanging indent), which matches the paper books:
 
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/paragraphs-eCFR.png]]
 

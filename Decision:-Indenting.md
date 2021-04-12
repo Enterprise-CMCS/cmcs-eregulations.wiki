@@ -6,7 +6,7 @@ DRAFT
 | Date started | 2021-04-12 |
 | Date finished |  |
 | Decision status | Done, unless we get new info in user research that makes us want to revisit this |
-| Summary of outcome | Match eCFR and book indenting |
+| Summary of outcome | Match the lack of nested paragraph indents in classic eCFR and book |
 
 ## Background/context
 

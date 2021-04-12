@@ -5,7 +5,7 @@ DRAFT
 | Relevant features | Content view |
 | Date started | Not sure when we started talking about this |
 | Date finished |  |
-| Decision status | Done, unless we get new info in user research that makes us want to revisit this |
+| Decision status |  |
 | Summary of outcome | Match the lack of nested paragraph indents in classic eCFR and book |
 
 ## Background/context

@@ -129,8 +129,6 @@ Not in pilot:
 
 * 
 
-Not in pilot: 
-
 # Out of pilot scope; potential next stage
 
 ## Definitions

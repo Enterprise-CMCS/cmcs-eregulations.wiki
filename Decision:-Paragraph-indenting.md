@@ -6,7 +6,7 @@ DRAFT
 | Date started | Not sure when we started talking about this |
 | Date finished |  |
 | Decision status |  |
-| Summary of outcome | Match the lack of nested paragraph indents in classic eCFR and book |
+| Summary of outcome | |
 
 ## Background/context
 
@@ -56,9 +56,7 @@ For reference: [45 CFR 95.611 in classic eCFR](https://www.ecfr.gov/cgi-bin/text
 
 #### User context
 
-Many experienced reg readers are likely to be accustomed to reading the formatting in classic eCFR and the book.
-
-Reg readers (including experienced reg readers) can find it confusing to read the nested paragraphs without the indents as a hint about structure.
+Many experienced reg readers are likely to be accustomed to reading the formatting in classic eCFR and the book. But reg readers (including experienced reg readers) can find it confusing to read the nested paragraphs without the indents as a hint about structure. Our domain SME says that some indenting is needed.
 
 People can arrive at interpretation errors if they don't understand the nesting, especially when skimming the text.
 
@@ -68,8 +66,8 @@ A lot of CMCS staff use classic eCFR, and some use Cornell LII. So far, nobody h
 
 What kind of indenting do we want to provide? None, small, large, or something else?
 
-Currently we are matching eCFR and the book (no indents). This reduces our risk of errors. We may later try to figure out how to provide some assistance to readers for readability.
+Currently we are matching eCFR and the book (no indents). This reduces our risk of errors. We later need to try to figure out how to provide some assistance to readers for readability.
 
 ## Consequences
 
-Some reg readers will find eRegs harder to read and get confused more often.
+For now, some reg readers will find eRegs harder to read and get confused more often.

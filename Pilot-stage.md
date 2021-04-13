@@ -8,7 +8,7 @@ What are the core services we want the eRegs pilot to offer to fulfill stakehold
 
 What do we need to provide to deliver that?
 
-## Web application basics
+## Web application fundamentals
 
 Focus:
 
@@ -16,6 +16,8 @@ Focus:
 * **Site meets baseline accessibility requirements**
 * **Mobile view works at least for core reg text reading (doesn't look broken)**
 * **Structurally, we have baseline best practices for SEO set up**
+* **Site is generally responsive for various sizes of screen**
+* **There is basic reasonable print styling for reg content**
 
 Not in pilot:
 
@@ -59,6 +61,7 @@ Focus:
 Not in pilot: 
 
 * **View reg content by section**
+* **eRegs keeps a list of where you've been and helps you get back to what you've seen (local history, no auth)**
 
 ## Integration of key supplemental content in context with regs
 
@@ -91,6 +94,9 @@ Not in pilot:
 
 * When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
 * **If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default**
+* **Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results**
+* **Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data**
+* **When you click a search result, your search term remains highlighted on the content page**
 
 ## Usable navigation of past reg versions and comparisons between versions (timeline / history)
 
@@ -103,12 +109,13 @@ Focus:
 * **You can see the number of differences counted up for you**
 * **You can go to the next difference**
 * **The left nav table of contents includes indicators for subparts and sections that have changed**
-* **You're able to view a reg part as it was effective on a past date, at minimum using the available annual editions (the official data from the GPO)**
-* **You're able to view a reg part as it was effective on a past date, using both the available annual editions and more granular history data from eCFR**
+* **You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO)**
+* **You're able to view a reg part as it was effective on a past date, using the annual editions plus monthly eCFR data**
 
 Not in pilot: 
 
 * Ability to view proposed versions and compare them
+* **You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules**
 
 ## Helpful and accurate cross-reference links
 
@@ -130,6 +137,10 @@ Not in pilot:
 * 
 
 # Out of pilot scope; potential next stage
+
+## Sharing
+
+* **There's a way to copy the text of a piece of reg with one click. When you paste that text from eRegs to Outlook desktop email on Windows, it looks reasonable (to the degree we're able to control this).**
 
 ## Definitions
 

@@ -48,14 +48,18 @@ Focus:
 * Date of content is visibly displayed
 * Default view of reg content is by subpart, with full part view as a fallback when needed (such as sections that aren't within a subpart)
 * Within a part, you can "jump to section"
+  * **Also jump to other parts?**
 * For any specific reg content you're looking at (more specific than a part), there's a "next" and "previous" button
 * **In any content view, you can see location information (including both the part number and the part name)**
 * **You can toggle collapsing and expanding subparts in the Table of Contents in the left nav sidebar**
 * **You can collapse the left nav sidebar**
 * **The reg part homepage center column can have a table of contents for the latest version, marked with the version/date of the content**
+* **Each reg part homepage can have custom content in the center and right columns**
+* **While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming**
 * **There's a way to copy the URL (that's not just copying the URL bar)**
 * **When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)**
-* **While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming**
+* **Each reg part homepage displays an automated list of recent changes (recent rules) affecting the part**
+  * **Should this also have a list of proposed changes affecting the part?**
 * **Print button for the reg content you're looking at**
 
 Not in pilot: 
@@ -70,6 +74,7 @@ Focus:
 * Ability to display supplemental content that has a link, a title, a category, one or many section + date pairs, and [TBD: what else]
 * A policy SME can write content in a structured way that the system can incorporate (reflecting the content model) [TBD: implementation]
 * Categories of supplemental content have names, weight, and descriptions (captions)
+* **Automated list of related rules**
 
 Not in pilot: 
 
@@ -128,7 +133,8 @@ Focus:
 
 Not in pilot:
 
-* **TBD depending on the outcome of content testing - not sure yet how important certain things are**
+* **TBD about pop-up boxes, tooltips, etc, based on outcome of usability testing**
+* **Additional types of cross-references TBD depending on the outcome of content testing - not sure yet how important certain things are**
 * **When reg text says a reference to the Social Security Act, it links you to the SSA website with that piece of statute**
 * **When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (highlights the range)**
 
@@ -138,6 +144,11 @@ Focus:
 
 * The homepage is customizable
 * The homepage displays a list of parts that are within eRegs
+* **The homepage displays an automated list of recent changes (recent rules) affecting the in-scope parts**
+
+Not in pilot:
+
+* 
 
 # Out of pilot scope
 

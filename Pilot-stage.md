@@ -8,6 +8,19 @@ What are the core services we want the eRegs pilot to offer to fulfill stakehold
 
 What do we need to provide to deliver that?
 
+## Web application basics
+
+Focus:
+
+* **Site works or gracefully degrades on browsers CMS staff use**
+* **Site meets baseline accessibility requirements**
+* **Mobile view works at least for core reg text reading (doesn't look broken)**
+* **Structurally, we have baseline best practices for SEO set up**
+
+Not in pilot:
+
+* **Mobile view with usable access to full features**
+
 ## Content that people trust
 
 Focus:
@@ -17,6 +30,9 @@ Focus:
 * Include Federal Register rule references from the CFR at the ends of sections
 * Indenting that matches eCFR and the book (indent for each new paragraph, no indent for nested paragraphs)
   * **Proposed revision: Indenting for nested paragraphs**
+* **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
+* **Website tells you when it was last updated in general**
+* **Display of paragraph identifiers matching official reg display (parentheses)**
 
 Not in pilot: 
 
@@ -33,6 +49,12 @@ Focus:
 * For any specific reg content you're looking at (more specific than a part), there's a "next" and "previous" button
 * **For any content view, we have location information (including both the part number and the part name)**
 * **You can toggle collapsing and expanding subparts in the Table of Contents in the left nav sidebar**
+* **You can collapse the left nav sidebar**
+* **The reg part homepage center column can have a table of contents for the latest version, marked with the version/date of the content**
+* **There's a way to copy the URL (that's not just copying the URL bar)**
+* **When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)**
+* **While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming**
+* **Print button for whatever reg content you're looking at**
 
 Not in pilot: 
 
@@ -46,9 +68,11 @@ Focus:
 * A policy SME can write content in a structured way that the system can incorporate (reflecting the content model) [TBD: implementation]
 * Categories of supplemental content have names, weight, and descriptions (captions)
 
-Not in pilot (could be done someday): 
+Not in pilot: 
 
 * Supplemental content relates to regulation versions
+* **A set of reg part homepage custom content is associated with a version/date**
+  * **Need to verify whether this makes sense to include in pilot - is it easier to do it this way than not?**
 
 ## Usable keyword search across and within parts
 
@@ -57,10 +81,16 @@ Focus:
 * Global search is available from every page
 * In search results, there's an option to search for your keyword in other tools with a wider scope of information (such as beta eCFR and Medicaid.gov)
 * **There's a way to filter search results by part, no matter how you started the search**
+* **You can search within current part**
+* **Literal keywords in search results are highlighted**
+* **Search is able to search for simple synonyms for your keyword (such as the full version of an abbreviation) and plurals, drawing from an existing source of data**
+* **There's a way to search within a specific version (the content on a specific effective date), no matter how you started the search**
+* **Display search results as a hierarchy according to part and section number**
 
 Not in pilot: 
 
 * When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
+* **If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default**
 
 ## Usable navigation of past reg versions and comparisons between versions (timeline / history)
 
@@ -69,9 +99,12 @@ Focus:
 * Ability to view a past version of a regulation
 * Ability to compare a reg part from one past effective date to another (including comparing to the present version)
 * For any past or current version you're looking at, you can access a link to the Final Rule (including preamble) for that version in the Federal Register
+  * **Need to consider how this applies to annual editions**
 * **You can see the number of differences counted up for you**
 * **You can go to the next difference**
 * **The left nav table of contents includes indicators for subparts and sections that have changed**
+* **You're able to view a reg part as it was effective on a past date, at minimum using the available annual editions (the official data from the GPO)**
+* **You're able to view a reg part as it was effective on a past date, using both the available annual editions and more granular history data from eCFR**
 
 Not in pilot: 
 
@@ -81,7 +114,9 @@ Not in pilot:
 
 Focus:
 
-* 
+* **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (just part and section number)**
+* **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (part, section number, and paragraph or subparagraph, like (a)(1)) - not considering ranges**
+* **When reg text says a reference to a Federal Register notice, it links you to the Federal Register website**
 
 ## Helpful site homepage
 

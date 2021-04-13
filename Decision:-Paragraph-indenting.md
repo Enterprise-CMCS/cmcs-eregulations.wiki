@@ -64,7 +64,7 @@ A lot of CMCS staff use classic eCFR, and some use Cornell LII. So far, nobody h
 
 ## Things we need to decide + options for them
 
-What kind of indenting do we want to provide? None, small, large, or something else?
+### What kind of indenting do we want to provide? None, small, large, or something else?
 
 Currently our mockups have small indents, while our live site is matching eCFR and the book (no indents).
 

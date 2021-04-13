@@ -97,6 +97,8 @@ Not in pilot:
 * **Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results**
 * **Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data**
 * **When you click a search result, your search term remains highlighted on the content page**
+* **Search box has type-ahead search suggestions, drawing from an existing source of data**
+* **Search results display hand-written additional material (such as "related searches"), in addition to keyword results**
 
 ## Usable navigation of past reg versions and comparisons between versions (timeline / history)
 
@@ -124,6 +126,12 @@ Focus:
 * **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (just part and section number)**
 * **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (part, section number, and paragraph or subparagraph, like (a)(1)) - not considering ranges**
 * **When reg text says a reference to a Federal Register notice, it links you to the Federal Register website**
+* **When reg text says a reference to a piece of reg that eRegs does not contain, it links you to that piece of reg in eCFR (just part and section number)**
+
+Not in pilot:
+
+* **When reg text says a reference to the Social Security Act, it links you to the SSA website with that piece of statute**
+* **When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (highlights the range)**
 
 ## Helpful site homepage
 
@@ -141,6 +149,9 @@ Not in pilot:
 ## Sharing
 
 * **There's a way to copy the text of a piece of reg with one click. When you paste that text from eRegs to Outlook desktop email on Windows, it looks reasonable (to the degree we're able to control this).**
+* **There's a way to copy a link to a range of paragraphs**
+* **When people share a link to eRegs on a tool like Slack, there's a meaningful snippet of content**
+* **When you're looking at a piece of reg content, you see labels telling you the citation style info for what you're looking at in a way you can copy-and-paste (subpart, part, section)**
 
 ## Definitions
 

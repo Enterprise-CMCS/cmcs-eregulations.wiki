@@ -3,7 +3,7 @@ DRAFT
 | Thing | Info |
 |-|-|
 | Relevant features | Content view |
-| Date started | Not sure when we started talking about this |
+| Date started | 2021-04-12 |
 | Date finished |  |
 | Decision status |  |
 | Summary of outcome | |
@@ -66,7 +66,11 @@ A lot of CMCS staff use classic eCFR, and some use Cornell LII. So far, nobody h
 
 What kind of indenting do we want to provide? None, small, large, or something else?
 
-Currently we are matching eCFR and the book (no indents). This reduces our risk of errors, but it means some reg readers will find eRegs harder to read and get confused more often. We later need to try to figure out how to provide some assistance to readers for readability.
+Currently our mockups have small indents, while our live site is matching eCFR and the book (no indents).
+
+No indents reduces our risk of errors, but it means some reg readers will find eRegs harder to read and get confused more often.
+
+We should provide small indents to help readers interpret the regs.
 
 ## Consequences
 

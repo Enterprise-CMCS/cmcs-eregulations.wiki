@@ -2,7 +2,7 @@ Overall goal of this doc: agree upon feature set - minimize surprises.
 
 **Bold** means an addition or change that needs review
 
-# In pilot scope
+# Pilot scope
 
 What are the core services we want the eRegs pilot to offer to fulfill stakeholder needs?
 
@@ -11,13 +11,13 @@ What do we need to provide to deliver that?
 ## Web application fundamentals
 
 Focus:
-
+* **Site meets accessibility requirements**
 * **Site works or gracefully degrades on browsers CMS staff use**
-* **Site meets baseline accessibility requirements**
-* **Mobile view works at least for core reg text reading (doesn't look broken)**
-* **Structurally, we have baseline best practices for SEO set up**
-* **Site is generally responsive for various sizes of screen**
-* **There is basic reasonable print styling for reg content**
+* **Site is responsive for various sizes of screen**
+* **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
+* **Mobile view works for reading reg text**
+* **There is basic print styling for reg content**
+* **We have basic best practices for SEO**
 
 Not in pilot:
 
@@ -31,14 +31,14 @@ Focus:
 * Display appropriate disclaimer always
 * Include Federal Register rule references from the CFR at the ends of sections
 * Indenting that matches eCFR and the book (indent for each new paragraph, no indent for nested paragraphs)
-  * **Proposed revision: Indenting for nested paragraphs**
-* **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
-* **Website tells you when it was last updated in general**
-* **Display of paragraph identifiers matching official reg display (parentheses)**
+  * **Proposed revision: Nested paragraphs are indented**
+* **Website tells you when reg content was last updated**
+* **Paragraph identifier style matches official reg style (parentheses)**
+* **Include "Authority", "Scope", and "Editorial Note" info from the CFR**
 
 Not in pilot: 
 
-* 
+* **Regulations outside Title 42 relevant to Medicaid and CHIP (such as Title 45 Part 95)**
 
 ## Usable navigation of parts, subparts, and sections
 
@@ -49,14 +49,14 @@ Focus:
 * Default view of reg content is by subpart, with full part view as a fallback when needed (such as sections that aren't within a subpart)
 * Within a part, you can "jump to section"
 * For any specific reg content you're looking at (more specific than a part), there's a "next" and "previous" button
-* **For any content view, we have location information (including both the part number and the part name)**
+* **In any content view, you can see location information (including both the part number and the part name)**
 * **You can toggle collapsing and expanding subparts in the Table of Contents in the left nav sidebar**
 * **You can collapse the left nav sidebar**
 * **The reg part homepage center column can have a table of contents for the latest version, marked with the version/date of the content**
 * **There's a way to copy the URL (that's not just copying the URL bar)**
 * **When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)**
 * **While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming**
-* **Print button for whatever reg content you're looking at**
+* **Print button for the reg content you're looking at**
 
 Not in pilot: 
 
@@ -105,14 +105,13 @@ Not in pilot:
 Focus:
 
 * Ability to view a past version of a regulation
-* Ability to compare a reg part from one past effective date to another (including comparing to the present version)
+* Ability to compare a reg part from one past date to another (including comparing to the present version)
 * For any past or current version you're looking at, you can access a link to the Final Rule (including preamble) for that version in the Federal Register
-  * **Need to consider how this applies to annual editions**
+  * **Need to consider how this applies to annual or month-by-month changes (instead of rule-by-rule changes)**
 * **You can see the number of differences counted up for you**
 * **You can go to the next difference**
 * **The left nav table of contents includes indicators for subparts and sections that have changed**
-* **You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO)**
-* **You're able to view a reg part as it was effective on a past date, using the annual editions plus monthly eCFR data**
+* **You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO) plus date from eCFR (monthly)**
 
 Not in pilot: 
 
@@ -123,13 +122,13 @@ Not in pilot:
 
 Focus:
 
-* **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (just part and section number)**
 * **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (part, section number, and paragraph or subparagraph, like (a)(1)) - not considering ranges**
 * **When reg text says a reference to a Federal Register notice, it links you to the Federal Register website**
 * **When reg text says a reference to a piece of reg that eRegs does not contain, it links you to that piece of reg in eCFR (just part and section number)**
 
 Not in pilot:
 
+* **TBD depending on the outcome of content testing - not sure yet how important certain things are**
 * **When reg text says a reference to the Social Security Act, it links you to the SSA website with that piece of statute**
 * **When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (highlights the range)**
 
@@ -140,11 +139,7 @@ Focus:
 * The homepage is customizable
 * The homepage displays a list of parts that are within eRegs
 
-Not in pilot: 
-
-* 
-
-# Out of pilot scope; potential next stage
+# Out of pilot scope
 
 ## Sharing
 
@@ -155,3 +150,7 @@ Not in pilot:
 
 ## Definitions
 
+* **Each part can have a set of definitions data (terms that should be defined and the paragraphs they should link to)**
+* **There is a way to author the definitions data (to select the terms that should be defined and the paragraphs they should link to)**
+* **A definition inline links to its source location in the reg content (a specific paragraph from the definitions list within the reg)**
+* **A definition inline presents a preview of its text**

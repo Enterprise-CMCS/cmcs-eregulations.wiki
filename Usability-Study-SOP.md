@@ -6,9 +6,9 @@
 
 ***
 
-## Draft usability study topics
+## List [Draft] possible usability study topics
 
-**Title:** Draft usability study topics for [round X]
+**Title:** List possible usability study topics for [round X]
 
 In order to recruit study participants aligned with our goals, we need to sketch our possibilities for what to test and make the best determination we can with the information that we have.
 
@@ -54,9 +54,9 @@ This includes identifying a dry run participant from our coworkers, reaching out
 
 * We've filled sufficient interview spots with appropriate participants (ideal is 5; we do the best we can)
 
-## Sketch usability study
+## Identify usability study scope and goals
 
-**Title:** Sketch usability study ([KEYWORDS])
+**Title:** Outline usability study, scope, and goals ([KEYWORDS])
 
 In order to gather the data that we need, we need to have a sketch for what to test and (broadly) how.
 
@@ -76,9 +76,9 @@ This should be 2 weeks ahead of target study week.
 
 * The team has documented shared goals and ideas for upcoming test (sufficient for people to start drafting the plan document)
 
-## Write usability plan 
+## Write usability study plan 
 
-**Title:** Write usability plan ([KEYWORDS])
+**Title:** Write usability study plan ([KEYWORDS])
 
 In order to gather the data that we need, we need to have a specific plan for what to test and how.
 
@@ -98,6 +98,8 @@ Start work from a template [until we have a template, may be a previous doc].
 * We have a written usability plan that has been reviewed by at least another team member, sufficient for dry run.
 
 ## Conduct dry-run session
+
+**Title:** Conduct dry-run session ([KEYWORDS])
 
 In order to have well-planned usability study sessions, we want to try out our plan/script on a coworker before we use it with our key participants.
 

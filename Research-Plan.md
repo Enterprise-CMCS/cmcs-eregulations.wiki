@@ -147,8 +147,9 @@ Features and prioritization identified through generative research in the first 
 
 | Round   | Planning          | Recruitment       | Testing           |
 |---------|-------------------|-------------------|-------------------|
-| Round 1 | Jan. 25 - Feb 3    | Feb. 1 - Feb.19    | Feb. 8 - Feb. 24  |
-| Round 2 | Feb. 22 - Feb 26. | Feb. 22 - Mar. 12 | Mar. 1 - Mar. 12  |
-| Round 3 | Mar. 8 - Mar 19    | Mar. 8 - April 2  | Mar. 29 - Apr. 9 |
+| Round 1 | Jan 25 - Feb 3    | Feb 1 - Feb 19    | Feb 8 - Feb 24  |
+| Round 2 | Feb 22 - Feb 26 | Feb 22 - Mar 12 | Mar 1 - Mar 12  |
+| Round 3 | Mar 8 - Mar 19    | Mar 8 - Apr 2  | Mar 29 - Apr 9 |
+| Round 4 | Apr 19 - Apr 23    | Apr 5 - April 23  | Apr 26 - Apr 30 |
 
 Features will be refined and prioritized continuously in response to user feedback, but some early identified features are listed alphabetically below. For more information, please see the [Feature list](https://docs.google.com/spreadsheets/d/1T_R2aYUnSs_u7JEHALtXEavGRmVdl1tAYmaNIySIDgY/edit#gid=0)

@@ -172,7 +172,7 @@ List of sessions:
 * Every planned session has a planned facilitator and note-taker
 * The sessions for this round are completed, including debrief sessions
 
-## Synthesize data
+## Synthesize data for findings and recommendations
 
 **Title:** Synthesize usability study data ([KEYWORDS])
 

@@ -34,7 +34,9 @@ Focus:
   * **Proposed revision: Nested paragraphs are indented**
 * **Website tells you when reg content was last updated**
 * **Paragraph identifier style matches official reg style (parentheses)**
+* **Footnotes, formulas, and tables are readable**
 * **Include "Authority", "Scope", and "Editorial Note" info from the CFR**
+  * **But these can just be copied into reg part homepages as custom content, instead of needing to be automated**
 
 Not in pilot: 
 

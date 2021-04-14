@@ -65,7 +65,8 @@ Focus:
 Not in pilot: 
 
 * **View reg content by section**
-* **eRegs keeps a list of where you've been and helps you get back to what you've seen (local history, no auth)**
+* **eRegs tracks and keeps a list of where you've been and helps you get back to what you've seen (local history, no auth)**
+* **People can add lightweight "bookmarks" for reg pieces that are saved locally**
 
 ## Integration of key supplemental content in context with regs
 
@@ -97,11 +98,11 @@ Focus:
 
 Not in pilot: 
 
+* **Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data [thesaurus]**
+* **Search results display hand-written additional material (such as "related searches"), in addition to keyword results [thesaurus]**
+* **Search box has type-ahead search suggestions, drawing from an existing source of data [thesaurus]**
 * **Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results**
-* **Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data**
-* **Search box has type-ahead search suggestions, drawing from an existing source of data**
 * **When you click a search result, your search term remains highlighted on the content page**
-* **Search results display hand-written additional material (such as "related searches"), in addition to keyword results**
 * When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
 * **If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default**
 
@@ -163,9 +164,28 @@ Not in pilot:
 * **When people share a link to eRegs on a tool like Slack, there's a meaningful snippet of content**
 * **When you're looking at a piece of reg content, you see labels telling you the citation style info for what you're looking at in a way you can copy-and-paste (subpart, part, section)**
 
+## Easy-to-use authoring for all custom content
+
+* **Including custom content on reg part homepages**
+
 ## Definitions
 
 * **Each part can have a set of definitions data (terms that should be defined and the paragraphs they should link to)**
 * **There is a way to author the definitions data (to select the terms that should be defined and the paragraphs they should link to)**
 * **A definition inline links to its source location in the reg content (a specific paragraph from the definitions list within the reg)**
 * **A definition inline presents a preview of its text**
+
+## Thesaurus
+
+* **We display a list of the custom content we use to power our thesaurus in search (groups of terms + regs they are associated with), as a reference and to support oversight**
+
+## Teaching people to use regs
+
+* **There is unobtrusive inline/embedded content throughout eRegs that provides tips to help new reg readers learn how to use regs, such as explaining NPRMs, Reserved, etc**
+* **We offer recorded video demos of how to do various tasks with eRegs**
+
+## Authenticated personal experience
+
+* **Add annotations to pieces of reg text**
+* **Label pieces of reg text with personal keywords and view by label**
+* **Tracked history and bookmarked regs are persistent, not dependent on local storage**

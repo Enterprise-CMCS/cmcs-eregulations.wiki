@@ -8,7 +8,7 @@
 
 ## Draft possible usability study topics
 
-**Title:** Draft possible usability study topics for ([KEYWORDS])
+**Title:** Draft possible usability study topics ([KEYWORDS])
 
 In order to recruit study participants aligned with our goals, we need to sketch our possibilities for what to test and make the best determination we can with the information that we have.
 
@@ -56,7 +56,7 @@ This includes identifying a dry run participant from our coworkers, reaching out
 
 ## Identify usability study scope and goals
 
-**Title:** Outline usability study, scope, and goals ([KEYWORDS])
+**Title:** Identify usability study scope and goals ([KEYWORDS])
 
 In order to gather the data that we need, we need to have a sketch for what to test and (broadly) how.
 
@@ -172,9 +172,9 @@ List of sessions:
 * Every planned session has a planned facilitator and note-taker
 * The sessions for this round are completed, including debrief sessions
 
-## Analyze research
+## Synthesize data
 
-**Title:** Analyze usability sessions ([KEYWORDS])
+**Title:** Synthesize usability study data ([KEYWORDS])
 
 In order to produce recommendations about [KEYWORDS], we need to analyze our data. This should be aligned with our usability study plan: [LINK]
 
@@ -185,7 +185,7 @@ This should be the week after the study.
 * Compile data from all sessions
 * Conduct affinity mapping (synthesis)
   * Positive and negative themes, participant suggestions, usability issues, and/or bugs
-* Tally metrics
+* Tally metrics, if any
   * Typically the [task success rate](https://www.nngroup.com/articles/success-rate-the-simplest-usability-metric/)
 * Write key findings and recommendations document, including key screenshots
 * Find a time for a review with the team

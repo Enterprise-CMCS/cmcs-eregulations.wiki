@@ -6,9 +6,9 @@
 
 ***
 
-## List [Draft] possible usability study topics
+## Draft possible usability study topics
 
-**Title:** List possible usability study topics for [round X]
+**Title:** Draft possible usability study topics for ([KEYWORDS])
 
 In order to recruit study participants aligned with our goals, we need to sketch our possibilities for what to test and make the best determination we can with the information that we have.
 

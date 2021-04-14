@@ -97,13 +97,13 @@ Focus:
 
 Not in pilot: 
 
-* When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
-* **If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default**
 * **Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results**
 * **Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data**
-* **When you click a search result, your search term remains highlighted on the content page**
 * **Search box has type-ahead search suggestions, drawing from an existing source of data**
+* **When you click a search result, your search term remains highlighted on the content page**
 * **Search results display hand-written additional material (such as "related searches"), in addition to keyword results**
+* When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
+* **If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default**
 
 ## Usable navigation of past reg versions and comparisons between versions (timeline / history)
 
@@ -116,11 +116,13 @@ Focus:
 * **You can see the number of differences counted up for you**
 * **You can go to the next difference**
 * **The left nav table of contents includes indicators for subparts and sections that have changed**
-* **You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO) plus date from eCFR (monthly)**
+* **You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO) plus data from eCFR (monthly)**
+* **We tell the user when there is a future-effective version of the content they are viewing (including a link to see it)**
 
 Not in pilot: 
 
-* Ability to view proposed versions and compare them
+* **We tell the user when there is a proposed change that affects the content they are viewing (including a link to the NPRM)**
+* Ability to view proposed versions and compare them within eRegs
 * **You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules**
 
 ## Helpful and accurate cross-reference links
@@ -130,25 +132,27 @@ Focus:
 * **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (part, section number, and paragraph or subparagraph, like (a)(1)) - not considering ranges**
 * **When reg text says a reference to a Federal Register notice, it links you to the Federal Register website**
 * **When reg text says a reference to a piece of reg that eRegs does not contain, it links you to that piece of reg in eCFR (just part and section number)**
+* **There is a way to author arbitrary cross-reference data: a specific phrase in the reg content always matches to a specific link (for example, [Part B of title XI of the Act](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim), [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56), [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc))**
+  * **Need to learn more from usability testing, but likely important**
 
 Not in pilot:
 
 * **TBD about pop-up boxes, tooltips, etc, based on outcome of usability testing**
 * **Additional types of cross-references TBD depending on the outcome of content testing - not sure yet how important certain things are**
-* **When reg text says a reference to the Social Security Act, it links you to the SSA website with that piece of statute**
 * **When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (highlights the range)**
 
 ## Helpful site homepage
 
 Focus:
 
-* The homepage is customizable
+* The homepage has customizable content areas
 * The homepage displays a list of parts that are within eRegs
 * **The homepage displays an automated list of recent changes (recent rules) affecting the in-scope parts**
+  * **Maybe also proposed rules?**
 
 Not in pilot:
 
-* 
+* **The homepage provides a plain language description for each part**
 
 # Out of pilot scope
 

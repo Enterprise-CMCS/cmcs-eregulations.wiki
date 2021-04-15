@@ -117,7 +117,7 @@ This should be a minimum of 1 week ahead of target study week.
 * We've run a dry run session.
 * We've incorporated what we learned into our plan (and other materials as needed, such as designs).
 
-## Collect and manage data 
+## Gather and manage data 
 
 **Title:** Gather data for usability sessions ([KEYWORDS])
 

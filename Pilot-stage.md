@@ -17,11 +17,12 @@ Focus:
 * **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
 * **Mobile view works for reading reg text**
 * **There is basic print styling for reg content**
-* **We have basic best practices for SEO**
+* **Some way to ensure it's not fully public at this stage**
 
 Not in pilot:
 
 * **Mobile view with usable access to full features**
+* **Site uses best practices for SEO**
 
 ## Content that people trust
 

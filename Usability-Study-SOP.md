@@ -54,11 +54,11 @@ This includes identifying a dry run participant from our coworkers, reaching out
 
 * We've filled sufficient interview spots with appropriate participants (ideal is 5; we do the best we can)
 
-## Identify usability study scope and goals
+## Plan usability study scope and goals
 
-**Title:** Identify usability study scope and goals ([KEYWORDS])
+**Title:** Plan usability study scope and goals ([KEYWORDS])
 
-In order to gather the data that we need, we need to have a sketch for what to test and (broadly) how.
+In order to gather the data that we need, we need to have a rough plan for what to test and (broadly) how.
 
 This should be 2 weeks ahead of target study week.
 

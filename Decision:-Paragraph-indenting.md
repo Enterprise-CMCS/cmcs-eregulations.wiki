@@ -74,3 +74,6 @@ We should provide small indents to help readers interpret the regs.
 
 ## Consequences
 
+Make a test version of the most sticky and complicated indenting we believe is realistic for our regs and test it with our current design, including the ones where you have italic 1s and 2s.
+
+We have to implement indenting.

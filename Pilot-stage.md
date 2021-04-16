@@ -17,7 +17,7 @@ Focus:
 * **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
 * **Mobile view works for reading reg text**
 * **There is basic print styling for reg content**
-* **Some way to ensure it's not fully public at this stage**
+* **[Maybe? Trying to find out] Some way to ensure it's not fully public at this stage**
 
 Not in pilot:
 

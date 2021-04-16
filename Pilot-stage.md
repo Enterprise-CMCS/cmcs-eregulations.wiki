@@ -1,3 +1,7 @@
+convert toward outcome-oriented items
+
+----
+
 Overall goal of this doc: agree upon feature set - minimize surprises.
 
 **Bold** means an addition or change that needs review
@@ -11,18 +15,17 @@ What do we need to provide to deliver that?
 ## Web application fundamentals
 
 Focus:
-* **Site meets accessibility requirements**
-* **Site works or gracefully degrades on browsers CMS staff use**
-* **Site is responsive for various sizes of screen**
-* **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
-* **Mobile view works for reading reg text**
-* **There is basic print styling for reg content**
-* **Site is intended to be fully public, can be temporarily limited to CMS while building buy-in and trust**
+* Site meets CMS accessibility requirements
+* Site works or gracefully degrades on browsers CMS staff use
+* Site is responsive for various sizes of screen
+* There's a way for people using this to give us feedback, suggestions, report bugs, etc
+* Mobile view works for reading reg text
+* There is basic print styling for reg content
 
 Not in pilot:
 
-* **Mobile view with usable access to full features**
-* **Site uses best practices for SEO**
+* Mobile view with usable access to full features
+* Site uses best practices for SEO
 
 ## Content that people trust
 
@@ -31,17 +34,14 @@ Focus:
 * Use eCFR content (rewrite parser)
 * Display appropriate disclaimer always
 * Include Federal Register rule references from the CFR at the ends of sections
-* Indenting that matches eCFR and the book (indent for each new paragraph, no indent for nested paragraphs)
-  * **Proposed revision: Nested paragraphs are indented**
-* **Website tells you when reg content was last updated**
-* **Paragraph identifier style matches official reg style (parentheses)**
-* **Footnotes, formulas, and tables are readable**
-* **Include "Authority", "Scope", and "Editorial Note" info from the CFR**
-  * **But these can just be copied into reg part homepages as custom content, instead of needing to be automated**
+* Nested paragraphs are indented
+* Website tells you when reg content was last updated
+* Footnotes, formulas, and tables are readable
+* Include "Authority", "Scope", and "Editorial Note" info from the CFR
 
 Not in pilot: 
 
-* **Regulations outside Title 42 relevant to Medicaid and CHIP (such as Title 45 Part 95)**
+* Regulations outside Title 42 relevant to Medicaid and CHIP (such as Title 45 Part 95)
 
 ## Usable navigation of parts, subparts, and sections
 
@@ -50,26 +50,23 @@ Focus:
 * Each paragraph can be independently referenced by an anchor link in the URL
 * Date of content is visibly displayed
 * Default view of reg content is by subpart, with full part view as a fallback when needed (such as sections that aren't within a subpart)
-* Within a part, you can "jump to section"
-  * **Also jump to other parts?**
+* Within a part, you can jump to another or another part
 * For any specific reg content you're looking at (more specific than a part), there's a "next" and "previous" button
-* **In any content view, you can see location information (including both the part number and the part name)**
-* **You can toggle collapsing and expanding subparts in the Table of Contents in the left nav sidebar**
-* **You can collapse the left nav sidebar**
-* **The reg part homepage center column can have a table of contents for the latest version, marked with the version/date of the content**
-* **Each reg part homepage can have custom content in the center and right columns**
-* **While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming**
-* **There's a way to copy the URL (that's not just copying the URL bar)**
-* **When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)**
-* **Each reg part homepage displays an automated list of recent changes (recent rules) affecting the part**
-  * **Should this also have a list of proposed changes affecting the part?**
-* **Print button for the reg content you're looking at**
+* In any content view, you can see location information (including both the part number and the part name)
+* You can get more room to read reg text by collapsing other info
+* The reg part homepage center column can have a table of contents for the latest version, marked with the version/date of the content
+* Each reg part homepage can have custom content in the center and right columns
+* While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming
+* There's a way to copy the URL (that's not just copying the URL bar)
+* When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)
+* Each reg part homepage displays an automated list of recent changes (recent rules) and proposed changes affecting the part
+* Print button for the reg content you're looking at
 
 Not in pilot: 
 
-* **View reg content by section**
-* **eRegs tracks and keeps a list of where you've been and helps you get back to what you've seen (local history, no auth)**
-* **People can add lightweight "bookmarks" for reg pieces that are saved locally**
+* View reg content by section
+* eRegs tracks and keeps a list of where you've been and helps you get back to what you've seen (local history, no auth)
+* People can add lightweight "bookmarks" for reg pieces that are saved locally
 
 ## Integration of key supplemental content in context with regs
 

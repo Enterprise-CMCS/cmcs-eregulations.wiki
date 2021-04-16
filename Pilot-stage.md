@@ -1,4 +1,5 @@
 convert toward outcome-oriented items
+maybe put de-priority things into another doc
 
 ----
 
@@ -72,16 +73,14 @@ Not in pilot:
 
 Focus:
 
-* Ability to display supplemental content that has a link, a title, a category, one or many section + date pairs, and [TBD: what else]
+* Ability to display supplemental content that has a link, a title, a category, one or many section + date pairs
 * A policy SME can write content in a structured way that the system can incorporate (reflecting the content model) [TBD: implementation]
 * Categories of supplemental content have names, weight, and descriptions (captions)
-* **Automated list of related rules**
+* Automated list of related rules
 
 Not in pilot: 
 
 * Supplemental content relates to regulation versions
-* **A set of reg part homepage custom content is associated with a version/date**
-  * **Need to verify whether this makes sense to include in pilot - is it easier to do it this way than not?**
 
 ## Usable keyword search across and within parts
 
@@ -89,22 +88,22 @@ Focus:
 
 * Global search is available from every page
 * In search results, there's an option to search for your keyword in other tools with a wider scope of information (such as beta eCFR and Medicaid.gov)
-* **There's a way to filter search results by part, no matter how you started the search**
-* **You can search within current part**
-* **Literal keywords in search results are highlighted**
-* **Search is able to search for simple synonyms for your keyword (such as the full version of an abbreviation) and plurals, drawing from an existing source of data**
-* **There's a way to search within a specific version (the content on a specific effective date), no matter how you started the search**
-* **Display search results as a hierarchy according to part and section number**
+* There's a way to filter search results by part, no matter how you started the search
+* You can search within current part
+* Search includes search for simple plurals
+* Literal keywords in search results are highlighted
 
 Not in pilot: 
 
-* **Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data [thesaurus]**
-* **Search results display hand-written additional material (such as "related searches"), in addition to keyword results [thesaurus]**
-* **Search box has type-ahead search suggestions, drawing from an existing source of data [thesaurus]**
-* **Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results**
-* **When you click a search result, your search term remains highlighted on the content page**
+* Display search results as a hierarchy according to part and section number
+* Search is able to search for simple synonyms for your keyword (such as the full version of an abbreviation), drawing from an existing source of data
+* Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data [thesaurus]
+* Search results display hand-written additional material (such as "related searches"), in addition to keyword results [thesaurus]
+* Search box has type-ahead search suggestions, drawing from an existing source of data [thesaurus]
+* Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results
+* When you click a search result, your search term remains highlighted on the content page (and the highlights can be dismissed)
 * When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
-* **If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default**
+* If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default
 
 ## Usable navigation of past reg versions and comparisons between versions (timeline / history)
 
@@ -112,48 +111,48 @@ Focus:
 
 * Ability to view a past version of a regulation
 * Ability to compare a reg part from one past date to another (including comparing to the present version)
-* For any past or current version you're looking at, you can access a link to the Final Rule (including preamble) for that version in the Federal Register
-  * **Need to consider how this applies to annual or month-by-month changes (instead of rule-by-rule changes)**
-* **You can see the number of differences counted up for you**
-* **You can go to the next difference**
-* **The left nav table of contents includes indicators for subparts and sections that have changed**
-* **You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO) plus data from eCFR (monthly)**
-* **We tell the user when there is a future-effective version of the content they are viewing (including a link to see it)**
+* For any past or current version you're looking at, you can access a link to the Final Rule (including preamble) that gives context for that version in the Federal Register
+* You can see the number of differences counted up for you
+* You can go to the next difference
+* The left nav table of contents includes indicators for subparts and sections that have changed
+* You're able to view a reg part as it was effective on a past date, using the annual editions (the official data from the GPO) plus data from eCFR (monthly)
+
+Maybe:
+
+* We tell the user when there is a final rule that has content that will become effective in the future for the part they're looking at (needs design story)
 
 Not in pilot: 
 
-* **We tell the user when there is a proposed change that affects the content they are viewing (including a link to the NPRM)**
+* We tell the user when there is a proposed change that affects the part they are viewing (including a link to the NPRM)
+* Ability to view final but future-effective versions and compare them within eRegs
 * Ability to view proposed versions and compare them within eRegs
-* **You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules**
+* You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules
 
 ## Helpful and accurate cross-reference links
 
 Focus:
 
-* **When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (part, section number, and paragraph or subparagraph, like (a)(1)) - not considering ranges**
-* **When reg text says a reference to a Federal Register notice, it links you to the Federal Register website**
-* **When reg text says a reference to a piece of reg that eRegs does not contain, it links you to that piece of reg in eCFR (just part and section number)**
-* **There is a way to author arbitrary cross-reference data: a specific phrase in the reg content always matches to a specific link (for example, [Part B of title XI of the Act](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim), [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56), [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc))**
-  * **Need to learn more from usability testing, but likely important**
+* When reg text says a reference to a piece of reg that eRegs contains, it links you to it within eRegs (part, section number, and paragraph or subparagraph, like (a)(1)) - not considering ranges
+* In reg end-of-section citations, Federal Register notice citations links you to the Federal Register website
+* When reg text says a reference to a piece of reg that eRegs does not contain, it links you to that piece of reg in eCFR (just part and section number)
 
 Not in pilot:
 
-* **TBD about pop-up boxes, tooltips, etc, based on outcome of usability testing**
-* **Additional types of cross-references TBD depending on the outcome of content testing - not sure yet how important certain things are**
-* **When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (highlights the range)**
+* There is a way to author arbitrary cross-reference data: a specific phrase in the reg content always matches to a specific link (for example, [Part B of title XI of the Act](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim), [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56), [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc))
+* TBD about pop-up boxes, tooltips, etc, based on outcome of usability testing
+* When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (such as highlighting the range)
 
 ## Helpful site homepage
 
 Focus:
 
-* The homepage has customizable content areas
+* The homepage has customizable content areas (separate from the list of parts)
 * The homepage displays a list of parts that are within eRegs
-* **The homepage displays an automated list of recent changes (recent rules) affecting the in-scope parts**
-  * **Maybe also proposed rules?**
+* The homepage displays an automated list of recent changes (recent rules) and proposed changes affecting the in-scope parts
 
 Not in pilot:
 
-* **The homepage provides a plain language description for each part**
+* The homepage provides a plain language description for each part
 
 # Out of pilot scope
 

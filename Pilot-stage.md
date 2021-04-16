@@ -17,7 +17,7 @@ Focus:
 * **There's a way for people using this to give us feedback, suggestions, report bugs, etc**
 * **Mobile view works for reading reg text**
 * **There is basic print styling for reg content**
-* **[Maybe? Trying to find out] Some way to ensure it's not fully public at this stage**
+* **Site is intended to be fully public, can be temporarily limited to CMS while building buy-in and trust**
 
 Not in pilot:
 

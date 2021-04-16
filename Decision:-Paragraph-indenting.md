@@ -1,12 +1,10 @@
-DRAFT
-
 | Thing | Info |
 |-|-|
 | Relevant features | Content view |
 | Date started | 2021-04-12 |
-| Date finished |  |
-| Decision status |  |
-| Summary of outcome | |
+| Date finished | 2021-04-16 |
+| Decision status | Done |
+| Summary of outcome | Indents |
 
 ## Background/context
 

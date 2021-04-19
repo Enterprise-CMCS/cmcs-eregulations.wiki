@@ -9,7 +9,7 @@ DRAFT
 | Social Security Act | House.gov (Office of the Law Revision Counsel) | Relevant SSA.gov web page |
 | Rehabilitation Act | House.gov (Office of the Law Revision Counsel) | Same as #1 |
 | Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) | uscode.house.gov with relevant page number |
-| State Medicaid Manual | Linked to CMS.gov page | Linked directly to CMS.gov Word doc |
+| State Medicaid Manual | Linked to CMS.gov page | Same as #1 |
 | Names of government offices/departments | Linked to their official websites (except CMS and HHS) | Not linked |
 | Other potential definitions not explicitly in text | Not linked | Same as #1 |
 

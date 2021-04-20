@@ -58,7 +58,7 @@
 
 ### §433.114   Procedures for obtaining initial approval; notice of decision.
 
-(a) To obtain initial approval, the Medicaid agency must inform CMS in writing that the system meets the conditions specified in [§433.116(c) through (i)](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/433/Subpart-C/2020-28567/#433-116-c)
+(a) To obtain initial approval, the Medicaid agency must inform CMS in writing that the system meets the conditions specified in [§433.116(c) through (i)](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/433/Subpart-C/2020-28567/#433-116-c).
 
 (b) If CMS disapproves the system, the notice will include all of the following information:
 

@@ -157,7 +157,7 @@
 
 ### §433.114   Procedures for obtaining initial approval; notice of decision.
 
-(a) To obtain initial approval, the Medicaid agency must inform CMS in writing that the system meets the conditions specified in [§433.116(c)](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/433/Subpart-C/2020-28567/#433-116-c) through [(i)](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/433/Subpart-C/2020-28567/#433-116-i).
+(a) To obtain initial approval, the Medicaid agency must inform CMS in writing that the system meets the conditions specified in [§433.116(c) through (i)](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/433/Subpart-C/2020-28567/#433-116-c).
 
 (b) If CMS disapproves the system, the notice will include all of the following information:
 
@@ -202,6 +202,7 @@
 |-|-|-|
 | Reg content in eRegs | eRegs link to relevant portion (in subpart view), except when it's in the same section | Same as #1 |
 | Reg content not in eRegs | eCFR subpart page | Beta eCFR subpart page |
+| Range of reg content | Link whole phrase; link to first piece of range | Same as #1 |
 | Old rules | PDFs from Federal Register or Library of Congress | Federal Register citation URLs (requires reader to click a link there to get to the reg PDF) |
 | Newer rules | govinfo.gov PDFs | Federal Register links with long descriptive URLs |
 | Social Security Act | House.gov (Office of the Law Revision Counsel) | Relevant SSA.gov web page |

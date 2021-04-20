@@ -196,7 +196,7 @@
 ---
 ---
 
-# Table
+# Types of links
 
 | Type of thing | Variation #1 | Variation #2 |
 |-|-|-|

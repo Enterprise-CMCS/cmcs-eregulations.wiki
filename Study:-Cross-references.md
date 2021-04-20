@@ -18,7 +18,7 @@
 
 (6) The Department has a royalty free, non-exclusive, and irrevocable license to reproduce, publish, or otherwise use and authorize others to use, for Federal Government purposes, software, modifications to software, and documentation that is designed, developed, installed or enhanced with 90 percent FFP.
 
-(7) The costs of the system are determined in accordance with [45 CFR 75, subpart E](https://www.ecfr.gov/cgi-bin/text-idx?SID=50b367853bd1e8510dcc7815cd5c54dc&mc=true&node=pt45.1.75&rgn=div5#sp45.1.75.e).
+(7) The costs of the system are determined in accordance with [45 CFR 75, subpart E](https://www.ecfr.gov/cgi-bin/text-idx?SID=2e4e39177f04818eefc433b7777db0e9&mc=true&node=sp45.1.75.e&rgn=div6).
 
 (8) The Medicaid agency agrees in writing to use the system for the period of time specified in the advance planning document approved by CMS or for any shorter period of time that CMS determines justifies the Federal funds invested.
 
@@ -28,7 +28,7 @@
 
 (11) Align to, and advance increasingly, in MITA maturity for business, architecture, and data.
 
-(12) The agency ensures alignment with, and incorporation of, industry standards adopted by the [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc) in accordance with [45 CFR part 170, subpart B](https://www.ecfr.gov/cgi-bin/text-idx?SID=295babcc24e2a53e952d78070cb29d35&mc=true&node=pt45.2.170&rgn=div5#sp45.2.170.b): The HIPAA privacy, security and transaction standards; accessibility standards established under [section 508 of the Rehabilitation Act](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim), or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56); and standards and protocols adopted by the Secretary under [section 1561 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=187).
+(12) The agency ensures alignment with, and incorporation of, industry standards adopted by the [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc) in accordance with [45 CFR part 170, subpart B](https://www.ecfr.gov/cgi-bin/text-idx?SID=17c84dc0e112f1ba62322b10a7bcce88&mc=true&node=sp45.2.170.b&rgn=div6): The HIPAA privacy, security and transaction standards; accessibility standards established under [section 508 of the Rehabilitation Act](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim), or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56); and standards and protocols adopted by the Secretary under [section 1561 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=187).
 
 (13) Promote sharing, leverage, and reuse of Medicaid technologies and systems within and among States.
 
@@ -201,7 +201,7 @@
 | Type of thing | Variation #1 | Variation #2 |
 |-|-|-|
 | Reg content in eRegs | eRegs link to relevant portion (in subpart view), except when it's in the same section | Same as #1 |
-| Reg content not in eRegs | eCFR full part page, linked to relevant portion | Beta eCFR full part page, linked to relevant portion |
+| Reg content not in eRegs | eCFR subpart page | Beta eCFR subpart page |
 | Old rules | PDFs from Federal Register or Library of Congress | Federal Register citation URLs (requires reader to click a link there to get to the reg PDF) |
 | Newer rules | govinfo.gov PDFs | Federal Register links with long descriptive URLs |
 | Social Security Act | House.gov (Office of the Law Revision Counsel) | Relevant SSA.gov web page |

@@ -200,6 +200,19 @@
 
 | Type of link | Variation #1 | Variation #2 |
 |-|-|-|
+| **State Medicaid Manual** | [State Medicaid Manual on CMS.gov](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Paper-Based-Manuals-Items/CMS021927) | Not Linked |
+| **Social Security Act** | [House.gov](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim) (Office of the Law Revision Counsel) | [Relevant SSA.gov web page](https://www.ssa.gov/OP_Home/ssact/title11/1151.htm) |
+| **Reg content not in eRegs** | [eCFR subpart page](https://www.ecfr.gov/cgi-bin/text-idx?SID=2e4e39177f04818eefc433b7777db0e9&mc=true&node=sp45.1.75.e&rgn=div6) | [Beta eCFR subpart page](https://ecfr.federalregister.gov/current/title-45/subtitle-A/subchapter-A/part-75/subpart-E) |
+| **Names of government offices/depts** | [Linked to their official websites](https://www.healthit.gov/topic/about-onc) (except CMS and HHS) | Not linked |
+| **Rehabilitation Act** | [House.gov](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim) (Office of the Law Revision Counsel) | Same as #1 |
+| **Affordable Care Act** | [Relevant page number in HHS.gov PDF](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56) - contains a compilation of Patient Protection and Affordable Care Act (PPACA) & Health Care and Education Reconciliation Act (HCERA) | Same as #1 |
+| **Old rules** | [PDFs from Federal Register or Library of Congress](https://tile.loc.gov/storage-services/service/ll/fedreg/fr043/fr043190/fr043190.pdf#page=359) | [Federal Register citation URLs](https://www.federalregister.gov/citation/43-FR-45201) (requires reader to click a link there to get to the reg PDF) |
+| **Newer rules** | [govinfo.gov PDFs](https://www.govinfo.gov/content/pkg/FR-2016-01-20/pdf/2015-32101.pdf) | Federal Register links with long descriptive URLs |
+| **Range of reg content** | Link whole phrase; link to first piece of range | Same as #1 |
+| **Other potential definitions not explicitly in text** | Not linked | Same as #1 |
+
+| Type of link | Variation #1 | Variation #2 |
+|-|-|-|
 | Reg content not in eRegs | eCFR subpart page | Beta eCFR subpart page |
 | Range of reg content | Link whole phrase; link to first piece of range | Same as #1 |
 | Old rules | PDFs from Federal Register or Library of Congress | Federal Register citation URLs (requires reader to click a link there to get to the reg PDF) |

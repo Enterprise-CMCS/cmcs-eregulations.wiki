@@ -22,7 +22,7 @@
 
 (8) The Medicaid agency agrees in writing to use the system for the period of time specified in the advance planning document approved by CMS or for any shorter period of time that CMS determines justifies the Federal funds invested.
 
-(9) The agency agrees in writing that the information in the system will be safeguarded in accordance with [subpart F, part 431](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/431/Subpart-F/2020-05050/#431-Subpart-F) of this subchapter.
+(9) The agency agrees in writing that the information in the system will be safeguarded in accordance with subpart F, part 431 of this subchapter.
 
 (10) Use a modular, flexible approach to systems development, including the use of open interfaces and exposed application programming interfaces; the separation of business rules from core programming, available in both human and machine readable formats.
 
@@ -121,7 +121,7 @@
 
 (8) The Medicaid agency agrees in writing to use the system for the period of time specified in the advance planning document approved by CMS or for any shorter period of time that CMS determines justifies the Federal funds invested.
 
-(9) The agency agrees in writing that the information in the system will be safeguarded in accordance with [subpart F, part 431](https://hittwbzqah.execute-api.us-east-1.amazonaws.com/dev/431/Subpart-F/2020-05050/#431-Subpart-F) of this subchapter.
+(9) The agency agrees in writing that the information in the system will be safeguarded in accordance with subpart F, part 431 of this subchapter.
 
 (10) Use a modular, flexible approach to systems development, including the use of open interfaces and exposed application programming interfaces; the separation of business rules from core programming, available in both human and machine readable formats.
 

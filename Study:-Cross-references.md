@@ -111,7 +111,7 @@
 
 (3) The system is compatible with the claims processing and information retrieval systems used in the administration of Medicare for prompt eligibility verification and for processing claims for persons eligible for both programs.
 
-(4) The system supports the data requirements of quality improvement organizations established under [Part B of title XI of the Act](https://www.ssa.gov/OP_Home/ssact/title11/1100.htm).
+(4) The system supports the data requirements of quality improvement organizations established under [Part B of title XI of the Act](https://www.ssa.gov/OP_Home/ssact/title11/1151.htm).
 
 (5) The State owns any software that is designed, developed, installed or improved with 90 percent FFP.
 

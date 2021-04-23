@@ -207,7 +207,7 @@
 | **Rehabilitation Act** | [House.gov](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim) (Office of the Law Revision Counsel) | Same as #1 |
 | **Affordable Care Act** | [Relevant page number in HHS.gov PDF](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56) - contains a compilation of Patient Protection and Affordable Care Act (PPACA) & Health Care and Education Reconciliation Act (HCERA) | Same as #1 |
 | **Old rules** | [PDFs from Federal Register or Library of Congress](https://tile.loc.gov/storage-services/service/ll/fedreg/fr043/fr043190/fr043190.pdf#page=359) | [Federal Register citation URLs](https://www.federalregister.gov/citation/43-FR-45201) (requires reader to click a link there to get to the reg PDF) |
-| **Newer rules** | [govinfo.gov PDFs](https://www.govinfo.gov/content/pkg/FR-2016-01-20/pdf/2015-32101.pdf) | Federal Register links with long descriptive URLs |
+| **Newer rules** | [govinfo.gov PDFs](https://www.govinfo.gov/content/pkg/FR-2016-01-20/pdf/2015-32101.pdf) | [Federal Register links](https://www.federalregister.gov/documents/2016/01/20/2015-32101/federal-awarding-agency-regulatory-implementation-of-office-of-management-and-budgets-uniform) with long descriptive URLs |
 | **Range of reg content** | Link whole phrase; link to first piece of range | Same as #1 |
 | **Other potential definitions not explicitly in text** | Not linked | Same as #1 |
 

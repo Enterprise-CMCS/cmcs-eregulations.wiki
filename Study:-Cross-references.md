@@ -127,7 +127,7 @@
 
 (11) Align to, and advance increasingly, in MITA maturity for business, architecture, and data.
 
-(12) The agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator for Health IT in accordance with [45 CFR part 170, subpart B](https://ecfr.federalregister.gov/current/title-45/subtitle-A/subchapter-D/part-170/subpart-B): The HIPAA privacy, security and transaction standards; accessibility standards established under [section 508 of the Rehabilitation Act](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim), or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under [section 1104 of the Affordable Care Act](https://uscode.house.gov/statutes/pl/111/148.pdf#page=28); and standards and protocols adopted by the Secretary under [section 1561 of the Affordable Care Act](https://uscode.house.gov/statutes/pl/111/148.pdf#page=144).
+(12) The agency ensures alignment with, and incorporation of, industry standards adopted by the Office of the National Coordinator for Health IT in accordance with [45 CFR part 170, subpart B](https://ecfr.federalregister.gov/current/title-45/subtitle-A/subchapter-D/part-170/subpart-B): The HIPAA privacy, security and transaction standards; accessibility standards established under [section 508 of the Rehabilitation Act](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title29-section794d&num=0&edition=prelim), or standards that provide greater accessibility for individuals with disabilities, and compliance with Federal civil rights laws; standards adopted by the Secretary under [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56); and standards and protocols adopted by the Secretary under [section 1561 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=187).
 
 (13) Promote sharing, leverage, and reuse of Medicaid technologies and systems within and among States.
 
@@ -207,7 +207,7 @@
 | Newer rules | govinfo.gov PDFs | Federal Register links with long descriptive URLs |
 | Social Security Act | House.gov (Office of the Law Revision Counsel) | Relevant SSA.gov web page |
 | Rehabilitation Act | House.gov (Office of the Law Revision Counsel) | Same as #1 |
-| Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) | uscode.house.gov PDF with relevant page number |
+| Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) | Same as #1 |
 | State Medicaid Manual | Linked to CMS.gov page | Same as #1 |
 | Names of government offices/departments | Linked to their official websites (except CMS and HHS) | Not linked |
 | Other potential definitions not explicitly in text | Not linked | Same as #1 |

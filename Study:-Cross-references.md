@@ -69,11 +69,6 @@
 [[50 FR 30847](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1985/7/30/30834-30849.pdf#page=14), July 30, 1985, as amended at [54 FR 41973](https://s3.amazonaws.com/archives.federalregister.gov/issue_slice/1989/10/13/41964-41974.pdf#page=10), Oct. 13, 1989; [76 FR 21974](https://www.govinfo.gov/content/pkg/FR-2011-04-19/pdf/2011-9340.pdf), Apr. 19, 2011]
 
 ---
----
----
----
----
----
 
 # Variation #2
 
@@ -145,11 +140,6 @@
 
 [[50 FR 30847](https://federalregister.gov/citation/50-FR-30847), July 30, 1985, as amended at [54 FR 41973](https://www.federalregister.gov/citation/54-FR-41973), Oct. 13, 1989; [76 FR 21974](https://www.federalregister.gov/documents/2011/04/19/2011-9340/medicaid-program-federal-funding-for-medicaid-eligibility-determination-and-enrollment-activities), Apr. 19, 2011]
 
----
----
----
----
----
 ---
 
 # Types of links

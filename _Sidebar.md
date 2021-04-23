@@ -15,6 +15,8 @@
   * [[Timeline findings and recommendations]]
   * [[Navigation findings and recommendations]]
 * [[Study: Cross references]]
+### Design
+* [[Design standards and conventions]]
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]

@@ -107,7 +107,7 @@
 
 (1) CMS determines the system is likely to provide more efficient, economical, and effective administration of the State plan.
 
-(2) The system meets the system requirements, standards and conditions, and performance standards in Part 11 of the [State Medicaid Manual](https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/Paper-Based-Manuals-Items/CMS021927), as periodically amended.
+(2) The system meets the system requirements, standards and conditions, and performance standards in Part 11 of the State Medicaid Manual, as periodically amended.
 
 (3) The system is compatible with the claims processing and information retrieval systems used in the administration of Medicare for prompt eligibility verification and for processing claims for persons eligible for both programs.
 
@@ -200,7 +200,6 @@
 
 | Type of thing | Variation #1 | Variation #2 |
 |-|-|-|
-| Reg content in eRegs | eRegs link to relevant portion (in subpart view), except when it's in the same section | Same as #1 |
 | Reg content not in eRegs | eCFR subpart page | Beta eCFR subpart page |
 | Range of reg content | Link whole phrase; link to first piece of range | Same as #1 |
 | Old rules | PDFs from Federal Register or Library of Congress | Federal Register citation URLs (requires reader to click a link there to get to the reg PDF) |
@@ -208,6 +207,6 @@
 | Social Security Act | House.gov (Office of the Law Revision Counsel) | Relevant SSA.gov web page |
 | Rehabilitation Act | House.gov (Office of the Law Revision Counsel) | Same as #1 |
 | Affordable Care Act | Relevant page number in HHS.gov PDF - contains a compilation of Patient Protection and Affordable Care Act (PPACA) and Health Care and Education Reconciliation Act (HCERA) | Same as #1 |
-| State Medicaid Manual | Linked to CMS.gov page | Same as #1 |
+| State Medicaid Manual | Linked to CMS.gov page | Not Linked |
 | Names of government offices/departments | Linked to their official websites (except CMS and HHS) | Not linked |
 | Other potential definitions not explicitly in text | Not linked | Same as #1 |

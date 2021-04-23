@@ -198,7 +198,7 @@
 
 # Types of links
 
-| Type of thing | Variation #1 | Variation #2 |
+| Type of link | Variation #1 | Variation #2 |
 |-|-|-|
 | Reg content not in eRegs | eCFR subpart page | Beta eCFR subpart page |
 | Range of reg content | Link whole phrase; link to first piece of range | Same as #1 |

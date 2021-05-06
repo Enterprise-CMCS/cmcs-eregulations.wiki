@@ -18,21 +18,46 @@ eRegs contains multiple kinds of custom content (see [[policy content]]); our fo
 
 [Folder with supplemental content sheets](https://drive.google.com/drive/folders/12olbC6xd9D3Npnge0etzxs2BAI6OjlQ5).
 
-CMCS is probably going to want to do some kind of review for policy-related content - could be in the form of a monthly conversation, or providing a visible automatic log of updated/added content that a CMCS person could review once a week, or something else. We will need to propose what we think is a viable method for that.
+During pilot CMCS stage: [Anne Marie is probably comfortable with] no formal review process. So we can focus on authoring for now. (When public, this is going to need content governance.)
+
+The "Sub-Regulatory Guidance" category is likely the most important custom content category for our users, especially the SMDLs, SHOs, and CIBs.
 
 ### Core questions
 
-
+What should we design/build for authoring content during our pilot stage?
 
 ### What we know
 
 #### User needs
 
-The "Sub-Regulatory Guidance" category is likely the most important category for our users, especially the SMDLs, SHOs, and CIBs.
+Our archetype user is Rebecca and fellow policy subject matter experts. Right now, our actual users would be Rebecca and any potential policy content contractor, as well as eRegs team members supporting them.
 
-Policy subject matter experts are generally familiar with spreadsheets and spreadsheet-style interfaces.
+* Policy subject matter experts are generally familiar with spreadsheets and spreadsheet-style interfaces.
+* Busy with policy work, little time/energy for learning complex technical stuff.
+
+#### What do we people need to do?
+
+We're going to hardcode a specific model of what the data contains.
+
+How do people create a category for subreg content?
+
+How do people create a piece of subreg content (a link to a specific document) for: a section? For a range of sections? (May apply to sections within multiple parts.)
+
+Content gathering process: look for content that applies to a part. Also find some content that applies to both that part and other parts, take some notes on that.
+
+Authoring flow is part-based while filling in the backlog.
+
+When in maintenance mode, the workflow will be more document-by-document, but still working within a part-based view.
+
+
+#### Examples of what we need people to enter
+
+For SMDLs, SHOs, CIBs, need to enter: title, category, link to Medicaid.gov
+
+Don't need to enter: any styling info (bold, italic, etc)
 
 #### Technical info
+
 
 
 ## Things we need to decide + options for them

@@ -18,7 +18,7 @@ eRegs contains multiple kinds of custom content (see [[policy content]]); our fo
 
 [Folder with supplemental content sheets](https://drive.google.com/drive/folders/12olbC6xd9D3Npnge0etzxs2BAI6OjlQ5).
 
-During pilot CMCS stage: [Anne Marie is probably comfortable with] no formal review process. So we can focus on authoring for now. (When public, this is going to need content governance.)
+During pilot CMCS stage: Probably no formal review process. So we can focus on authoring for now. (When public, this is going to need content governance.)
 
 The "Sub-Regulatory Guidance" category is likely the most important custom content category for our users, especially the SMDLs, SHOs, and CIBs.
 

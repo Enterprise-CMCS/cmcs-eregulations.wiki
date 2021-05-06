@@ -1,11 +1,9 @@
-[DRAFT]
-
 | Thing | Info |
 |-|-|
 | Relevant features | Content view |
 | Date started | 2021-05-06 |
 | Date finished |  |
-| Decision status |  |
+| Decision status | Drafting |
 | Summary of outcome |  |
 
 ## Background/context
@@ -48,12 +46,6 @@ Content gathering process: look for content that applies to a part, and paste in
 Authoring flow is part-based while filling in the backlog. When in maintenance mode, the workflow will be more document-by-document, but still working within a part-based view.
 
 We can also have an upload script for current spreadsheets now to help fill in the backlog. In the future, we can have a bulk upload method for very strictly formatted spreadsheets.
-
-#### Examples of what we need people to enter
-
-For SMDLs, SHOs, CIBs, need to enter: title, category, link to Medicaid.gov
-
-Don't need to enter: any styling info (bold, italic, etc)
 
 ## Things we need to decide + options for them
 

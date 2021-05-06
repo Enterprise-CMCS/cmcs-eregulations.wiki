@@ -18,6 +18,8 @@ eRegs contains multiple kinds of custom content (see [[policy content]]); our fo
 
 [Folder with supplemental content sheets](https://drive.google.com/drive/folders/12olbC6xd9D3Npnge0etzxs2BAI6OjlQ5).
 
+CMCS is probably going to want to do some kind of review for policy-related content - could be in the form of a monthly conversation, or providing a visible automatic log of updated/added content that a CMCS person could review once a week, or something else. We will need to propose what we think is a viable method for that.
+
 ### Core questions
 
 

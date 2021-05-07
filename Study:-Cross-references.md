@@ -1,3 +1,5 @@
+_Context: we used this page as a plain-text prototype for testing/review with policy SME participants!_
+
 # Variation #1
 
 ### §433.112   FFP for design, development, installation or enhancement of mechanized processing and information retrieval systems.

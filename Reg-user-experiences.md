@@ -4,7 +4,7 @@ To inform and prioritize what CMCS eRegs should do, we've learned from a variety
 
 Our focus for this pilot year is CMCS employees, and we've also talked with some CMCS contractors and a few people who used to work at CMCS. We want CMCS eRegs to be available and helpful to State staff as well, but interviewing State staff would be a future stage of this project.
 
-## Phase 1 (October - December)
+## Semi-structured interviews (October - December 2020)
 
 We sourced interview participants via recommendations from our CMCS project partners (including our Product Owner) and team domain SME, as well as through snowball sampling (asking participants to recommend people to talk to). We also learned from informal discussions with people about their personal experiences, including our Product Owner, other DSG team members, and a few other people we know who use regs.
 

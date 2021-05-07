@@ -8,6 +8,7 @@
 * [[Decision: Default content view]]
 * [[Decision: System last updated behavior]]
 * [[Decision: Paragraph indenting]]
+* [[Decision: Content authoring workflow]]
 ### Research
 * [[Research plan]]
 * [[Comparative analysis]]

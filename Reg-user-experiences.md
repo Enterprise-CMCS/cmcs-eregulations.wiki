@@ -1,8 +1,10 @@
-_This page is a work in progress!_
-
 To inform and prioritize what CMCS eRegs should do, we've learned from a variety of people at CMCS about how they use regulations at work, including their methods, tools, ideas, and feelings.
 
 Our focus for this pilot year is CMCS employees, and we've also talked with some CMCS contractors and a few people who used to work at CMCS. We want CMCS eRegs to be available and helpful to State staff as well, but interviewing State staff would be a future stage of this project.
+
+## Usability testing sessions (January 2021 - present)
+
+_TKTK_
 
 ## Semi-structured interviews (October - December 2020)
 

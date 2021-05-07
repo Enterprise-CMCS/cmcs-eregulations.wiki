@@ -1,5 +1,6 @@
 ### Product direction
 * [[Use cases]]
+* [[Pilot stage]]
 * [[Policy content]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]
@@ -20,3 +21,5 @@
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]
+### Reference
+* [[Team terminology]]

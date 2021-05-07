@@ -1,9 +1,10 @@
-### Product direction
+### Product
 * [[Use cases]]
 * [[Pilot stage]]
 * [[Policy content]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]
+### Decisions
 * [[Decision: Reg content sources]]
 * [[Decision: Default content view]]
 * [[Decision: System last updated behavior]]

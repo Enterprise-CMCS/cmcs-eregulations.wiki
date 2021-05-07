@@ -51,7 +51,7 @@ We can also have an upload script for current spreadsheets now to help fill in t
 
 ### What does this look like?
 
-Making content show up (especially SMDs, SHOs, CIBs):
+What we need to make content show up (especially SMDs, SHOs, CIBs):
 
 * We need the data model to be represented in the interface, so people can enter data according to it.
   * Always a link
@@ -62,9 +62,11 @@ Making content show up (especially SMDs, SHOs, CIBs):
 * Need to be able to create, update, delete categories and subcategories. (A piece of content can belong to either one.)
 * A category (or subcategory) is made of a title and an optional description.
   * The system should know that there are different presentation formats/templates for different kinds of content.
-  * A category can have an internal attribute (a slug - a nickname) that is permanent, or you can select what types of 
-* Need to be able to create, update, delete content. Basic double check before deleting (to prevent accidental clicks).
-* Could be either a static single user or an authed system
+  * You can select from a list of what type(s) of content the category or subcategory includes.
+* Need to be able to create, update, delete content. Basic double check before deleting content (to prevent accidental clicks).
+* Could be either a static single user or an authed system.
+
+Things you can do as a user:
 
 * You can choose the part you want to work in - you have a list of parts you can choose from to work in
 * Once you're in a part, show the existing subreg content for that part (so you can edit it, avoid adding redundant content)
@@ -74,7 +76,7 @@ Later:
 
 * Categories have a link
 
-Solving a different problem (not just making content show up):
+Later, solving a different problem (not just making content show up):
 
 * Enable more knowledgeable users to review work of less knowledgeable users - able to print a log of changes for review (when things changed, who changed them, what changed) with a link. For example, "review what I did yesterday - where did I leave off?" (Also a place where you can edit things - a secondary place to edit things.)
 

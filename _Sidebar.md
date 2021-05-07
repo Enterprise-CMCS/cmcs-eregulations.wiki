@@ -11,6 +11,7 @@
 ### Research
 * [[Research plan]]
 * [[Comparative analysis]]
+* [[Reg user experiences]]
 * [[Usability studies]]
   * [[Usability study SOP]]
   * [[Timeline findings and recommendations]]

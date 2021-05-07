@@ -10,10 +10,10 @@ We sourced interview participants via recommendations from our CMCS project part
 
 Takeaways:
 
-* People using regs commonly default to using Google when existing tools aren’t sufficient or easy to use
-* People frequently need to find what information isn’t in the regulation and there is not an easy way to do that
+* People using regs default to using Google when existing tools aren’t sufficient or easy to use.
+* People frequently need to find what information isn’t in the regulation, and there is not an easy way to do that.
 * Understanding terms
-  * People may use terms that don’t mirror the terms used in regulation 
-  * People need to understand when a term has a specific regulations-defined meaning and what that meaning is
+  * People may use terms that don’t mirror the terms used in regulation.
+  * People need to understand when a term has a specific regulations-defined meaning and what that meaning is.
 * To overcome websites with poor navigation, SEO, or general user experience, people bookmark frequently-used parts, print out they need, rely on the printed manual, or create other solutions (like creating a spreadsheet).
 * Many people had anxiety around feeling confident a tool had all regulatory guidance.

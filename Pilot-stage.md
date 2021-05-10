@@ -1,10 +1,3 @@
-convert toward outcome-oriented items
-maybe put de-priority things into another doc
-
-----
-
-Overall goal of this doc: agree upon feature set - minimize surprises.
-
 # Pilot scope
 
 What are the core services we want the eRegs pilot to offer to fulfill stakeholder needs?

@@ -12,7 +12,7 @@ This list is for our team to help us communicate in consistent ways among oursel
   - Review colors, typography, icons, placement and language on UI elements (i.e. buttons, navigation)
 - **Limited prototype** : High-fidelity, mimics a working website but will not have all the functionality since it&#39;s essentially a series of flat images with links to each other (Figma)
   - Review user flow, content/language to the degree it will help/hinder test users, interactions
-- **Skeleton / HTML prototype:** FunctionalHTML/CSS that&#39;s not hooked up to the back-end/database - can be used for testing or connected to the back-end
+- **Skeleton / HTML prototype:** Functional HTML/CSS that&#39;s not hooked up to the back-end/database - can be used for testing or connected to the back-end
 - **Live code version**
   - **Stock / Legacy** : eRegs more or less as you can pull it from the original open-source code (eRegs GitHub)
   - **Dec Snapshot** : eRegs Dec. MVP with some updates

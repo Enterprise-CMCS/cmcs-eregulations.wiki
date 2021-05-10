@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Content view |
 | Date started | 2021-05-06 |
-| Date finished |  |
-| Decision status | Drafting |
-| Summary of outcome |  |
+| Date finished | 2021-05-07 |
+| Decision status | Good enough for now |
+| Summary of outcome | See details below |
 
 ## Background/context
 
@@ -82,3 +82,4 @@ Later, solving a different problem (not just making content show up):
 
 ## Consequences
 
+Next step is wireframing. We'll see what's missing or needs to change.

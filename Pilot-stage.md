@@ -9,27 +9,26 @@ What do we need to provide to deliver that?
 Focus:
 * Site meets CMS accessibility requirements
 * Site works or gracefully degrades on browsers CMS staff use
-* Site is responsive for various sizes of screen
+* Site is responsive for various sizes of screen CMS staff use
 * There's a way for people using this to give us feedback, suggestions, report bugs, etc
-* Mobile view works for reading reg text
 * There is basic print styling for reg content
+* Mobile view works for reading reg text
 
 Not in pilot:
 
 * Mobile view with usable access to full features
-* Site uses best practices for SEO
+* Site is optimized to show up at the top of Google results for reg citation searches
 
-## Content that people trust
+## Reg content that people read and trust
 
 Focus:
 
-* Use eCFR content (rewrite parser)
-* Display appropriate disclaimer always
-* Include Federal Register rule references from the CFR at the ends of sections
-* Nested paragraphs are indented
-* Website tells you when reg content was last updated
+* Use content versions directly from eCFR (not homebrewed by interpreting rules)
+* Display complete reg content (including Federal Register citations, "Authority", "Scope", and "Editorial Note" info from the CFR, etc.)
 * Footnotes, formulas, and tables are readable
-* Include "Authority", "Scope", and "Editorial Note" info from the CFR
+* Nested paragraphs are indented
+* Always tells you when the reg content was last updated
+* Always displays appropriate disclaimer 
 
 Not in pilot: 
 
@@ -39,33 +38,31 @@ Not in pilot:
 
 Focus:
 
-* Each paragraph can be independently referenced by an anchor link in the URL
-* Date of content is visibly displayed
 * Default view of reg content is by subpart, with full part view as a fallback when needed (such as sections that aren't within a subpart)
-* Within a part, you can jump to another or another part
-* For any specific reg content you're looking at (more specific than a part), there's a "next" and "previous" button
-* In any content view, you can see location information (including both the part number and the part name)
+* Within a part, you can jump to another section or another part
+* For any specific reg content you're looking at (more specific than a part), you can use "next" and "previous" buttons to navigate
+* In any content view, you can find out where you are by seeing location information (including both the part number and the part name)
 * You can get more room to read reg text by collapsing other info
-* The reg part homepage center column can have a table of contents for the latest version, marked with the version/date of the content
+* Each paragraph can be independently referenced by an anchor link in the URL
+* The reg part homepage center column has a table of contents for the latest version, marked with the version/date of the content
 * Each reg part homepage can have custom content in the center and right columns
 * While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming
 * There's a way to copy the URL (that's not just copying the URL bar)
 * When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)
-* Each reg part homepage displays an automated list of recent changes (recent rules) and proposed changes affecting the part
+* Each reg part homepage can display an automated list of recent changes (recent rules) and proposed changes affecting the part
 * Print button for the reg content you're looking at
 
 Not in pilot: 
 
-* View reg content by section
 * eRegs tracks and keeps a list of where you've been and helps you get back to what you've seen (local history, no auth)
-* People can add lightweight "bookmarks" for reg pieces that are saved locally
+* People can add lightweight "bookmarks" for reg pieces (saved locally)
 
 ## Integration of key supplemental content in context with regs
 
 Focus:
 
 * Ability to display supplemental content that has a link, a title, a category, one or many section + date pairs
-* A policy SME can write content in a structured way that the system can incorporate (reflecting the content model) [TBD: implementation]
+* A policy SME can write content in a structured way that the system can incorporate (reflecting the content model)
 * Categories of supplemental content have names, weight, and descriptions (captions)
 * Automated list of related rules
 
@@ -119,7 +116,7 @@ Not in pilot:
 * Ability to view proposed versions and compare them within eRegs
 * You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules
 
-## Helpful and accurate cross-reference links
+## Helpful and accurate basic cross-reference links
 
 Focus:
 

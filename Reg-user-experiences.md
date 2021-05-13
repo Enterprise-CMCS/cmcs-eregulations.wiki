@@ -6,6 +6,10 @@ Our focus for this pilot year is CMCS employees, and we've also talked with some
 
 _TKTK_
 
+### Reg readers typically use a large screen
+
+Most of the CMCS staff we talked to use an external monitor, often along with their laptop as a second screen. A few use two or three monitors, and only one said just a laptop. Two people mentioned occasionally using their phone for work when necessary, such as when on the road.
+
 ## Semi-structured interviews (October - December 2020)
 
 We sourced interview participants via recommendations from our CMCS project partners (including our Product Owner) and team domain SME, as well as through snowball sampling (asking participants to recommend people to talk to). We also learned from informal discussions with people about their personal experiences, including our Product Owner, other DSG team members, and a few other people we know who use regs.

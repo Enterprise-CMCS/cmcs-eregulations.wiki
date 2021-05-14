@@ -1,4 +1,4 @@
-# Pilot scope
+# In scope
 
 What are the core services we want the eRegs pilot to offer to fulfill stakeholder needs?
 
@@ -81,7 +81,7 @@ Maybe:
 * The homepage displays a list of parts that are within eRegs
 * The homepage displays an automated list of recent changes (recent rules) and proposed changes affecting the in-scope parts
 
-# Out of pilot scope
+# Out of scope
 
 ## Full cross-referencing
 

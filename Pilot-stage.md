@@ -153,7 +153,7 @@ Potentially in next stage!
 * The homepage provides a plain language description for each part
 * There is unobtrusive inline/embedded content throughout eRegs that provides tips to help new reg readers learn how to use regs, such as explaining NPRMs, Reserved, etc
 * We include (or link to) core background knowledge like how the federal policy hierarchy works (the difference between statute, reg, and guidance, etc)
-* We offer recorded video demos of how to do various tasks with eRegs
+* We offer recorded video demos of how to do various policy research tasks with eRegs
 
 ## Authenticated personal experience
 

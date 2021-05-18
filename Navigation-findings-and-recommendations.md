@@ -18,7 +18,6 @@
 - Process decision
     - Keep existing format for findings but add screenshots
 
-
 ***
 
 ## Summary of findings
@@ -35,10 +34,16 @@
 
 ### Participants preferred having the TOC in the middle
 
+[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/navigation-reg-part-hp-toc.png]
+
+[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/navigation-reg-part-hp-full-text.png]
+
 We wanted to know how helpful (or extraneous) the table of contents in the middle content area was for participants on the Reg Part home page. All 5 participants (here described as P1, P2, P3, P4* and P5) preferred having the Table of Contents (TOC) in the middle area in addition to the sidebar, regardless of order shown. A few participants anticipated using one over another for different reasons:
 
 *   P3 saw the left as “a way to search for something when you don’t have the precise number [has a ‘summary’]. The middle is for when I know what I am looking for.”
 *   P5 thought the TOC was easier to read than the sidebar: “In the previous one, I would have to scroll through. [The TOC] gives me an overall view of how deep the regulation goes: A, B, C.”
+
+[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/navigation-reg-part-hp-full-text.png]
 
 Just one participant wished they could also have access to the full reg text as well, but most preferred not to have to scroll.
 
@@ -155,12 +160,15 @@ All 5 participants were communicative about wanting to use search, and considere
 
 ### Nav sidebar icons
 
-
 #### Participants emphatically preferred one sidebar icon set over the other
 
 All 5 participants preferred the labeled icons. Most participants were wary of the ‘X’ icon and were concerned they would lose their place. The ‘>>’ icon was confusing to 4 of the participants. 
 
+[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/navigation-labeled-icons.png]
+
 Only 1 participant correctly guessed that ‘>>’ would expand the sidebar. 4 participants had interesting thoughts around what ‘>>’ might do.
+
+[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/navigation-unlabeled-icons.png]
 
 *   P1 said X didn’t bother them and the >> reminded them of fast forward, and wondered if the arrows would skip to Subpart D.
 *   P2 said the X makes sense, but made them nervous. Not sure how you would get the TOC back. Guessed that the >> would widen it but also wondered if it would zoom out to Title 42 TOC.
@@ -174,6 +182,8 @@ Only 1 participant correctly guessed that ‘>>’ would expand the sidebar. 4 p
 #### Double arrows did not resonate, but it generated interesting ideas
 
 A few participants had interesting ideas around the nav sidebar’s double arrow (‘>>’) icon. When we asked participants what they thought it would do if they clicked on it, we heard some similar expectations.
+
+
 
 P2 thought the icon would collapse categories even more so they could see all of Title 42 and not just 433: “Like if I wanted to look at something in 437 and see parts instead of subparts.”
 

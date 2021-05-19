@@ -19,7 +19,7 @@
   * [[Timeline findings and recommendations]]
   * [[Navigation findings and recommendations]]
   * [[Supplemental content + crossrefs findings and recommendations I]]
-  * [[Supplemental content + crossrefs findings and recommendations I]]
+  * [[Supplemental content + crossrefs findings and recommendations II]]
     * [[Study: Cross references]]
 ### Design
 * [[Design standards and conventions]]

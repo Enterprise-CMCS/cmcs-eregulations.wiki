@@ -71,11 +71,11 @@ The next questions involved understanding how useful it would be to link to Medi
 
 When linking out to Medicaid.gov’s [Federal Policy Guidance](https://www.medicaid.gov/federal-policy-guidance/index.html) page under the subregulatory guidance tab (via the link text “Search all Federal Policy Guidance”), all participants expected that link would take them to Medicaid.gov “Federal Medicaid Policy Guidance” page. However, 4 out of 5 participants stated that it would be helpful for those less familiar to clarify that this was linking to Medicaid.gov. Both P3 and P4 specifically stated that including this link would be helpful to them as it would save them time and effort finding subregulatory guidance.
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/sidebar-federal-policy-guidance]]
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/sidebar-federal-policy-guidance.png]]
 
 When linking out to Medicaid.gov’s [Medicaid page](https://www.medicaid.gov/medicaid/index.html) (via the link text “Browse additional materials”), all participants expected that link would take them somewhere on Medicaid.gov, but no one was sure where, given that “some of our guidance is pretty scattered,” according to P3. Interestingly, P2 was the only participant to correctly guess where the link would go, but the participant’s mental model was actually of the page’s dropdown navigation menu, not the page itself. This is unsurprising given that the dropdown navigation menu has more information than the page itself, as the menu includes the subitems for the policies and program topics (unlike the page itself). P5 recommended adding clarification on where this link would take users.
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/sidebar-additional-material]]
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/sidebar-additional-material.png]]
 
 It is difficult to state conclusively at this point whether linking to Medicaid.gov helps establish the relationship between the category of implementation resources on the eRegulations site and other resources on Medicaid.gov, because related resources are housed on many different pages on Medicaid.gov. Clarifying where eRegulations is linking to on Medicaid.gov is a good practice and will help establish eRegulations’ place within and among Medicaid.gov resources.
 
@@ -84,7 +84,7 @@ It is difficult to state conclusively at this point whether linking to Medicaid.
 *   Keep the Federal Policy Guidance link, but amend the link text to say something like “Search Medicaid and CHIP Federal Policy Guidance on Medicaid.gov” .
 *   Keep the link to Medicaid.gov’s Medicaid page, but consider moving it from the Implementation resources category sidebar category to the Subpart Resources sidebar home. Use a clear phrase like “For additional resources, visit Medicaid.gov” to point to the wider world of resources.
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/sidebar-alt-medicaid-link]]
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/sidebar-alt-medicaid-link.png]]
 
 #### Sidebar categories are mostly understandable and complete, except for a few areas
 

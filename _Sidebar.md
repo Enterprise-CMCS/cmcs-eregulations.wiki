@@ -18,7 +18,9 @@
   * [[Usability study SOP]]
   * [[Timeline findings and recommendations]]
   * [[Navigation findings and recommendations]]
-* [[Study: Cross references]]
+  * [[Supplemental content + crossrefs findings and recommendations I]]
+  * [[Supplemental content + crossrefs findings and recommendations I]]
+    * [[Study: Cross references]]
 ### Design
 * [[Design standards and conventions]]
 ### Development

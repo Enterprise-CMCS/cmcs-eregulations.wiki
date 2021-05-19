@@ -1,9 +1,3 @@
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/suppl-source-link.png]]
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/suppl-aca-link.png]]
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/suppl-back-link.png]]
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/suppl-menu.png]]
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/suppl-smdl.png]]
-
 ### Decisions based on 5/18/2021 team discussion
 
 *   Adding a “See more” link to make sidebar content less visually overwhelming is helpful but not necessary for the first state of implementation. The LOE is relatively straightforward given that this kind of link does not change the structure of the information.

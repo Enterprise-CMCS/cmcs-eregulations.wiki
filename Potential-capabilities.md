@@ -1,33 +1,53 @@
-Potentially in next stage! This is a companion to [https://github.com/CMSgov/cmcs-eregulations/wiki/Pilot-stage|Pilot stage]
+# Out of scope
+
+Potential capabilities for a next stage! This is a companion to [Pilot stage](https://github.com/CMSgov/cmcs-eregulations/wiki/Pilot-stage).
+
+What are additional services we want eRegs to offer to fulfill stakeholder needs?
+
+What do we need to provide to deliver that?
 
 ## Full cross-referencing
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-cross-reference.png]]
-
-* [Illustrated] There is a way to author arbitrary cross-reference data: a specific phrase in the reg content always matches to a specific link (for example, [Part B of title XI of the Act](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim), [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56), [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc))
+* [Illustrated below] There is a way to author arbitrary cross-reference data: a specific phrase in the reg content always matches to a specific link (for example, [Part B of title XI of the Act](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim), [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56), [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc))
 * When reg text says a reference to a range of reg that eRegs contains, it links you to it within eRegs; on the target page, it appropriately displays the contents somehow (such as highlighting the range)
 
+---
+
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-cross-reference.png]]
+
+---
+
 We also tested pop-up previews, but we had mixed results - this would need further study to determine if it's a viable concept:
+
+---
 
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-sidebar-popup.png]]
 
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-center-popup.png]]
 
+---
+
 ## Sophisticated search
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-search-hierarchy.png]]
-
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-search-related.png]]
-
-* [Illustrated] Display search results as a hierarchy according to part and section number
+* [Illustrated below] Display search results as a hierarchy according to part and section number
 * Search is able to search for simple synonyms for your keyword (such as the full version of an abbreviation), drawing from an existing source of data
 * Search is able to search for fuzzy synonyms for your keyword (such as multiple alternate phrases), drawing from an existing source of data [thesaurus]
-* [Illustrated] Search results display hand-written additional material (such as "related searches"), in addition to keyword results [thesaurus]
+* [Illustrated below] Search results display hand-written additional material (such as "related searches"), in addition to keyword results [thesaurus]
 * Search box has type-ahead search suggestions, drawing from an existing source of data [thesaurus]
 * Search results display semi-automated additional material (such as "related searches") from a different source, in addition to keyword results
 * When you click a search result, your search term remains highlighted on the content page (and the highlights can be dismissed)
-* [Illustrated] When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
+* [Illustrated below] When you're in search, there's a "Back to Regulation Text" button that tracks where they were coming from
 * If search tracks where you come from, the search results page includes the context AND the left sidebar is collapsed by default
+
+---
+
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-search-hierarchy.png]]
+
+___
+
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-search-related.png]]
+
+---
 
 ## Extended reg range
 
@@ -44,9 +64,13 @@ We also tested pop-up previews, but we had mixed results - this would need furth
 
 ## Reg timeline includes full granular detail
 
+* [Illustrated below] You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules
+
+---
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-granular-history.png]]
 
-* You're able to view a reg part as it was effective on a past date, on a rule-by-rule granular level, using the annual editions plus parsing changes in Federal Register rules
+---
 
 ## Reg timeline includes proposed and future-effective rules
 
@@ -67,14 +91,18 @@ We also tested pop-up previews, but we had mixed results - this would need furth
 
 ## Inline definitions
 
+* Each part can have a set of definitions data (terms that should be defined and the paragraphs they should link to)
+* There is a way to author the definitions data (to select the terms that should be defined and the paragraphs they should link to)
+* [Illustrated below] A definition inline links to its source location in the reg content (a specific paragraph from the definitions list within the reg)
+* [Illustrated below] A definition inline presents a preview of its text
+
+---
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-definitions-sidebar-popup.png]]
 
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-definitions-center-popup.png]]
 
-* Each part can have a set of definitions data (terms that should be defined and the paragraphs they should link to)
-* There is a way to author the definitions data (to select the terms that should be defined and the paragraphs they should link to)
-* [Illustrated] A definition inline links to its source location in the reg content (a specific paragraph from the definitions list within the reg)
-* [Illustrated] A definition inline presents a preview of its text
+---
 
 ## Thesaurus
 
@@ -89,9 +117,13 @@ We also tested pop-up previews, but we had mixed results - this would need furth
 
 ## Full mobile experience
 
+* [Illustrated below] Mobile view includes timeline, supplemental content, etc.
+
+---
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-mobile.png]]
 
-* Mobile view includes timeline, supplemental content, etc.
+---
 
 ## Authenticated personal experience
 

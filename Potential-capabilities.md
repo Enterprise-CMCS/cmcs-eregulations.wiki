@@ -49,7 +49,7 @@ ___
 
 ---
 
-## Extended reg range
+## Extended research range
 
 * Regulations outside Title 42 relevant to Medicaid and CHIP (such as Title 45 Part 95)
 
@@ -104,7 +104,7 @@ ___
 
 ---
 
-## Thesaurus
+## Thesaurus of common terms and reg terms
 
 * We display a list of the custom content we use to power our thesaurus in search (groups of terms + regs they are associated with), as a reference and to support oversight
 

@@ -1,6 +1,7 @@
 ### Product
 * [[Use cases]]
 * [[Pilot stage]]
+* [[Potential capabilities]]
 * [[Policy content]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]

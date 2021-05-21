@@ -160,3 +160,7 @@ Potentially in next stage!
 * Add annotations to pieces of reg text
 * Label pieces of reg text with personal keywords and view by label
 * Tracked history and bookmarked regs are persistent, not dependent on local storage
+
+## Full mobile experience
+
+* Mobile view includes timeline, supplemental content, etc

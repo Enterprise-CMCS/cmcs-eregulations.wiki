@@ -2,9 +2,7 @@
 
 Potential capabilities for a next stage! This is a companion to [Pilot stage](https://github.com/CMSgov/cmcs-eregulations/wiki/Pilot-stage).
 
-What are additional services we want eRegs to offer to fulfill stakeholder needs?
-
-What do we need to provide to deliver that?
+What are additional services we might want eRegs to offer to fulfill stakeholder needs? What would we need to provide to deliver that?
 
 ## Full cross-referencing
 

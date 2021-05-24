@@ -5,7 +5,7 @@
 * Study the problem of "where I am / where have I been" to figure out what the problem is - are people afraid of losing their place? If so, would breadcrumbs help?
 	* For now, strike the "back" functionality and use the live code to further identify navigation/information architecture issues (including but not limited to further experimentation with the "back" functionality)
 * Figure out how to work best with what a browser is good at (tabs as a todo list, windows for side-by-side work)
-* Answer what we/potential users want eRegs to be: a web app or a web document?
+* Where possible, make eRegs act as a normal website (less like an iPad app)
 * Explore possible lightweight ways to help facilitate research practices: learning to manage tabs well, using browser extensions, having a bigger monitor
 	* Try to record at least one short video during our pilot about using eRegs for research
 * For the supplemental content sidebar, look more at the slide-out vs dropdown behaviors in the live code to learn about preferences and help decide between them

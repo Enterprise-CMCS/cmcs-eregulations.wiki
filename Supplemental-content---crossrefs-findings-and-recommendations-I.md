@@ -1,15 +1,10 @@
 ### Decisions based on 3/30/2021 team discussion
-*   Three ways to get to the TOC is great
-*   Use labeled icons (and generally default to them going forward)
-*   Figure out a way to enable fast part switching (“jump to” part, not just section)
-*   No action needed for now on readability of text in the navigation sidebar
-*   See if there is a way to rearrange the icons a little so it’s more obvious that people can access the table of contents via the Table of Contents icon. 
-*   Take another look at the content on the reg part home page as part of that content work (moving enriche/interpretive content to either the right column or in tabs)
+*   
 
 ---
 
 ### Study Summary
-*   All tasks were completed with 100% success for both of the limited prototypes with the exception of one participant using the Subpart Resources menu to find the ACA prior to using the intext link (which was considered a partial success).
+*   All tasks were completed with 100% success for both of the limited prototypes with the exception of one participant using the Subpart Resources menu to find the ACA prior to using the in-text link (which was considered a partial success).
 *   Most participants indicated that browser tabs would be useful and acceptable for cross reference links.
 *   Participants preferred having pop-ups that were wider and showed the content more fully.
 *   Many participants asked if the center pop-up was movable and indicated that it would be strongly preferred if it were.

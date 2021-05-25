@@ -11,6 +11,7 @@ What do we need to provide to deliver that?
 * Site meets CMS accessibility requirements
 * Site works or gracefully degrades on browsers CMS staff use
 * Site is responsive for various sizes of screen CMS staff use
+* Site has helpful pages for errors (404, 500, etc)
 * There's a way for people using this to give us feedback, suggestions, report bugs, etc
 * There is basic print styling for reg content
 * Mobile view works for reading reg text (not full features)

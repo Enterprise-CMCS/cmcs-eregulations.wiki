@@ -10,7 +10,7 @@
 *   Make no changes to Related Regulations right now, and plan on doing a content design pass later to make it more specific and easy to understand
 *   As part of content authoring, try linking to both sources for the Social Security Act (SSA.gov _and_ House.gov).
 *   Continue with the plan to link to government offices and departments
-*   Switch to using the [Department of Labor](https://www.dol.gov/agencies/oasam/regulatory/statutes/section-508-rehabilitation-act-of-1973) to the Rehabilitation Act for cross-references.
+*   Switch to using the [Department of Labor](https://www.dol.gov/agencies/oasam/regulatory/statutes/section-508-rehabilitation-act-of-1973) copy of the Rehabilitation Act for cross-references, because it is clearly labeled.
 *   For older rules, go with the Federal Register for now. Later, we can enhance with handmade LOC links. For newer rules, also use the Federal Register.
 
 ---

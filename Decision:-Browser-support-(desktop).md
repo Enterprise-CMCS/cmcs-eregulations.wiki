@@ -62,7 +62,7 @@ Microsoft officially announced that it will end support for IE11 on June 15, 202
 
 ## Things we need to decide + options for them
 
-### What browsers to support?
+### Which browsers should we support?
 
 We decided to officially support Chrome, Edge, and Firefox, as these browsers have the most usage from CMS and State users. 
 

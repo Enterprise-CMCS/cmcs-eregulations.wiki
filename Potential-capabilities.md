@@ -53,6 +53,12 @@ ___
 
 * People have a menu of shortcut links to key topics in a part, to help them find what they're looking for
 
+___
+
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/potential-topics.png]]
+
+---
+
 ## Extended research range
 
 * Regulations outside Title 42 relevant to Medicaid and CHIP (such as Title 45 Part 95)

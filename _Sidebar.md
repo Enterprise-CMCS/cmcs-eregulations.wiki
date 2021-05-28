@@ -11,6 +11,7 @@
 * [[Decision: System last updated behavior]]
 * [[Decision: Paragraph indenting]]
 * [[Decision: Content authoring workflow]]
+* [[Decision: Browser support (desktop)]]
 ### Research
 * [[Research plan]]
 * [[Comparative analysis]]

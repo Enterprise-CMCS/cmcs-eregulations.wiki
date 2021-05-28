@@ -34,7 +34,7 @@ What do we need to provide to deliver that?
 * You can get more room to read reg text by collapsing other info
 * Each paragraph can be independently referenced by an anchor link in the URL
 * The reg part homepage center column has a table of contents for the latest version, marked with the version/date of the content
-* Each reg part homepage can have custom content in the center and right columns
+* Each reg part homepage can have custom content in the center column (such as a brief part summary)
 * While reading reg content, there's a way to see an expanded Table of Contents for that part, for skimming
 * There's a way to copy the URL (that's not just copying the URL bar)
 * When you receive a link to a specific piece of reg on eRegs, the text you were linked to is highlighted (in an unobtrusive way)

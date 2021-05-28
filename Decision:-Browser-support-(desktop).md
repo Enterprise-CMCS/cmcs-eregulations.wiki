@@ -18,7 +18,7 @@ What browsers and screen resolutions are CMS and State users using?
 
 #### Browser stats from an existing web application
 
-The Operations Dashboard user base is similar to our intended eRegs user base. (We’re focusing on CMCS staff for now, but we want a future stage to include State staff.)
+These stats are from an existing CMCS DSG tool that has a user base similar to our intended eRegs user base. (We’re focusing on CMCS staff for now, but we want a future stage to include State staff.)
 
 **1. Chrome** 
 - CMS users: 132 (71%)

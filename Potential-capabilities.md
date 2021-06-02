@@ -6,6 +6,10 @@ What are additional services we might want eRegs to offer to fulfill stakeholder
 
 What would we need to provide to deliver that?
 
+## Full analytics capability
+
+* Splunk-based dashboards for quantifying activity/usage, browser types, etc
+
 ## Full cross-referencing
 
 * [Illustrated below] There is a way to author arbitrary cross-reference data: a specific phrase in the reg content always matches to a specific link (for example, [Part B of title XI of the Act](https://uscode.house.gov/view.xhtml?path=/prelim@title42/chapter7/subchapter11/partB&edition=prelim), [section 1104 of the Affordable Care Act](https://www.hhs.gov/sites/default/files/ppacacon.pdf#page=56), [Office of the National Coordinator for Health IT](https://www.healthit.gov/topic/about-onc))

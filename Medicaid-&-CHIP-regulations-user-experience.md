@@ -36,7 +36,7 @@ We sourced interview participants via recommendations from our CMCS project part
 
 **eCFR is the most popular regulation reading tool:** Respondents described using a wide range of tools to find specific regulations and supplemental content. eCFR (classic, not beta) is the most commonly used tool, and some people also use printed CFR books. People frequently save links/bookmarks and sometimes print specific regulations themselves. 
 
-**Google is the most popular regulation search tool:** People we spoke with, especially those with less experience or working with a wider range of regulations, commonly mentioned Google as a place to start. One respondent mentioned googling “IMD Exclusion, because if I search the CFR I can’t find it.”  Another respondent mentioned “if I encounter [the need to look up reg references]... I'm looking to medicaid.gov and just doing a search or just Googling it, which shows medicaid.gov references usually anyway.”
+**Google is the most popular regulation search tool:** People we spoke with, especially those with less experience or working with a wider range of regulations, commonly mentioned Google as a place to start. One respondent mentioned googling “IMD Exclusion, because if I search the CFR I can’t find it.”  Another respondent mentioned “if I encounter [the need to look up reg references]... I'm looking to Medicaid.gov and just doing a search or just Googling it, which shows Medicaid.gov references usually anyway.”
 
 ### People frequently need to confirm what information isn’t in the regulation, and there is not an easy way to do that.
 

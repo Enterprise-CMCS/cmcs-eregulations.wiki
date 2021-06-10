@@ -1,18 +1,24 @@
 To inform and prioritize what the CMCS eRegulations experience should provide, we've learned from a variety of people at CMCS about how they use regulations at work, including their methods, tools, ideas, and feelings.
 
-Our focus for this pilot year is making eRegulations available to CMCS employees; however, we also talked with some CMCS contractors and people who used to work at CMCS to gain a broad perspective. Eventually, the goal is to have eRegulations available to State agencies so interviewing State staff will happen at a future stage of this project.
+Our focus for this pilot year is making eRegulations available to CMCS employees. We also talked with some CMCS contractors and people who used to work at CMCS to gain a broad perspective. Eventually, the goal is to have eRegulations available to State agencies, so interviewing State staff will happen at a future stage of this project.
 
 ## Usability testing sessions (January 2021 - present)
 
-Everyone who has seen prototypes in usability sessions and through demo presentations expressed excitement using CMCS eRegulations!  There is pent up demand to use a tool that gathers contextual information about Medicaid/CHIP policy in one place. We can surmise that people will tolerate minor UI issues if they can access and use the content (either regulations or related supplemental content). Our team should always focus first on the findability and usability of content, and then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
+We have conducted usability testing sessions with many CMCS staff members in a range of roles. During these sessions, our primary goal is to gather specific feedback to improve the eRegulations tool, but people also share useful background information about their work, interests, and needs. Here are a few highlights from these sessions.
 
-### Research process
+### People want the information in this tool for their work.
+
+Most of the people who tried the prototypes in usability sessions expressed excitement about using CMCS eRegulations!  There is pent-up demand to use a tool that gathers contextual information about Medicaid and CHIP policy in one place. We can expect that people will tolerate minor UI issues if they can access and use the content (either regulations or related supplemental content). Our team should always focus first on the findability and usability of content, and then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
+
+### People develop their own unique research strategies and help each other with research.
+
 The audience for this pilot are CMCS staff who interact with Medicaid/CHIP regulations as part of their work. Some use regulations on a daily basis and are very proficient with policy research, while others use regulations less frequently and are not as familiar with policy research. We have learned that people don't always have good tools, so they often help each other out when looking for and consulting resources. Each person develops idiosyncratic tricks over time to help streamline their research. 
 
-Even if they have go-to regulation site resources, people often use Google to search for citations and phrases because it is often the  fastest way to find something. People may prefer one cross-reference resource because they trust their own vetting process, but will often suggest a different resource be used because it is more reliably current. Interestingly, no one we talked to was aware of beta-eCFR. Although many people we talked to used "the original" eCFR, the text that links to the beta eCFR is not obvious that it is a link to the beta site. 
+Even if they have go-to regulation site resources, people often use Google to search for citations and phrases because it is often the  fastest way to find something. People may prefer one cross-reference resource because they trust their own vetting process, but will often suggest a different resource be used because it is more reliably current. Interestingly, no one we talked to was aware of beta eCFR (https://ecfr.federalregister.gov/). Although many people we talked to used "the original" eCFR, the text that links to the beta eCFR is not obvious that it is a link to the beta site. 
 
 ### Tooling and resources
-Most people we have met with use laptops and external monitors. Some but not most use the reg books for research (though it is unknown to what extent this is pandemic-related and people working at home). In usability study sessions, many people commented on having multiple tabs and windows open on multiple monitors to look at multiple things. We tried to help people stay on the page by designing cross-reference and definition pop-ups so they wouldn't lose their place, but this solution often blocked the main (reg) content on the page. Our findings indicated that our audience considered multiple tabs/windows a successful and practical (though sometimes frustrating) experience, rather than being seen negatively or as an unfortunate reality.
+
+Most people we have met with use laptops and external monitors. Some (but not most) use the reg books for research (though it is unknown to what extent this is pandemic-related and people working at home). In usability study sessions, many people commented on having multiple tabs and windows open on multiple monitors to look at multiple things. We tried to help people stay on the page by designing cross-reference and definition pop-ups so they wouldn't lose their place, but this solution often blocked the main (reg) content on the page. Our findings indicated that our audience considered multiple tabs/windows a successful and practical (though sometimes frustrating) experience, rather than being seen negatively or as an unfortunate reality.
 
 There are a lot of different preferred navigation styles, so we designed eRegulations to accommodate most of them. People rely on links being underlined, otherwise text will not stand out as being a web link. Additionally, icons do not stand out to people, but when asked, they prefer labeled icons. What people do notice is the regulation text itself, down to the detail of paragraph indentation levels. 
 
@@ -20,7 +26,7 @@ There are a lot of different preferred navigation styles, so we designed eRegula
 
 We sourced interview participants via recommendations from our CMCS project partners (including our Product Owner) and team domain SME, as well as through snowball sampling (asking participants to recommend people to talk to). We also learned from informal discussions with people about their personal experiences, including our Product Owner, other DSG team members, and a few other people we know use Medicaid/CHIP regulations.
 
-### People using regualtions default to using Google when existing tools aren’t sufficient or easy to use.
+### People using regulations default to using Google when existing tools aren’t sufficient or easy to use.
 
 **Everyone needs to look for things:** While policy experts had a firm grasp on where to find the regulations they were looking for, especially within their area of expertise, other frequent regulation users were, at times, less confident about knowing where to look or how to find specific information. Policy experts also need to search around when working with regulation parts outside of their specific area of expertise.
 

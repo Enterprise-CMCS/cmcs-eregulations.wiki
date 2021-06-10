@@ -4,11 +4,17 @@ Our focus for this pilot year is CMCS employees, and we've also talked with some
 
 ## Usability testing sessions (January 2021 - present)
 
-_TKTK_
+Everyone who's seen prototypes in usability sessions and presentations expresses excitement using CMCS eRegulations!  There is pent up demand to use a tool that gathers contextual information in one place. We can surmise that people will tolerate minor UI issues if they can access and use the content (either reg or supplemental content). Our team should always focus first on the findability and usability of content, and then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
 
-### Reg readers typically use a large screen
+### Research process
+The audience for this pilot are professional researchers, not novices, and they take their work seriously. People don't always have good tools, so they often help each other out when looking for and consulting resources. Each person develops idiosyncratic tricks over time to help streamline their research. 
 
-Most of the CMCS staff we talked to use an external monitor, often along with their laptop as a second screen. A few use two or three monitors, and only one said just a laptop. Two people mentioned occasionally using their phone for work when necessary, such as when on the road.
+Even if they have go-to reg site resources, people often use Google to search for citations and phrases, because nothing is faster. People may prefer one cross-reference resource because they trust their own vetting process, but will often suggest that should use something more reliably current. Interestingly, no one we talked to was aware of beta-eCFR. Although many people we talked to used "the original" eCFR, the text that links to the beta eCFR is not obviously a link. 
+
+### Tooling and resources
+Most people we've met with have laptops and use external monitors, and are not using the reg books much for research (though it is unknown to what extent this is pandemic-related). In usability study sessions, many people comment on having to use multiple tabs and windows open on multiple monitors to look at multiple things. We tried to help people stay on the page by designing cross-reference and definition pop-ups so they wouldn't lose their place, but this solution actually got in the way of the main (reg) content on the page. Our findings indicated that our audience considered multiple tabs/windows a successful and practical (though sometimes frustrating) experience, rather than being seen negatively or as an unfortunate reality.
+
+There are a lot of different preferred navigation styles, so we've designed eRegulations to accommodate most of them. People rely on links being underlined, otherwise text will not stand out as being linked. Additionally, icons do not stand out to people either, but when asked, they prefer labeled icons. What people do notice is the reg text itself, down to the detail of paragraph indentation levels. 
 
 ## Semi-structured interviews (October - December 2020)
 

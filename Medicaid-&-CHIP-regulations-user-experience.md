@@ -8,11 +8,15 @@ We have conducted usability testing sessions with many CMCS staff members in a r
 
 ### People want the information in this tool for their work.
 
-Most of the people who tried the prototypes in usability sessions expressed excitement about using CMCS eRegulations!  There is pent-up demand to use a tool that gathers contextual information about Medicaid and CHIP policy in one place. We can expect that people will tolerate minor UI issues if they can access and use the content (either regulations or related supplemental content). Our team should always focus first on the findability and usability of content, and then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
+Most of the people who tried the prototypes in usability sessions expressed excitement about using CMCS eRegulations!  There is pent-up demand to use a tool that gathers contextual information about Medicaid and CHIP policy in one place.
+
+We can expect that people will tolerate minor UI issues if they can access and use the content (either regulations or related supplemental content). Our team should always focus first on the findability and usability of content, and then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
 
 ### People develop unique personal research strategies and help each other with research.
 
 The audience for this pilot are CMCS staff who interact with Medicaid/CHIP regulations as part of their work. Some use regulations on a daily basis and are very proficient with policy research, while others use regulations less frequently and are not as familiar with policy research. We have learned that people don't always have good tools, so they often help each other out when looking for and consulting resources. Each person develops idiosyncratic tricks over time to help streamline their research. 
+
+### People mostly use Google and the original eCFR.
 
 Even if they have go-to regulation site resources, people often use Google to search for citations and phrases because it is often the  fastest way to find something. People may prefer one cross-reference resource because they trust their own vetting process, but will often suggest a different resource be used because it is more reliably current. Interestingly, no one we talked to was aware of beta eCFR (https://ecfr.federalregister.gov/). Although many people we talked to used "the original" eCFR, the text that links to the beta eCFR is not obvious that it is a link to the beta site. 
 

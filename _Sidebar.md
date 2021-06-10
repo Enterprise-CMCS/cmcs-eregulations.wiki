@@ -16,7 +16,7 @@
 ### Research
 * [[Research plan]]
 * [[Comparative analysis]]
-* [[Medicaid & CHIP regulations user experience]]
+* [[Medicaid and CHIP regulations user experience]]
 * [[Usability studies]]
   * [[Usability study SOP]]
   * [[Timeline findings and recommendations]]

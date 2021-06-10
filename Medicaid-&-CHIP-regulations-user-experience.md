@@ -44,7 +44,7 @@ Searching, whether through Google or using a different tool, doesn’t always yi
 
 ### People may use terms that don’t mirror the terms used in regulation. People also need to understand when a term has a specific regulations-defined meaning and what that meaning is.
 
-Some terms have definitions in the regulations that may or may not align with vernacular usage. These differences are crucial to understand when reading regulations but may be missed if they are subtle. Readers may not not know to look for them if they are less familiar with regulations.  An example one user discussed “in the context of our work... we have specific meanings for enrollment versus eligibility, and a lot of people think those terms mean the same thing.” 
+Some terms have definitions in the regulations that may or may not align with vernacular usage. These differences are crucial to understand when reading regulations but may be missed if they are subtle. Readers may not not know to look for them if they are less familiar with regulations.  One user noted “in the context of our work... we have specific meanings for enrollment versus eligibility, and a lot of people think those terms mean the same thing.” 
 
 A different user found value in a tool that helped users see definitions in the context of reading a regulation. They noted, “Cornell's system... has identified various terms that you can either mouse over click on... and pull up kind of the regulatory definition. I kind of like that ability to kind of see, well, what exactly do you mean by ‘insurance affordability program’ and that kind of thing.”
 

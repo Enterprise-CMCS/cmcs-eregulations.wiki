@@ -8,9 +8,7 @@ We have conducted usability testing sessions with many CMCS staff members in a r
 
 ### People want the information in this tool for their work.
 
-Most of the people who tried the prototypes in usability sessions expressed excitement about using CMCS eRegulations!  There is pent-up demand to use a tool that gathers contextual information about Medicaid and CHIP policy in one place.
-
-We can expect that people will tolerate minor UI issues if they can access and use the content (either regulations or related supplemental content). Our team should always focus first on the findability and usability of content, and then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
+Most of the people who tried the prototypes in usability sessions expressed excitement about using CMCS eRegulations!  There is pent-up demand to use a tool that gathers contextual information about Medicaid and CHIP policy in one place. We can expect that people will tolerate minor UI issues if they can access and use the content (either regulations or related supplemental content). Our team should focus first on the findability and usability of content, then a beautiful user interface. (Note that this is different than most private sector design where most consumers have come to expect and require a slick UI.)
 
 ### People develop unique personal research strategies and help each other with research.
 

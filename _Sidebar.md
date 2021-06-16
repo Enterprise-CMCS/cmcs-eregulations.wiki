@@ -14,6 +14,7 @@
 * [[Decision: Content authoring workflow]]
 * [[Decision: Browser support (desktop)]]
 ### Research
+* [[Fundamental needs and preferences]]
 * [[Research plan]]
 * [[Comparative analysis]]
 * [[Medicaid and CHIP regulations user experience]]

@@ -1,4 +1,4 @@
-# Dovetail insights (archived from Dovetail)
+# Generative insights (archived from Dovetail)
 {description to go here}
 
 ## Bookmarks should take users exactly where they want to go 

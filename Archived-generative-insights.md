@@ -1,6 +1,7 @@
-Archived Dovetail insights
+# Dovetail insights (archived from Dovetail)
+{description to go here}
 
-# Bookmarks should take users exactly where they want to go 
+## Bookmarks should take users exactly where they want to go 
 _18 Nov 2020_
 
 **Actionable takeaways**
@@ -30,42 +31,42 @@ T-MSIS Data Quality Lead [date]
 
 > I think people rely heavily on experience, but it took me a long time to figure out how to access the regs on the internet. I think I needed someone to send me a link that I bookmarked ... I have bookmark folders where I save stuff to rever to later. [former CMCS employee] [date]
 
-# Most users only need access to the last couple versions of a regulation and would find proposed versions very useful 
+## Most users only need access to the last couple versions of a regulation and would find proposed versions very useful 
 _11 Dec 2020_
 
 {to be added}
 
-# Users want to be able to share specific parts of regulation and other policy with their stakeholders  
+## Users want to be able to share specific parts of regulation and other policy with their stakeholders  
 _11 Jan 2021_
 
 {to be added}
 
-# Even if government users know how to find the information they need, their stakeholders may not 
+## Even if government users know how to find the information they need, their stakeholders may not 
 _3 Dec 2020_
 
 {to be added}
 
-# Finding the right regulation is a challenge, but users also need to find what's not in the regulations, and searching for the negative is even harder 
+## Finding the right regulation is a challenge, but users also need to find what's not in the regulations, and searching for the negative is even harder 
 _11 Dec 2020_
 
 {to be added}
 
-# There's a degree of anxiety around feeling like you have found all of the available relevant policy, even if it's policy you're familiar with. 
+## There's a degree of anxiety around feeling like you have found all of the available relevant policy, even if it's policy you're familiar with. 
 _11 Jan 2021_
 
 {to be added}
 
-# Even expert users want reassurance that they understand the correct definition and that their stakeholders understand them too. 
+## Even expert users want reassurance that they understand the correct definition and that their stakeholders understand them too. 
 _11 Dec 2020_
 
 {to be added}
 
-# The terms CMCS staff are familiar with are often not the exact terms in the regs, which makes looking up info harder 
+## The terms CMCS staff are familiar with are often not the exact terms in the regs, which makes looking up info harder 
 _7 Jan 2021_
 
 {to be added}
 
-# Users want to be able to navigate in a way that meets their needs, rather than trying to follow the system's preferred path 
+## Users want to be able to navigate in a way that meets their needs, rather than trying to follow the system's preferred path 
 _11 Jan 2021_
 
 {to be added}

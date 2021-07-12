@@ -2,9 +2,16 @@
 |-|-|
 | Relevant features | Content |
 | Date started | 2020-10-21 |
-| Date finished | 2021-03-25 |
+| Date finished (original) | 2021-03-25 |
+| Date updated | 2021-07-07 |
 | Decision status | Done, unless further research makes us change our mind |
 | Summary of outcome | Subpart default, include option to view whole part |
+
+## Update (July 7, 2021)
+
+**For the pilot project year:** Having even a not-entirely-ideal implementation of part view and the associated resources on the right sidebar is better than not having it at all. To that end, design and dev will be scoped to create the best option that is also relatively easy within our current setup.
+
+**For the future:** We want to eventually support three views: Part, subpart, and section. However, this is going to require rethinking navigation throughout the site, as changing views should change the right sidebar resources displayed and navigation should always be consistent (i.e. whether you click 433.10 in the Part TOC, header, or left sidebar, you should always get the same view). We also want to bring in other titles eventually, which also requires rethinking the site's structure. It makes sense to think about all of this comprehensively at once, as there are wide-ranging design considerations.
 
 ## Background/context
 

@@ -22,7 +22,7 @@
 ### Training and documentation
 - People will benefit from demonstrations of new features and training sessions and/or documentation on eRegulations capabilities
 
-## Obeved organizational needs
+## Observed organizational needs
 - eRegulations users are across the Centers for Medicaid and CHIP (both DSG and the policy groups). 
 - Different departments within DSG have different needs for their tools.
 

@@ -17,6 +17,7 @@ Reference:
 * https://webaim.org/techniques/keyboard/
 * https://www.washington.edu/accessibility/checklist/focus/
 * https://www.w3.org/TR/wai-aria-practices-1.1/examples/accordion/accordion.html
+* https://developers.google.com/web/fundamentals/accessibility/focus/using-tabindex
 
 ### Core question
 
@@ -43,3 +44,4 @@ The difference is that we have two actions: visiting the subpart as a whole vs v
 Change the focus behavior to work more like CMS Design System.
 
 ## Consequences
+

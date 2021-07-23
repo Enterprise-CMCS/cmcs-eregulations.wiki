@@ -49,11 +49,11 @@ Since the two participants who saw the ToC decided to use it, we could speculate
 
 The same amount of content was visible on P1 and P5’s screens. Below is a screenshot of P3’s screen: 
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/site-flow-p3-hp.png]]
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/site-flow-p3-hp]]
 
 Even less of the homepage was visible on P4’s screen:
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/site-flow-p4-hp.png]]
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/site-flow-p4-hp]]
 
 Nothing below the features row was initially visible on P5’s screen, but they immediately started scrolling. While their first thought was to use the search feature to navigate to Part 433, they ended up using the ToC because they had previously scrolled down and saw the ToC.
 
@@ -90,7 +90,7 @@ Three participants used jump-to with ease. One participant didn't notice it, but
 
 P3 was unable to use the Jump-to feature due to browser-rendering issues:
 
-[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/site-flow-jump-to.png]]
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/site-flow-jump-to]]
 
 ---
 

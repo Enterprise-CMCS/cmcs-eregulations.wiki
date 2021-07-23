@@ -13,6 +13,7 @@
 * [[Decision: Paragraph indenting]]
 * [[Decision: Content authoring workflow]]
 * [[Decision: Browser support (desktop)]]
+* [[Decision: Focus in left nav submenu]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

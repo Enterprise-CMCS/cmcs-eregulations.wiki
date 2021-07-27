@@ -14,6 +14,7 @@
 * [[Decision: Content authoring workflow]]
 * [[Decision: Browser support (desktop)]]
 * [[Decision: Focus in left nav submenu]]
+* [[Decision: Multiple content views]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

@@ -13,6 +13,8 @@
 
 **For the future:** We want to eventually support three views: Part, subpart, and section. However, this is going to require rethinking navigation throughout the site, as changing views should change the right sidebar resources displayed and navigation should always be consistent (i.e. whether you click 433.10 in the Part TOC, header, or left sidebar, you should always get the same view). We also want to bring in other titles eventually, which also requires rethinking the site's structure. It makes sense to think about all of this comprehensively at once, as there are wide-ranging design considerations.
 
+July 26, 2021: further discussion is at [[Decision: Multiple content views]].
+
 ## Background/context
 
 ### Core question

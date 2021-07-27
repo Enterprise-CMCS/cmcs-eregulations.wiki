@@ -82,4 +82,4 @@ Description: add full text below ToC on reg part homepage, add "Part x Resources
 
 All of these have interesting parts, but they don't seem to really address the underlying needs in a unified way. There may not be a simple version that really works. We probably need to go back and look at the the top and left sidebar navigation as well, in a more holistic way.
 
-In the near term, we should try the experiment in https://jiraent.cms.gov/browse/EREGCSC-766 that explores a component of Option 4 -- possibly most plausible near term way to provide a full part view. Then, later, maybe when we're addressing Title 45, revisit the nav designs in general to address our current understanding / research.
+In the near term, we should try the experiment in https://jiraent.cms.gov/browse/EREGCSC-766 that explores a component of Option 4 - possibly most plausible near term way to provide a full part view. Then, later, maybe when we're addressing Title 45, revisit the nav designs in general to address our current understanding / research.

@@ -6,8 +6,6 @@
 | Decision status | In progress |
 | Summary of outcome |  |
 
-***
-
 ## Background / context
 
 ### Core question

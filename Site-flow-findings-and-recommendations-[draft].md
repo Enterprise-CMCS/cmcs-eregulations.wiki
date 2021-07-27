@@ -4,7 +4,7 @@
 ---
 
 ## Study summary
-Until this study, we have tested Figma prototypes for numerous features that primarily compared two design approaches to see how each performed. Since we have refined the feature designs based on feedback from users, we wanted to test the site flow with [the working draft](https://regulations-pilot.cms.gov/) to get a better understanding of how well everything works holistically and in a real web browser.
+Until this study, we have tested Figma prototypes for numerous features that primarily compared two design approaches to see how each performed. Since we have refined the feature designs based on feedback from users, we wanted to test the site flow with the working draft to get a better understanding of how well everything works holistically and in a real web browser.
 
 Key findings include:
 * All participants expected to use the search bar as a navigation technique to direct citations

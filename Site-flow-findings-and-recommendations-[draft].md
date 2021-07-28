@@ -28,7 +28,7 @@ We wanted to know whether the current navigation was sufficient for helping peop
 
 We also wanted to know whether the updated design for "jump to" part/section makes sense to people.
 
-#### Participants were more likely to use the homepage ToC when it was visible "above the fold" or when they were motivated to scroll - CMCS eRegulations Pilot – Dovetail
+#### Participants were more likely to use the homepage ToC when it was visible "above the fold" or when they were motivated to scroll 
 
 > The majority of participants used the search bar to navigate because the ToC wasn’t visible in their viewport and they didn’t scroll down before deciding on an action. Since the majority of participants didn’t see anything below the features row, the most prominent action in their viewport was “Search Regulations” in the search bar.
 
@@ -180,7 +180,7 @@ Consider:
 -   [Make the ToC more visible](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/insights/4677857d-d5a2-4366-b450-884e2aeb5f04) for navigation to offer people an immediately viable way to find a particular part or section.
 
 #### Discerning what body of content eRegs is searching is difficult, despite textual cues on the homepage ToC and search results page
-We wanted to know if participants had an idea of what content the search bar was searching. Everyone had difficulty answering this -- partially because it's an awkward question to ask, and partially because no one had yet formed a mental model of the website that matched what eRegs offers. Only two participants scrolled down to see the 
+We wanted to know if participants had an idea of what content the search bar was searching. Everyone had difficulty answering this -- partially because it's an awkward question to ask, and partially because no one had yet formed a mental model of the website that matched what eRegs offers. Only two participants scrolled down to see the ToC below, which is meant to give a hint at the website's content, but that did not help participants answer the question.
 
 #### People wanted to search beyond the reg text itself
 Two participants wished to search the whole site for a topic, not just the reg text, but all of the available material. Those that were able to see the supplemental content prototype wished to search within in it as well.

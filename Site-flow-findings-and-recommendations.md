@@ -1,3 +1,8 @@
+### Decisions based on 2021-07-29 team discussion
+* Searching for "part 433" or "42 CFR 433" should return a reasonable result, ideally the part homepage (table of contents page).
+* Explore designs for multi-source search, incorporating the ideas people have shared with us (such as supplemental content link text and the preambles for relevant rules).
+* Update "About Medicaid & CHIP Regulations" link text to “About This Tool” for clarity, but also update the “Medicaid & CHIP Regulations” title of the site to “Medicaid & CHIP eRegulations” to reflect that this website is a unique compilation of information and tools, not just raw regulation text.
+
 ### Decisions based on 2021-07-21 team discussion
 * Move forward with a combination of both — helping people to get to the homepage ToC and improving search
 * Can implement some of the lower lift homepage improvements quickly

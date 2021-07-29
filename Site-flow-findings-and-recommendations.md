@@ -4,10 +4,12 @@
 ---
 
 ## Study summary
-Until this study, we have tested Figma prototypes for numerous features that primarily compared two design approaches to see how each performed. Since we have refined the feature designs based on feedback from users, we wanted to test the site flow with the working draft to get a better understanding of how well everything works holistically and in a real web browser.
+To date, we have used Figma prototypes to test features, primarily comparing two design approaches to see which performed better. 
+
+With this study, we wanted to test the site's flow with [the working draft](https://regulations-pilot.cms.gov/) to get a better understanding of how well the eRegulations pilot flows in a real web browser (in a holistic sense), since we have refined numerous features based on feedback from users.
 
 Key findings include:
-* All participants expected to use the search bar as a navigation technique to direct citations
+* All participants expected to use the search bar as a navigation technique to access citations
 * Participants who used the Table of Contents as a navigation technique were less confused by the search results than those that used the search bar
 * The search feature will need to accommodate navigating to parts/citations in addition to keyword searching
 * The Jump-to feature performed well for those that used it to get directly to citations and to switch parts
@@ -30,8 +32,6 @@ We also wanted to know whether the updated design for "jump to" part/section mak
 
 #### Participants were more likely to use the homepage ToC when it was visible "above the fold" or when they were motivated to scroll 
 
-> The majority of participants used the search bar to navigate because the ToC wasn’t visible in their viewport and they didn’t scroll down before deciding on an action. Since the majority of participants didn’t see anything below the features row, the most prominent action in their viewport was “Search Regulations” in the search bar.
-
 The majority of participants used the search bar to navigate because the ToC wasn’t visible in their viewport and they didn’t scroll down before deciding on an action. Since the majority of participants didn’t see anything below the features row, the most prominent action in their viewport was “Search Regulations” in the search bar.
 
 -   The homepage ToC was partially visible on P2’s screen only
@@ -43,7 +43,7 @@ The majority of participants used the search bar to navigate because the ToC was
 
 The three participants who used search to navigate were unable to quickly and easily navigate to Part 433. Because the existing search feature uses keyword search, which isn't as precise as navigating via the homepage ToC, it's not currently a viable navigation solution. Since the participants are accustomed to using Google to search for specific citations, we should eventually work on refining the search feature, but the higher priority is helping more people use the ToC to navigate.
 
-Since the two participants who saw the ToC decided to use it, we could speculate that more would use the ToC if were visible in their viewport or if they were aware it was on the page. A variety of solutions can be explored to mitigate these issues, including decreasing the height of the content above the ToC or introducing UI elements that motivate users to scroll. See the "Next steps" sections for details.
+Since the two participants who saw the ToC decided to use it, we speculate that more people would use the ToC if were visible in their viewport or if they were aware it was on the page. A variety of solutions can be explored to mitigate these issues, including decreasing the height of the content above the ToC or introducing UI elements that motivate users to scroll. See the "Recommendations" section below for details.
 
 #### Homepage ToC visibility and participant’s tendency to scroll
 
@@ -66,6 +66,7 @@ Part of the homepage ToC was initially visible on P2’s screen only. Because th
 **_Recommendations_**
 As a low lift, interim improvement, we could explore ways to hint that there’s more “below the fold”
 -   Add a prominent “Jump to ToC” button in the hero
+
 Additional improvements could be made by exploring ways to make the existing hero and features row shorter
 -   Make the illustration smaller
 -   Reduce the amount of copy in the hero and features row

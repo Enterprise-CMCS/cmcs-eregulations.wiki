@@ -215,7 +215,7 @@ P5 wanted to know how they would be able to tell they're looking at the most up-
 ## Additional feedback
 We gathered additional feedback from participants to help in revising content on eRegulations.
 ### Supplemental sidebar
-#### Participants had a favorable general impressions of the supplemental content
+#### Participants had favorable general impressions of the supplemental content
   * P2: “I really like this — having the NPRM and the Final Rule tied together — this is exactly what I was looking for.”
   * P2 said that ordering subreg guidance by date makes sense, unless you can filter by topic,  and Prefers supplemental content related to specific reg ***section***, not subpart, but knows it’s hard.
   Subpart resources need to remain visible as a user scrolls down

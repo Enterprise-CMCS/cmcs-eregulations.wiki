@@ -1,5 +1,8 @@
-### Decisions based on [date] team discussion
-* ==text to come==
+### Decisions based on 2021-07-21 team discussion
+* Move forward with a combination of both — helping people to get to the homepage ToC and improving search
+* Can implement some of the lower lift homepage improvements quickly
+* Might not have time to implement a completely different homepage, but can at least explore design options of a complete redesign
+* Include some sort of effective date on the reg text page
 
 ---
 

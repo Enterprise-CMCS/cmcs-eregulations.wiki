@@ -98,9 +98,9 @@ P3 was unable to use the Jump-to feature due to browser-rendering issues:
 ### Search: is it adequate for now?
 We wanted to get a sense of whether the search capability we are offering is adequate for early adopters. 
 
-#### Using search as a navigation technique negatively impacted the interpretation of results - CMCS eRegulations Pilot – Dovetail
+#### Using search as a navigation technique negatively impacted the interpretation of results 
 
-As stated above, we found that participants were more likely to use the homepage ToC when it was visible "above the fold" or when they were motivated to scroll, and we detailed how the hero image eclipses the primary action we want people to take on the page—using the Table of Contents (ToC).
+As stated previously, we found that participants were more likely to use the homepage ToC when it was visible "above the fold" or when they were motivated to scroll, and we detailed how the hero image eclipses the primary action we want people to take on the page—using the Table of Contents (ToC).
 
 Because the ToC wasn’t visible to most participants, four out of five participants expected to be able to use search to navigate directly to a regulation citation (e.g., Part 433).
 -   P1, P3, P4, and P5 all had the initial thought to search to navigate to a part when asked to find one
@@ -108,18 +108,16 @@ Because the ToC wasn’t visible to most participants, four out of five particip
     -   While P5 initially thought they would use search to navigate, they decided to use the ToC instead, likely due to scrolling down the homepage more than the participants above who used search
 -   P2 is the sole participant who used the ToC for navigation, but the ToC was more visible to them upon page load than every other participant. However, when asked to directly interact with the search feature, the first thing P2 thought of to search was an exact citation (435.917).
 
-At this point in time, the eRegs search feature only supports keyword searching, and does not support exact citation search. Unfortunately, using search as a way to navigate directly to parts (or exact) citations resulted in confusion among participants.
+At this point in time, the eRegs search feature only supports keyword searching, and does not support exact citation search in a way that aligns with user expectations. Relying on search as a way to navigate directly to parts (or exact) citations unfortunately resulted in confusion among some participants.
 -   P1 and P4 searched for “Part 433” and couldn’t understand why they saw 435 first in the results and not 433
     -   P1 thought it strange that “the first result wasn’t a generic link to 433,” which led them to assume the external link to Beta eCFR’s part 433 would be the place they’d have to get used to using in order to get to the needed part.
-    -   P4 was confused to see 435 first, and that they felt they were being directed to 433.15. “I would expect to be able to go to the whole part 433”
+    -   P4 was confused to see 435 first, and that they felt they were being directed to 433.15. “I would expect to be able to go to the whole part 433.”
         
-They probably expected to be able to use search for navigation because they’ve learned to use other search engines like that, and what they saw in their viewport suggested to them that this might be possible.
--   They saw the search bar as the only available action because the ToC was not visible 
--   They saw “Search Regulations” in the search bar and expected they could search for anything and the engine would infer their intent, likely due to familiarity with Google search.
+They probably expected to be able to use search for navigation because they’ve learned to use other search engines like that and expected they could search for anything and the engine would infer their intent. What they saw in their viewport suggested to them that this might be possible because the search bar was, in effect, the only available action to them because the ToC was not visible.
     
 We believe people aren’t able to search effectively or at all with classic eCFR (other than ctrl-f on a page), so they use Google to find relevant information. Because eRegs looks modern in comparison to existing online regulations tools (and of a similar quality to Google, according to one of the participants in this study) people likely have high expectations of eRegs without realizing it — they are used to searching citations in Google. This is an area of further study.
 
-#### Using search to navigate to a part led to confusing results
+#### Using search to navigate to a part led to confusing search results
 
 **P1’s experience —** they started to scroll down after the facilitator invited them to scroll around and get acclimated to the page, but they mentioned they would typically use the search bar:
 

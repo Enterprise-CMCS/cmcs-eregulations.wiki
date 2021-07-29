@@ -64,6 +64,7 @@ Part of the homepage ToC was initially visible on P2’s screen only. Because th
 > P2: I would scroll right down here because I could see immediately, right when I opened up the screen, I could initially see just from scrolling down a little bit, I could see that the part numbers started to be listed. So I scrolled down to see Part 433. If I were maybe on a smaller screen and couldn't see that they were listed down here, I might've clicked “using this tool” to see how it was intended to be laid out.
 
 **_Recommendations_**
+
 As a low lift, interim improvement, we could explore ways to hint that there’s more “below the fold”
 -   Add a prominent “Jump to ToC” button in the hero
 
@@ -172,10 +173,11 @@ P2 had feedback on the search results they saw after searching for beneficiary e
 > P5: Yeah, absolutely.
 
 **_Recommendations_**
+
 Based on this research, most people expect to use search for both regulation text keyword queries and direct navigation to citations. In previous studies, participants wanted to search for keywords among supplemental content as well. We don’t have substantial supplemental content in the application yet, so this study did not provide evidence related to that, but it may also still be true.
 
-Consider:
--   Explore ways to support both keyword searching and using search to navigate to specific parts and full citations
+Consider the following:
+-   Explore ways to support both keyword searching and using search to navigate to specific parts and full citations.
 -   [Make the ToC more visible](https://dovetailapp.com/projects/02227f1b-b36b-4c64-a603-4e20fd773c42/insights/4677857d-d5a2-4366-b450-884e2aeb5f04) for navigation to offer people an immediately viable way to find a particular part or section.
 
 #### Discerning what body of content eRegs is searching is difficult, despite textual cues on the homepage ToC and search results page

@@ -147,7 +147,7 @@ P3 saw the search results page, but the facilitator redirected P3 to find anothe
 
 #### Using the ToC for navigation led to less confusing results
 
-The two participants who used the table of contents to find a part were not as confused by the results they saw, and both focused on other areas of search results page feedback. (However, one of those participants still wanted to use search to navigate to a citation.)
+The two participants who used the ToC to find a part were not as confused by the results they saw, and both focused on other aspects of the search results page for feedback. (However, one of those participants still wanted to use search to navigate to a citation.)
 
 **P2’s experience —** After they used the ToC (instead of search) to find part 433, we directed them to the search feature to observe how they used it. When asked about the most recent thing they tried looking for, they said:
 

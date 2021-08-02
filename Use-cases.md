@@ -1,5 +1,7 @@
 ## General narratives
 
+_Purpose: define what eRegs is for, so that we know what's in scope or totally out of scope for us in the indefinite future._
+
 I need to find everything relevant to me about the current, past, and/or proposed state of a specific policy thing
 
 * Because I need to build a policy rationale for something
@@ -19,6 +21,8 @@ I need to find out where something is within CMCS regs
 * Because I think this policy thing is in there but I’m not sure where, and I need to do a task related to it
 
 ## Example user flows
+
+_Purpose: Help the team identify how things should work and what's missing._
 
 Search for something:
 

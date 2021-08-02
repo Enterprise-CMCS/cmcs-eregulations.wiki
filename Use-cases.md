@@ -57,3 +57,7 @@ Learn about a topic and view related information:
 * I need to navigate from one section to another section in the same part, several times.
 * I also need to navigate to a section in a different part or title that eRegs does not contain.
 * I share what I got from eRegs to others in writing, including links and copy-and-paste text.
+
+Check my understanding of a topic to make sure I'm not missing something:
+
+[Write out example steps]

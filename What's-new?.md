@@ -1,7 +1,5 @@
 [Draft]
 
-Notes about minor and major changes that people using eRegulations may be interested in.
-
 ### August 3, 2021
 
 * When using a very wide browser window, the regulation text is centered in a more comfortable way.

@@ -1,4 +1,4 @@
-DRAFT
+_Note (August 2021): We were working on this feature concept in February 2021 and decided to postpone it! The open source eRegs code that we started with had an automated method for identifying and displaying definitions for key terms, but the more we studied it, the more we realized that this method was not sufficiently accurate for CMCS eRegs. Easy access to definitions was also relatively low on the priority list for most of the CMCS staff we talked to - helpful, but not essential. So we paused on this concept instead of pursuing it during the pilot phase._
 
 # Description
 

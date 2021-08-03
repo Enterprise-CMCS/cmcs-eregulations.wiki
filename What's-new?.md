@@ -4,7 +4,8 @@ Notes about minor and major changes that people using eRegulations may be intere
 
 ### August 3, 2021
 
-* If you have a very wide browser window, the regulation text is centered in a more comfortable way.
+* When using a very wide browser window, the regulation text is centered in a more comfortable way.
+* Screenreader or keyboard navigation of the left-sidebar table of contents works better, supporting 508 compliance.
 
 ### July 28, 2021
 

@@ -6,7 +6,7 @@ Focus for pilot stage:
 
 May also benefit from pilot stage:
 
-* CMCS Contractors who may need to review or reference regulations as part of their work, such as people working on systems that implement policy-related requirements
+* CMCS Contractors who may need to review or learn about regulations as part of their work, such as people working on systems that implement policy-related requirements
 
 Future:
 

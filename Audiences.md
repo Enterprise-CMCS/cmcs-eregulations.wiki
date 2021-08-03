@@ -8,13 +8,16 @@ May also benefit from pilot stage:
 
 * CMCS Contractors who may need to review or learn about regulations as part of their work, such as people working on systems that implement policy-related requirements
 
-Future:
+Potential future audiences:
 
-* State Policy Analyst
-* State IT Developer
-* Foundations + Non-Profits
-* Advocates
-* Journalists
-* Attorneys
+* State Staff
+  * Such as Policy Analysts
+* State Contractors
+  * Such as IT Developers
 * Managed Care Organizations
 * Fee-for-Service Providers
+* People in the broader public
+  * Foundations + Non-Profits
+  * Advocates
+  * Journalists
+  * Attorneys

@@ -1,5 +1,13 @@
 This is an outline of core policy content work for this instance of eRegs.
 
+## Potential parts to add
+
+* 42 CFR 600 (Basic Health Program) 
+* 45 CFR 144 (Basic Health Program)
+* 45 CFR 75
+* 45 CFR 95
+* 45 CFR 155
+
 ## Parts in scope
 
 In priority order for supplemental content:

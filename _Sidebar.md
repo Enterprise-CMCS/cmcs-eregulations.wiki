@@ -20,6 +20,7 @@
 * [[Research plan]]
 * [[Comparative analysis]]
 * [[Medicaid and CHIP regulations user experience]]
+* [[Transcript correction words]]
 ### Usability studies
 * [[Usability study SOP]]
 * [[Timeline findings and recommendations]]

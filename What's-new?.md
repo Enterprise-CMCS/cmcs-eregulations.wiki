@@ -1,4 +1,4 @@
-[Draft]
+_These are recent updates to the CMCS eRegulations website, both small and large._
 
 ### August 11, 2021
 
@@ -10,8 +10,8 @@
 
 ### August 4, 2021
 
-* Regulation text pages can display supplemental content in their right sidebars, such as supplemental content. We've started adding our compiled supplemental content to the site.
-* Homepage Table of Contents is more immediately visible even on smaller screens. (We're moving some of the former top-of-page promotional/informational material to the "about" page.)
+* Regulation text pages can display supplemental content in their right sidebars, such as supplemental content. We've started adding supplemental content to the site.
+* Homepage Table of Contents is more immediately visible and usable even on smaller screens. (We're moving some of the former top-of-page promotional/informational material to the "about" page.)
 
 ### August 3, 2021
 

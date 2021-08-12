@@ -1,6 +1,6 @@
 Focus for pilot stage:
 
-[Personas](https://confluenceent.cms.gov/display/CED/Human-Centered+Design?preview=/98768168/113543324/eRegs%20Personas%20-%2011.11.20.jpg)
+### [Personas (requires CMS login)](https://confluenceent.cms.gov/display/CED/Human-Centered+Design?preview=/98768168/113543324/eRegs%20Personas%20-%2011.11.20.jpg)
 
 * CMCS Staff - such as Business Analysts, Policy Analysts, and State Officers
   * Especially people whose responsibilities include consistent and accurate interpretation of regulations in order to answer questions (including from states), analyze materials (such as State Plan Amendments), and develop documents (such as guidance, briefing materials, and proposed regulations)

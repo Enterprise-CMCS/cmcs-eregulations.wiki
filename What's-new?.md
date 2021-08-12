@@ -1,13 +1,26 @@
 [Draft]
 
+### August 11, 2021
+
+* Website has a favicon to make it easier to find among browser tabs and bookmarks.
+
+### August 6, 2021
+
+* People using Internet Explorer get an in-page notice that the site does not support Internet Explorer, encouraging them to use the site in Edge, Chrome, or Firefox.
+
+### August 4, 2021
+
+* Regulation text pages can display supplemental content in their right sidebars, such as supplemental content. We've started adding our compiled supplemental content to the site.
+* Homepage Table of Contents is more immediately visible even on smaller screens. (We're moving some of the former top-of-page promotional/informational material to the "about" page.)
+
 ### August 3, 2021
 
 * When using a very wide browser window, the regulation text is centered in a more comfortable way.
-* Screenreader or keyboard navigation of the left-sidebar table of contents works better, supporting 508 compliance.
+* Screenreader and keyboard navigation of the left-sidebar table of contents works better, supporting accessibility and 508 compliance.
 
 ### July 30, 2021
 
-* On a subpart, the right-sidebar list of related Final Rules can be expanded to see additional rules. (We have an upcoming task to re-label those lists to indicate that they show all relevant Final Rules for the part, not yet specific to the subpart you're viewing.)
+* On a subpart, the right-sidebar list of related Final Rules can be expanded to see additional rules.
 
 ### July 28, 2021
 

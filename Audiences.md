@@ -21,3 +21,21 @@ Potential future audiences:
   * Advocates
   * Journalists
   * Attorneys
+
+***
+
+### CMCS Staff Findings Based on User Research
+
+**Needs**
+
+* Multiple views of the regs (i.e. section, subpart, part). They want to conceptually zoom in and out with larger and smaller amounts of information, and search in browser via CTRL-F.
+* An understanding of how comprehensive the information they’re reading is. Are they looking at all the supplementary content available or just some amount of it? Is anything missing?
+* The ability to look for words/phrases that may not actually be in the regs (the common term may be different than the regulatory term).
+* Multiple options for navigating the regs depending on what they’re doing and their level of familiarity with the particular piece of reg.
+* Ability to trust that less experienced people will interpret the regs correctly based on what they see, and that misinterpretations will not arise based on the information provided.
+* An understanding of how current our information is and when it was last updated.
+
+**Goals**
+* Get into the regs and supplementary content quickly, without having to wade through less relevant material or UI elements
+* Be able to share information easily
+

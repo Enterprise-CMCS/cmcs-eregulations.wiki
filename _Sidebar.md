@@ -21,6 +21,7 @@
 * [[Research plan]]
 * [[Comparative analysis]]
 * [[Medicaid and CHIP regulations user experience]]
+* [[Initial pilot research outline]]
 * [[Transcript correction wordlist]]
 ### Usability studies
 * [[Usability study SOP]]

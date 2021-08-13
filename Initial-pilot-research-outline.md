@@ -11,19 +11,19 @@ _From October 2020_
 
 We'd like to talk to both people who have a lot of experience and people who may still be learning and improving their knowledge about interpreting regulations and subregulatory guidance, to help us identify how eRegulations may support them.
 
-#### People we know:
+#### People we know
 * Our Product Owners have a few notes and stories from people they talked to while preparing for this project
 * Policy and domain SME on our team!
 * Regulations SME who works with T-MSIS, MACPRO, and other systems
 
-#### People who work on drafting changes to regulations:
+#### People who work on drafting changes to regulations
 * A person from DSG
 * A person from a CMCS policy group, because they likely have a different perspective and may use different tools or have different needs
 * A contractor who contributes to this work for any group, because they may also have a different perspective than the employees do, such as different access to tools or different training
 * A person who works closely with states who are implementing CMS guidance, such as Medicaid Enterprise Systems State Officers
 * A person who interprets regulations and subregulatory guidance as part of their everyday job, such as an analyst who reviews State Plan Amendments (including reviewing Requests for Additional Information)
 
-#### Future people we'd like to talk to eventually, if possible:
+#### Future people we'd like to talk to eventually, if possible
 * A person in OGC who interprets regulations as part of their job
 * A State staff member who works with regulations as part of their job, such as drafting SPAs or overseeing Managed Care Plans
 * A person who works in an advocacy group, such as National Association of Medicaid Directors, who may comment on or otherwise engage with regulations

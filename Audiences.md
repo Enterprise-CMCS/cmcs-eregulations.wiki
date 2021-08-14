@@ -1,4 +1,4 @@
-_For eRegulations team members, see also **[Personas (requires CMS login)](https://confluenceent.cms.gov/display/CED/Human-Centered+Design?preview=/98768168/113543324/eRegs%20Personas%20-%2011.11.20.jpg)**._
+_If you're an eRegulations team member, see also **[Personas (requires CMS login)](https://confluenceent.cms.gov/display/CED/Human-Centered+Design?preview=/98768168/113543324/eRegs%20Personas%20-%2011.11.20.jpg)**._
 
 ### Focus for pilot stage
 

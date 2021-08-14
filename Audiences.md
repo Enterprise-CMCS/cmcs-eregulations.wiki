@@ -12,12 +12,14 @@ May also benefit from pilot stage:
 
 Potential future audiences:
 
-* State Staff
-  * Such as Policy Analysts
+* State Staff, for example:
+  * Policy Analysts
   * System Administrators
-  * Program Director
-* State Contractors
-  * Such as IT Developers
+  * Program Directors
+  * State Medicaid Directors
+  * State Plan Amendment Coordinators
+* State Contractors, for example:
+  * IT Developers
 * Managed Care Organizations
 * Fee-for-Service Providers
 * People in the broader public

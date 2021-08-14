@@ -3,6 +3,7 @@ This list is for our team to help us communicate in consistent ways among oursel
 ## General
 
 - **Bi-weekly:** Every other week
+- **Subregulatory** instead of sub-regulatory
 
 ## Research and Design
 
@@ -55,7 +56,7 @@ This list is for our team to help us communicate in consistent ways among oursel
 **Sidebar Content Structure Naming Conventions**
 
 - **Subpart Resources** / **Supplementary Content** : Everything in the right sidebar. Content that relates to one or more Chonk of regulation.
-- **Subreg Guidance:** A specific category in the right sidebar
+- **Subregulatory Guidance:** A specific category in the right sidebar
 
 - **Category** (example: &quot;Statutes/Executive Orders&quot; - everything under this will be collapsed)
   - **Name** (example: &quot;Social Security Act Section 1903(a)&quot;)

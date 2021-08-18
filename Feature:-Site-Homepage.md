@@ -31,6 +31,8 @@ We presented two strong design options to our CMS product owner and DIS director
 
 ## Research Findings
 
+_More about this study: [[Site flow findings and recommendations]]_
+
 - Because the table of contents was not visible above the fold, when users were asked to look for a regulation they defaulted to search rather than scrolling down. This is not necessarily bad, but search is currently not as robust as we want it to be.
 - Users might not understand that they can scroll down the page. 
    - It was unclear if users didn't know they could scroll, or if they jumped to search because search is so visible and the table of contents would have required some exploration - behavior might be different with less pressure to complete a task while being observed

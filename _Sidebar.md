@@ -5,6 +5,7 @@
 * [[Pilot stage]]
 * [[Potential capabilities]]
 * [[Policy content]]
+* [[Feature: Site homepage]]
 * [[Feature: definitions]]
 * [[Feature: timeline]]
 ### Decisions

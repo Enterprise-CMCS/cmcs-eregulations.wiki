@@ -15,7 +15,7 @@ How do we build trust and introduce users to eRegs while balancing:
  - Orienting users is important (i.e. display title, chapter, subpart, part, section)
 
 # Design History
-_Last updated 8.17.21_
+_Last updated August 2021_
 
 ## First Stage of Iterations (Figma Mockups)
 

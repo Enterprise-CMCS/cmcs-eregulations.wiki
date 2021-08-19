@@ -1,3 +1,7 @@
+# Description
+
+Internal web application for managing supplemental content categories and supplemental content items.
+
 # Problem statement
 
 In previous iterations of eRegulations worked on by other teams, such as [ATF eRegulations](https://regulations.atf.gov/), a domain/policy SME would need to write supplemental content in a document of some kind, go through their own content approval processes if necessary, and give the approved material to a developer to implement.

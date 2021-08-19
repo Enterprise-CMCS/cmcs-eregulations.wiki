@@ -6,8 +6,10 @@
 * [[Potential capabilities]]
 * [[Policy content]]
 * [[Feature: site homepage]]
-* [[Feature: definitions]]
+* [[Feature: content authoring]]
 * [[Feature: timeline]]
+* [[Feature: definitions]]
+
 ### Decisions
 * [[Decision: Reg content sources]]
 * [[Decision: Default content view]]

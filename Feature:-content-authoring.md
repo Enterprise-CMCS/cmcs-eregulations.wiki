@@ -1,6 +1,6 @@
 # Description
 
-Internal web application for managing supplemental content categories and supplemental content items.
+Internal web application for managing supplemental content categories and items. (Supplemental content means policy-related content outside of the regulation text that we import from eCFR.)
 
 # Problem statement
 

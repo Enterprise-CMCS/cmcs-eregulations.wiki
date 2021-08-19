@@ -1,6 +1,6 @@
 # Description
 
-Internal web application for managing supplemental content categories and items. (Supplemental content means policy-related content outside of the regulation text that we import from eCFR. For example, links to State Medicaid Director Letters are supplemental content items.)
+Internal web application for managing supplemental content categories and items. (When we say supplemental content, we mean policy-related content outside of the regulation text that we import from eCFR. For example, links to State Medicaid Director Letters are supplemental content items.)
 
 # Problem statement
 

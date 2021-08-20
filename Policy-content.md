@@ -29,6 +29,22 @@ In priority order for supplemental content:
 * 460: Programs of All-inclusive Care for the Elderly
 * 400: Introduction; Definitions [Subparts not applicable - only 400.203 is relevant to Medicaid]
 
+## Supplemental content hierarchy
+
+* Statutes (alphabetical order)
+* Rules with Preambles (most recent first, sorted by final rule)
+* Related Regulations (numerical order)
+* Subregulatory Guidance (most recent first for items with dates, then items without dates in alphabetical order)
+  * State Medicaid Director Letter (SMDL)
+  * State Health Official Letter (SHO)
+  * CMCS Informational Bulletin (CIB)
+  * Frequently Asked Questions (FAQs)
+* Implementation Resources (alphabetical order)
+  * Toolkits
+  * Technical Assistance for States
+  * State Plan Amendment Resources
+* Terms (alphabetical order)
+
 ## Supplemental content for each part
 
 ### Key supplemental content

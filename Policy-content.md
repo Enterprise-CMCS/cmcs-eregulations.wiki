@@ -45,24 +45,24 @@ In priority order for supplemental content:
   * State Plan Amendment Resources
 * Terms (alphabetical order)
 
-## Supplemental content for each part
+## Potential supplemental content for each part
 
 ### Key supplemental content
 
-Compile key supplemental content for each section: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs), with title, date, and link. (When a document indicates that it applies to the entire subpart, each section of the subpart needs to be included in the spreadsheet.)
+Key supplemental content for each section: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs), with title, date, and link. (When a document indicates that it applies to the entire subpart, each section of the subpart needs to be included in the spreadsheet.)
 
 ### Additional supplemental content
 
-Compile additional supplemental content for each part (related regs, FAQs, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and section.
+Additional supplemental content for each part (related regs, FAQs, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and section.
 
 ### Part summary
 
-Provide a one sentence summary of each part (for reg part homepage). When the part text has a good intro sentence, reuse/adapt that sentence - if it doesn’t, write a new one. Should be plain-ish language (thread the needle between “policy experts would think that’s a decent description” and “informed but inexperienced readers can understand it”).
+A one sentence summary of each part (for reg part homepage). When the part text has a good intro sentence, reuse/adapt that sentence - if it doesn’t, write a new one. Should be plain-ish language (thread the needle between “policy experts would think that’s a decent description” and “informed but inexperienced readers can understand it”).
 
 ### Related statutes for parts
 
-Provide brief list of key related statutes for each part (for reg part homepage) - don’t need to provide links, just names (SSA, ACA, etc).
+Brief list of key related statutes for each part (for reg part homepage).
 
 ### Key topics for parts
 
-Write a list of 3-5 key topics for each Part that inexperienced readers are likely looking for in that part, with links to key sections (for reg part homepages). Plain-ish language.
+List of 3-5 key topics for each Part that inexperienced readers are likely looking for in that part, with links to key sections (for reg part homepages). Plain-ish language.

@@ -31,7 +31,9 @@ In priority order for supplemental content:
 
 ## Supplemental content hierarchy
 
-In order to give our readers a clear understanding of supplemental content they can use to help them interpret the regulations, the categories should be organized in order of authoritativeness. The lists of items should be sorted in sensible ways.
+_For reference for the team._
+
+The top-level categories are arranged in order of authoritativeness.
 
 * Statutes (alphabetical order)
 * Rules with Preambles (most recent first, sorted by final rule)

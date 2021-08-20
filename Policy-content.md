@@ -49,11 +49,11 @@ In priority order for supplemental content:
 
 ### Key supplemental content
 
-Key supplemental content for each section: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs), with title, date, and link. (When a document indicates that it applies to the entire subpart, each section of the subpart needs to be included in the spreadsheet.)
+Key supplemental content for each subpart: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs). Include title, date, link, and section.
 
 ### Additional supplemental content
 
-Additional supplemental content for each part (related regs, FAQs, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and section.
+Additional supplemental content for each subpart (related regs, FAQs, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and section.
 
 ### Part summary
 

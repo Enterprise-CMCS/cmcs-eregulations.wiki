@@ -33,7 +33,7 @@ In priority order for supplemental content:
 
 _For reference for the team._
 
-The top-level categories are arranged in order of authoritativeness.
+The top-level categories and subregulatory guidance subcategories are arranged in order of authoritativeness.
 
 * Statutes (alphabetical order)
 * Rules with Preambles (most recent first, sorted by final rule)

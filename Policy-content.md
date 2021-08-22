@@ -1,23 +1,23 @@
-This is an outline of core policy content work for this instance of eRegs.
+This is an outline of core policy content work for this instance of eRegulations.
 
 ## Potential parts to add
 
 * 42 CFR 600 (Basic Health Program) 
 * 45 CFR 144 (Basic Health Program)
-* 45 CFR 75
-* 45 CFR 95
-* 45 CFR 155
+* 45 CFR 75 (Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards)
+* 45 CFR 95 (General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)
+* 45 CFR 155 (Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act)
 
 ## Parts in scope
 
 In priority order for supplemental content:
 
 * 433: State Fiscal Administration
+* 440: Services: General Provisions
 * 435: Eligibility In The States, District Of Columbia, The Northern Mariana Islands, And American Samoa
 * 430: Grants To States For Medical Assistance Programs
 * 431: State Organization And General Administration
 * 438: Managed Care
-* 440: Services: General Provisions
 * 455: Program Integrity: Medicaid
 * 441: Services: Requirements and Limits Applicable to Specific Services
 * 447: Payment for Services
@@ -44,20 +44,22 @@ The top-level categories and subregulatory guidance subcategories are arranged i
   * CMCS Informational Bulletin (CIB)
   * Frequently Asked Questions (FAQs)
 * Implementation Resources (alphabetical order)
-  * Toolkits
-  * Technical Assistance for States
   * State Plan Amendment Resources
+  * Technical Assistance for States
+  * Templates
+  * Toolkits
+  * Waiver Resources
 * Terms (alphabetical order)
 
 ## Potential supplemental content for each part
 
 ### Key supplemental content
 
-Key supplemental content for each subpart: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs). Include title, date, link, and section.
+Key supplemental content for each subpart: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs), Frequently Asked Questions (FAQs). Include title, date, link, and subpart/section.
 
 ### Additional supplemental content
 
-Additional supplemental content for each subpart (related regs, FAQs, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and section.
+Additional supplemental content for each subpart (related regulations, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and subpart/section.
 
 ### Part summary
 

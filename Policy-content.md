@@ -12,22 +12,22 @@ This is an outline of core policy content work for this instance of eRegulations
 
 In priority order for supplemental content:
 
-* 433: State Fiscal Administration
-* 440: Services: General Provisions
-* 435: Eligibility In The States, District Of Columbia, The Northern Mariana Islands, And American Samoa
-* 430: Grants To States For Medical Assistance Programs
-* 431: State Organization And General Administration
-* 438: Managed Care
-* 455: Program Integrity: Medicaid
-* 441: Services: Requirements and Limits Applicable to Specific Services
-* 447: Payment for Services
-* 434: Contracts
-* 432: State Personnel Administration
-* 457: Allotments and Grants to States [CHIP]
-* 436: Eligibility In Guam, Puerto Rico, And The Virgin Islands
-* 456: Utilization Control
-* 460: Programs of All-inclusive Care for the Elderly
-* 400: Introduction; Definitions [Subparts not applicable - only 400.203 is relevant to Medicaid]
+* 433 - State Fiscal Administration
+* 440 - Services: General Provisions
+* 435 - Eligibility In The States, District Of Columbia, The Northern Mariana Islands, And American Samoa
+* 430 - Grants To States For Medical Assistance Programs
+* 431 - State Organization And General Administration
+* 438 - Managed Care
+* 455 - Program Integrity: Medicaid
+* 441 - Services: Requirements and Limits Applicable to Specific Services
+* 447 - Payment for Services
+* 434 - Contracts
+* 432 - State Personnel Administration
+* 457 - Allotments and Grants to States [CHIP]
+* 436 - Eligibility In Guam, Puerto Rico, And The Virgin Islands
+* 456 - Utilization Control
+* 460 - Programs of All-inclusive Care for the Elderly
+* 400 - Introduction; Definitions [Subparts not applicable - only 400.203 is relevant to Medicaid]
 
 ## Supplemental content hierarchy
 

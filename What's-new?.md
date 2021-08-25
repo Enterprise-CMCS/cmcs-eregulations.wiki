@@ -1,4 +1,4 @@
-[DRAFT / CONCEPT ]
+[DRAFT / CONCEPT]
 
 _These are recent updates to the CMCS eRegulations website, both small and large._
 

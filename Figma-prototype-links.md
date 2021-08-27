@@ -4,7 +4,9 @@
 ## Features
 
 ### About page 
-* 
+* [Round 2 about page design](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=490%3A372&node-id=490%3A373&viewport=241%2C48%2C0.42&scaling=min-zoom)
+* [Round 1 about page design](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=220%3A0&node-id=220%3A489&viewport=241%2C48%2C0.28&scaling=min-zoom&starting-point-node-id=220%3A489&show-proto-sidebar=1)
+
 
 ### Content authoring
 * [Round 2 content authoring wireframes](https://www.figma.com/proto/5GjQVjyvjRZuCz3NanPZMV/eRegs-Content-Authoring-Wireframes?page-id=0%3A1&node-id=13%3A62&viewport=294%2C48%2C0.09&scaling=min-zoom) 
@@ -21,7 +23,16 @@
 * [Error page designs](https://www.figma.com/proto/HycZtR8lL5tFMnTG2eTPkY/eRegs-Features-Error-Pages?page-id=101%3A32&node-id=101%3A53)
 
 ### Homepage 
-* 
+* [Round 5 alternate homepage hero options](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=822%3A419&node-id=907%3A796&viewport=241%2C48%2C0.44&scaling=scale-down&starting-point-node-id=907%3A796&show-proto-sidebar=1) 
+* [Round 4 alternate homepage hero options](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=725%3A403&node-id=727%3A1365&viewport=341%2C48%2C0.11&scaling=scale-down&starting-point-node-id=727%3A1365&show-proto-sidebar=1) 
+* [Round 3 low-lift homepage hero revisions](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=623%3A401&node-id=623%3A741&viewport=341%2C48%2C0.27&scaling=scale-down&starting-point-node-id=623%3A741&show-proto-sidebar=1) 
+* Round 2 homepage design 
+    - [Option A (illustration-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=283%3A287&node-id=283%3A479&viewport=341%2C48%2C0.3&scaling=scale-down&starting-point-node-id=283%3A479&show-proto-sidebar=1)
+    - [Option B (copy-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=283%3A287&node-id=283%3A341&viewport=341%2C48%2C0.3&scaling=scale-down&starting-point-node-id=283%3A341&show-proto-sidebar=1)
+* Round 1 homepage design
+    - [Option A (illustration-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=205%3A47&node-id=283%3A782&viewport=341%2C48%2C0.17&scaling=min-zoom)
+    - [Option B (copy-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=220%3A0&node-id=220%3A350&viewport=341%2C48%2C0.33&scaling=min-zoom&starting-point-node-id=220%3A350&show-proto-sidebar=1)
+
 
 ### Reg part ToC 
 * [Reg part ToC designs](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=101%3A32&node-id=421%3A417&viewport=294%2C48%2C0.17&scaling=min-zoom&starting-point-node-id=421%3A417)

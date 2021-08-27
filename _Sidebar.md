@@ -36,6 +36,7 @@
 * [[Site flow findings and recommendations]]
 ### Design
 * [[Design standards and conventions]]
+* [[Figma prototype links]]
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]

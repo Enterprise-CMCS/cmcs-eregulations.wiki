@@ -24,6 +24,7 @@
 
 ### Homepage 
 * [Round 5 alternate homepage hero options](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=822%3A419&node-id=907%3A796&viewport=241%2C48%2C0.44&scaling=scale-down&starting-point-node-id=907%3A796&show-proto-sidebar=1) 
+   - _Note: We plan on moving forward with Option 2_
 * [Round 4 alternate homepage hero options](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=725%3A403&node-id=727%3A1365&viewport=341%2C48%2C0.11&scaling=scale-down&starting-point-node-id=727%3A1365&show-proto-sidebar=1) 
 * [Round 3 low-lift homepage hero revisions](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=623%3A401&node-id=623%3A741&viewport=341%2C48%2C0.27&scaling=scale-down&starting-point-node-id=623%3A741&show-proto-sidebar=1) 
 * Round 2 homepage design 
@@ -61,6 +62,7 @@
 
 ### Share & copy interactions
 * [Round 2 copy link or citation interactions](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=545%3A380&node-id=552%3A1516&viewport=294%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=552%3A1516&show-proto-sidebar=1) 
+   - _Note: We plan on moving forward with Option 2_
 * [Round 1 copy link to paragraph interactions & indenting edge cases](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=750%3A3028&node-id=750%3A4426&starting-point-node-id=750%3A4426) 
 * [Round 1 share page interactions (reg part ToC and subpart)](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=334%3A0&node-id=334%3A1&viewport=294%2C48%2C0.3&scaling=min-zoom)
 

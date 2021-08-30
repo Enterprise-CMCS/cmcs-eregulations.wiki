@@ -17,7 +17,7 @@ Following our objectives, we hope to eventually also make eRegulations available
 
 ## What's on this wiki?
 
-Our team puts notes and documentation into this wiki to help us maintain a shared understanding of our work - including what we've done (and why) and what we're working on (and why).
+Our team puts notes and documentation into this wiki to help us maintain a shared understanding of our work, including what we've done (and why).
 
 It's public in case anything in here is helpful to other teams, including anyone who may be interested in reusing our code for other eRegulations projects.
 

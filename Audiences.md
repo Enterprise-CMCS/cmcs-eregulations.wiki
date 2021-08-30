@@ -6,7 +6,7 @@ _If you're an eRegulations team member, see also **[Personas (requires CMS login
   * Especially people whose responsibilities include consistent and accurate interpretation of regulations in order to answer questions (including from states), analyze materials (such as State Plan Amendments), and develop documents (such as guidance, briefing materials, and proposed regulations)
 * CMCS Leadership - including group leadership
 
-See [[Fundamental needs and preferences]].
+*See [[Fundamental needs and preferences]] and [[Medicaid and CHIP regulations user experience]] for research summaries.*
 
 ### May also benefit from pilot stage
 

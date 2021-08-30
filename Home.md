@@ -1,13 +1,28 @@
-# Welcome to the CMCS eRegulations wiki!
+# Project context / problem statement
 
-eRegulations will be a web application that helps the Center for Medicaid and CHIP Services (CMCS) and State Medicaid staff find and interpret legislation, regulations, and guidance. It will weave relevant context and sub-regulatory guidance into the display of Medicaid regulations, and it will display the history of each regulation part. It is an adaptation of open source software developed by CFPB and 18F (GSA).
+CMCS (Center for Medicaid and CHIP Services) eRegulations is a web application project that aims for these objectives:
 
-This is a one-year pilot (September 2020 - September 2021). We aim for these objectives:
 * Reduce the time and effort required for CMCS staff to find, read, analyze, and update regulations pertaining to Medicaid and CHIP.
 * State Medicaid and CHIP agencies understand the regulatory requirements for their programs and can easily navigate and understand relevant regulations, laws, and sub-regulatory guidance.
 
-Notes from 18F teams who worked on earlier iterations of eRegulations:
+We started in September 2020 because existing services/resources for regulatory and subregulatory research weren't meeting the needs of CMCS staff, especially being able to find all relevant policy materials for a particular topic without having to spend a lot of time and effort searching for and compiling their own resources.
 
-* [ATF eRegs research](https://github.com/18F/atf-eregs/wiki)
-* [OMB eRegs research](https://github.com/18F/omb-eregs/wiki)
-* [eRegs Notice & Comment research](https://github.com/18F/epa-notice/wiki)
+Key ways that CMCS eRegulations is different from existing services and resources:
+* Brings multiple kinds of policy resources into context with each other (instead of being the publisher of a specific type of CMCS policy information)
+* Specialized focus on CMCS needs (not on being a general source of government information)
+
+We want to see people adopting eRegulations as part of their work because they decide it helps them find what they need.
+
+## What's on this wiki?
+
+Our team puts notes and documentation into this wiki to help us maintain a shared understanding of our work - including what we've done (and why) and what we're working on (and why).
+
+It's public in case anything in here is helpful to other teams, including anyone who may be interested in reusing our code for other eRegulations projects.
+
+## Previous versions of eRegulations
+
+This is an adaptation of [open source software developed by CFPB and 18F (GSA)](https://eregs.github.io/). Notes from 18F teams who worked on earlier iterations of eRegulations:
+
+* [ATF eRegulations research](https://github.com/18F/atf-eregs/wiki)
+* [OMB eRegulations research](https://github.com/18F/omb-eregs/wiki)
+* [eRegulations Notice & Comment research](https://github.com/18F/epa-notice/wiki)

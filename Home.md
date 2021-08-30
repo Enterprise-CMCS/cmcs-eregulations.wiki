@@ -8,10 +8,12 @@ CMCS (Center for Medicaid and CHIP Services) eRegulations is a web application p
 We started in September 2020 because existing services/resources for regulatory and subregulatory research weren't meeting the needs of CMCS staff, especially being able to find all relevant policy materials for a particular topic without having to spend a lot of time and effort searching for and compiling their own resources.
 
 Key ways that CMCS eRegulations is different from existing services and resources:
-* Brings multiple kinds of policy resources into context with each other (instead of being the publisher of a specific type of CMCS policy information)
-* Specialized focus on CMCS needs (not on being a general source of government information)
+* Brings multiple kinds of policy resources into context with each other (instead of being the publisher of a specific category of policy information)
+* Specialized focus on CMCS needs (not a general publisher of federal government information)
 
-We want to see people adopting eRegulations as part of their work because they decide it helps them find what they need.
+We want to see CMCS staff adopting eRegulations as part of their work because they decide it helps them find what they need.
+
+Following our objectives, we hope to eventually also make eRegulations available to State Medicaid and CHIP agency staff.
 
 ## What's on this wiki?
 

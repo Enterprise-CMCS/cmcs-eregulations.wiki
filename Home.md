@@ -5,7 +5,7 @@ CMCS (Center for Medicaid and CHIP Services) eRegulations is a web application p
 * Reduce the time and effort required for CMCS staff to find, read, analyze, and update regulations pertaining to Medicaid and CHIP.
 * State Medicaid and CHIP agencies understand the regulatory requirements for their programs and can easily navigate and understand relevant regulations, laws, and sub-regulatory guidance.
 
-We started in September 2020 because existing services/resources for regulatory and subregulatory research weren't meeting the needs of CMCS staff, especially being able to find all relevant policy materials for a particular topic without having to spend a lot of time and effort searching for and compiling their own resources.
+We started in September 2020 because existing services/resources for regulatory and subregulatory research weren't meeting the needs of CMCS staff, especially being able to find all relevant policy materials for a particular topic without having to spend a lot of time and effort searching for and compiling resources.
 
 Key ways that CMCS eRegulations is different from existing services and resources:
 * Brings multiple kinds of policy resources into context with each other (instead of being the publisher of a specific category of policy information)

@@ -38,6 +38,8 @@
     - [Option A (illustration-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=205%3A47&node-id=283%3A782&viewport=341%2C48%2C0.17&scaling=min-zoom)
     - [Option B (copy-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=220%3A0&node-id=220%3A350&viewport=341%2C48%2C0.33&scaling=min-zoom&starting-point-node-id=220%3A350&show-proto-sidebar=1)
 
+### Multiple content views 
+* [Round 1 low-lift design experimentation](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=1270%3A1112&node-id=1273%3A3066&viewport=2574%2C550%2C0.09243987500667572&scaling=scale-down&starting-point-node-id=1273%3A3066&show-proto-sidebar=1) 
 
 ### Reg part ToC 
 * [Round 2 reg part ToC designs](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=101%3A32&node-id=421%3A417&viewport=294%2C48%2C0.17&scaling=min-zoom&starting-point-node-id=421%3A417)
@@ -86,10 +88,10 @@
 * [Round 1 sidebar nav wireframes](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=0%3A1&node-id=1%3A191&viewport=380%2C48%2C0.14&scaling=min-zoom) 
 
 ### Supplemental content 
-* [Round 2 supplemental content designs](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=1012%3A0&node-id=1012%3A1&starting-point-node-id=1012%3A1) 
+* [Round 2 supplemental content designs](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Cross-references-Subreg-Search?page-id=1012%3A0&node-id=1012%3A1&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down) 
 * Round 1 supplemental content designs 
-    - [Option A](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=3%3A2645&node-id=3%3A3185&starting-point-node-id=3%3A3185) 
-    - [Option B](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&starting-point-node-id=3%3A620)
+    - [Option A (dropdown menu)](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=3%3A2645&node-id=3%3A3185&starting-point-node-id=3%3A3185) 
+    - [Option B (slide out menu)](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&starting-point-node-id=3%3A620)
 
 ## December MVP designs 
 * [Design style guide & final visual designs](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=341%3A33&node-id=341%3A539&viewport=294%2C48%2C0.11&scaling=min-zoom) 

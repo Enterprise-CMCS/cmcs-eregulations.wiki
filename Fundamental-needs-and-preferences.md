@@ -1,4 +1,23 @@
+## CMCS staff findings from user research
+
+*Summarized in August 2021*
+
+#### Needs
+
+* Multiple views of the regulations (i.e. section, subpart, part). They want to conceptually zoom in and out with larger and smaller amounts of information, and search in browser via CTRL-F.
+* An understanding of how comprehensive the information they’re reading is. Are they looking at all the supplementary content available or just some amount of it? Is anything missing?
+* The ability to look for words/phrases that may not actually be in the regulations (the common term may be different than the regulatory term).
+* Multiple options for navigating the regulations depending on what they’re doing and their level of familiarity with the particular piece of regulation.
+* Ability to trust that less experienced people will interpret the regulations correctly based on what they see, and that misinterpretations will not arise based on the information provided.
+* An understanding of how current our information is and when it was last updated.
+
+#### Goals
+* Get into the regulations and supplementary content quickly, without having to wade through less relevant material or UI elements
+* Be able to share information easily
+
 ## Observed individual needs
+
+*Summarized in June 2021*
 
 ### Available technology
 - Users primarily use laptops for regulation research over the reg book. Many people use at least one external monitor. 
@@ -23,6 +42,9 @@
 - People will benefit from demonstrations of new features and training sessions and/or documentation on eRegulations capabilities
 
 ## Observed organizational needs
+
+*Summarized in June 2021*
+
 - eRegulations users are across the Centers for Medicaid and CHIP (both DSG and the policy groups). 
 - Different departments within DSG have different needs for their tools.
 

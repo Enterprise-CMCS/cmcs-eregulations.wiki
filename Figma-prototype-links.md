@@ -13,11 +13,15 @@
 * [Round 1 content authoring wireframes](https://www.figma.com/proto/5GjQVjyvjRZuCz3NanPZMV/eRegs-Content-Authoring-Wireframes?page-id=34%3A0&node-id=34%3A23&viewport=294%2C48%2C0.09&scaling=min-zoom)
 
 
-### Cross-references 
-* 
+### Cross-references & definitions 
+* Round 2 cross-references & definitions designs
+    - [Option A (popup preview)](https://www.figma.com/proto/aXOc2RrZK5T3VPCS87CsAx/eRegs-Features-Cross-References?node-id=265%3A854&viewport=846%2C456%2C0.09240549802780151&scaling=scale-down)
+    - [Option B (sticky preview)](https://www.figma.com/proto/aXOc2RrZK5T3VPCS87CsAx/eRegs-Features-Cross-References?node-id=265%3A5196&viewport=1116%2C-301%2C0.13695302605628967&scaling=scale-down)
+* Round 1 cross-references & definitions designs
+    - [Option A (preview popups)](https://www.figma.com/proto/aXOc2RrZK5T3VPCS87CsAx/eRegs-Features-Cross-References?node-id=130%3A1479&viewport=795%2C461%2C0.08565136045217514&scaling=scale-down)
+    - [Option B (sticky external link preview)](https://www.figma.com/proto/aXOc2RrZK5T3VPCS87CsAx/eRegs-Features-Cross-References?node-id=137%3A1571&viewport=17%2C410%2C0.13242393732070923&scaling=scale-down)
+    - [Option C (simple hover-over tool tip)](https://www.figma.com/proto/aXOc2RrZK5T3VPCS87CsAx/eRegs-Features-Cross-References?node-id=137%3A2351&viewport=654%2C1160%2C0.7053981423377991&scaling=scale-down)
 
-### Definitions 
-* 
 
 ### Error pages
 * [Error page designs](https://www.figma.com/proto/HycZtR8lL5tFMnTG2eTPkY/eRegs-Features-Error-Pages?page-id=101%3A32&node-id=101%3A53)
@@ -36,7 +40,10 @@
 
 
 ### Reg part ToC 
-* [Reg part ToC designs](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=101%3A32&node-id=421%3A417&viewport=294%2C48%2C0.17&scaling=min-zoom&starting-point-node-id=421%3A417)
+* [Round 2 reg part ToC designs](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=101%3A32&node-id=421%3A417&viewport=294%2C48%2C0.17&scaling=min-zoom&starting-point-node-id=421%3A417)
+* Round 1 reg part landing page designs
+    - [Option A (table of contents)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A3516&viewport=505%2C-3031%2C0.5081982612609863&scaling=scale-down)
+    - [Option B (full reg text)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A4582&viewport=364%2C-2052%2C0.24229896068572998&scaling=scale-down)
 
 ### Reg timeline 
 * [Round 3 timeline designs](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=731%3A0&node-id=744%3A1&viewport=294%2C48%2C0.05&scaling=min-zoom) 
@@ -79,7 +86,10 @@
 * [Round 1 sidebar nav wireframes](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=0%3A1&node-id=1%3A191&viewport=380%2C48%2C0.14&scaling=min-zoom) 
 
 ### Supplemental content 
-* 
+* [Round 2 supplemental content designs](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=1012%3A0&node-id=1012%3A1&starting-point-node-id=1012%3A1) 
+* Round 1 supplemental content designs 
+    - [Option A](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=3%3A2645&node-id=3%3A3185&starting-point-node-id=3%3A3185) 
+    - [Option B](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&starting-point-node-id=3%3A620)
 
 ## December MVP designs 
 * [Design style guide & final visual designs](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=341%3A33&node-id=341%3A539&viewport=294%2C48%2C0.11&scaling=min-zoom) 

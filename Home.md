@@ -13,7 +13,7 @@ Key ways that CMCS eRegulations is different from existing services and resource
 
 We want to see CMCS staff adopting eRegulations as part of their work because they decide it helps them find what they need.
 
-Following our objectives, we hope to eventually also make eRegulations available to State Medicaid and CHIP agency staff.
+Following our objectives, we hope to eventually make eRegulations available to State Medicaid and CHIP agency staff.
 
 ## What's on this wiki?
 

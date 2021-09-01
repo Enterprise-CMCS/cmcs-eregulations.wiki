@@ -9,7 +9,7 @@ We started in September 2020 because existing services/resources for regulatory 
 
 Key ways that CMCS eRegulations is different from existing services and resources:
 * Brings multiple kinds of policy resources into context with each other (instead of being the publisher of a specific category of policy information)
-* Specialized focus on CMCS needs (not a general publisher of federal government information)
+* Specialized focus on CMCS needs (not a general publisher of federal government information that has to serve all federal agencies)
 
 We want to see CMCS staff adopting eRegulations as part of their work because they decide it helps them find what they need.
 

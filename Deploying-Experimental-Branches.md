@@ -2,7 +2,7 @@ Sometimes we want to show work done in branches before they are merged into main
 
 To deploy experimental branches: 
 1. Push your branch to the cmcs-eregulations repo.
-2. Go to "Actions"
+2. Go to the "Actions" tab.
 3. Under the Workflows section on the left side of the screen, select "Deploy Experimental".
 4. Click "Run Workflow" button at the right side of screen.
 5. Choose your branch from the "Use workflow from" dropdown button, and then click "Run Workflow".

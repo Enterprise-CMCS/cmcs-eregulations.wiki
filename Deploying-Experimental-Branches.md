@@ -1,6 +1,6 @@
 Sometimes we want to show work done in branches before they are merged into main. This is where the deploy-experimental GitHub action comes in.
 
-Note: your branch name cannot be longer than **27 characters**.
+**Note:** your branch name cannot be longer than **27 characters**.
 
 To deploy experimental branches: 
 1. Push your branch to the cmcs-eregulations repo.

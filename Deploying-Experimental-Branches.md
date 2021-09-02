@@ -13,7 +13,7 @@ To deploy experimental branches:
 10. Scroll through steps until you find the `endpoints` section.  The first link is the link to your branch deployed as a site.
 ```
 endpoints:
-  ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment
+  **ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment**
   ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment/{proxy+}
 ```
 11. Share this link with anyone you wish!

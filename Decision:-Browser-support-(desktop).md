@@ -70,7 +70,7 @@ The few users on IE11 and Safari will see a message recommending that they view 
 
 ## Consequences
 
-Supporting an 8-year-old browser (IE11) would add significant time, money, and frustration to development. By choosing to not support it, we're crafting eRegs around modern web standards and features. 
+Supporting an 8-year-old browser (IE11) would add significant time, money, and frustration to development. By choosing to not support it, we're crafting eRegulations around modern web standards and features. 
 
 ### Update
 

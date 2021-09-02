@@ -10,5 +10,10 @@ To deploy experimental branches:
 7. Click on this new in progress workflow.
 8. Click on the "deploy" job.
 9. Wait for the "deploy regulations site server" step to be completed, then click to expand that to display information for that step.
-
-Looking at the action run you will see the serverless instance URL posted.
+10. Scroll through steps until you find the `endpoints` section.  The first link is the link to your branch deployed as a site.
+```
+endpoints:
+  ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment
+  ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment/{proxy+}
+```
+11. Share this link with anyone you wish!

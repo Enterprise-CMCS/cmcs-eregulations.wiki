@@ -10,10 +10,10 @@ To deploy experimental branches:
 7. Click on this new in progress workflow.
 8. Click on the "deploy" job.
 9. Wait for the "deploy regulations site server" step to be completed, then click to expand that to display information for that step.
-10. Scroll through steps until you find the `endpoints` section.  The first link is the link to your branch deployed as a site.
+10. Scroll through steps until you find the `endpoints` section.  The first link is the link to your branch deployed as a site.  Example:
 ```
 endpoints:
-  ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment
-  ANY - https://n1d7oujcud.execute-api.us-east-1.amazonaws.com/dev-footer-adjustment/{proxy+}
+  ANY - https://<guid>.execute-api.us-east-1.amazonaws.com/<branch-name)
+  ANY - https://<guid>.execute-api.us-east-1.amazonaws.com/<branch-name>/{proxy+}
 ```
 11. Share this link with anyone you wish!

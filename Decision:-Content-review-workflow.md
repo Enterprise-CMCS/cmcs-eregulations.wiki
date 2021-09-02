@@ -48,18 +48,18 @@ Both internal and partner SME review work may include:
 
 Policy SME suggested that these views would be helpful for review work:
 
- * Choose a regulation subpart or section and see a readable list of the documents attached to that subpart or section.
- * Choose a document and see a readable list of the regulation sections that are attached to it.
- * See a list of documents that don't have any regulation sections attached to them.
- * See a list of regulation subparts and sections that don't have any documents attached to them.
+ * Choose a regulation subpart or section and see a readable list of the documents attached to that subpart or section
+ * Choose a document and see a readable list of the regulation sections that are attached to it
+ * See a list of documents that don't have any regulation sections attached to them
+ * See a list of regulation subparts and sections that don't have any documents attached to them
  * Choose a category and see what documents are are attached to that category 
 
 ## Things we need to decide + options for them
 
 So far, we’ve discussed potential ways to support reviewing content:
 
-* Within the admin panel, enable the policy SME to pull up various “report” views that give them insight into the data in the system.
-* Within the admin panel, enable exporting a CSV/spreadsheet that a policy SME could use for analysis, insight, and review.
+* Within the admin panel, enable the policy SME to pull up various “report” views that give them insight into the data in the system
+* Within the admin panel, enable exporting a CSV/spreadsheet that a policy SME could use for analysis, insight, and review
 
 We’ve also discussed ways to enable managing/approving content:
 

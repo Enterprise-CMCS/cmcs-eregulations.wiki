@@ -79,7 +79,8 @@ And ways to support oversight and transparency in general:
 ### How can we learn more, including prototypes people can try and questions we can ask?
 
 We're already trying out a spreadsheet-based prototype for policy SME review! We should see how that goes.
-Conduct usability testing on the admin tool and/or spreadsheets with policy SMEs.
+
+Conduct usability testing on the admin tool and/or spreadsheets with policy SMEs. (We'd need to describe our usability testing goals.)
 
 ## Consequences
 

@@ -28,9 +28,9 @@ It is sometimes more straightforward to have data review directly within an admi
 
 #### User expertise and tool access
 
-Most policy SMEs are comfortable with complex spreadsheets of content - they use them for a lot of their work.
+Some policy SMEs may be comfortable with complex spreadsheets of content, but would need to validate overall competency and comfort with format.
 
-CMS policy SMEs usually don’t have access to Google Sheets for collaboration, but some of them use Box.net for a similar purpose - you can upload a spreadsheet and work on it in the browser together.
+CMS policy SMEs usually don’t have access to Google Sheets for collaboration, but some of them use Box.net for a similar purpose - you can upload a spreadsheet and work on it in the browser together. Could also potentially use SharePoint but requires access permissions. 
 
 #### What do people need to do?
 
@@ -42,13 +42,17 @@ Both internal and partner SME review work may include:
 * Check whether an obsolete or withdrawn piece of content is included
 * Check whether a brand-new piece of content is included
 * Review what’s been added or changed since the last time they checked
+* Check whether supplemental content is tagged to the appropriate subpart/section, including if a subpart/section is missing or needs to be deleted
+* Determine whether a document or resource link should not be included on the site 
+* Check whether supplemental content is tagged to the category
 
 Policy SME suggested that these views would be helpful for review work:
 
- * Choose a regulation section and see a readable list of the documents attached to that section.
+ * Choose a regulation subpart or section and see a readable list of the documents attached to that subpart or section.
  * Choose a document and see a readable list of the regulation sections that are attached to it.
  * See a list of documents that don't have any regulation sections attached to them.
- * See a list of regulation sections that don't have any documents attached to them.
+ * See a list of regulation subparts and sections that don't have any documents attached to them.
+ * Choose a category and see what documents are are attached to that category 
 
 ## Things we need to decide + options for them
 
@@ -59,13 +63,14 @@ So far, we’ve discussed potential ways to support reviewing content:
 
 We’ve also discussed ways to enable managing/approving content:
 
-* Within the admin panel, enable policy SMEs to approve, hide, or comment on items
-* A spreadsheet of content that has columns for approving, hiding, and commenting on items (team policy SME then inputs any necessary changes into the admin panel)
+* Within the admin panel, enable policy SMEs to approve, delete, hide, or comment on items
+* A spreadsheet of content that has columns for approving, deleting, hiding, and commenting on items (team policy SME then inputs any necessary changes into the admin panel)
+
 
 And ways to support oversight and transparency in general:
 
 * Provide a detailed “recent actions” view in the admin panel
-* Provide a log on the website of recent actions
+* Provide a log on the website of recent actions by user
 * Enable exporting supplemental content information from the website as a CSV/spreadsheet
 
 ### What do we need to know before we can decide?
@@ -74,6 +79,7 @@ And ways to support oversight and transparency in general:
 ### How can we learn more, including prototypes people can try and questions we can ask?
 
 We're already trying out a spreadsheet-based prototype for policy SME review! We should see how that goes.
+Conduct usability testing on the admin tool and/or spreadsheets with policy SMEs.
 
 ## Consequences
 

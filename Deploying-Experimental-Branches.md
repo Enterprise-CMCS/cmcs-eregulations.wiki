@@ -2,7 +2,7 @@ Sometimes we want to show work done in branches before they are merged into main
 
 To deploy experimental branches: 
 1. Push your branch to the cmcs-eregulations repo.
-2. Go to "Actions"
+2. Go to the "Actions" tab.
 3. Under the Workflows section on the left side of the screen, select "Deploy Experimental".
 4. Click "Run Workflow" button at the right side of screen.
 5. Choose your branch from the "Use workflow from" dropdown button, and then click "Run Workflow".
@@ -10,7 +10,7 @@ To deploy experimental branches:
 7. Click on this new in progress workflow.
 8. Click on the "deploy" job.
 9. Wait for the "deploy regulations site server" step to be completed, then click to expand that to display information for that step.
-10. Scroll through steps until you find the `endpoints` section.  The first link is the link to your branch deployed as a site.  Example:
+10. Scroll through steps until you find the `endpoints` section.  The **first link** is the link to your branch deployed as a site.  Example:
 ```
 endpoints:
   ANY - https://<guid>.execute-api.us-east-1.amazonaws.com/<branch-name)

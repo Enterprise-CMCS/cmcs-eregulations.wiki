@@ -54,7 +54,7 @@ From March 2021: [Site analytics PDF (requires login and access)](https://drive.
 
 The largest user base by far is Windows/Chrome, followed by iOS/Safari, Android/Chrome, and then Windows/Edge.
 
-However, we're primarily supporting desktop users because CMCS users don't use their mobile devices for research work, which then makes Chrome and Edge on Windows the most relevant browsers in this set of analytics. 
+However, we're primarily supporting desktop users because CMCS users rarely use their mobile devices for research work, which then makes Chrome and Edge on Windows the most relevant browsers in this set of analytics. 
 
 #### Microsoft is ending Internet Explorer support
 
@@ -70,4 +70,10 @@ The few users on IE11 and Safari will see a message recommending that they view 
 
 ## Consequences
 
-Supporting an 8-year-old browser (IE11) would add significant time, money, and frustration to development. By choosing to not support it, we're crafting eRegs around modern web standards and features. 
+Supporting an 8-year-old browser (IE11) would add significant time, money, and frustration to development. By choosing to not support it, we're crafting eRegulations around modern web standards and features. 
+
+### Update
+
+[As of August 2021](https://github.com/CMSgov/cmcs-eregulations/pull/117): for IE users, the site displays this pop-up message. The reader can dismiss the pop-up on that page. If they visit another page on the site, they get the pop-up again and can dismiss it again. Our goal was to allow people to do their task in IE if they really wanted to, just with an appropriate notice that it would work better in another browser.
+
+![Screenshot of notice that says "Browser Not Supported" and encourages the reader to use Firefox, Chrome, or Edge](https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/browser-support.png)

@@ -54,7 +54,7 @@ From March 2021: [Site analytics PDF (requires login and access)](https://drive.
 
 The largest user base by far is Windows/Chrome, followed by iOS/Safari, Android/Chrome, and then Windows/Edge.
 
-However, we're primarily supporting desktop users because CMCS users don't use their mobile devices for research work, which then makes Chrome and Edge on Windows the most relevant browsers in this set of analytics. 
+However, we're primarily supporting desktop users because CMCS users rarely use their mobile devices for research work, which then makes Chrome and Edge on Windows the most relevant browsers in this set of analytics. 
 
 #### Microsoft is ending Internet Explorer support
 

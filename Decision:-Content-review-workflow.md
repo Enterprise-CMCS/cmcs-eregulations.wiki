@@ -20,7 +20,13 @@ Supporting questions: What do we need to know more about before we can decide? H
 
 ### What we know
 
-#### User expertise and access to tools
+#### Capabilities and tradeoffs
+
+It is possible to modify our admin panel and website to provide various functionality, including providing views of the data or downloadable CSVs that are easy to import into a spreadsheet.
+
+It is sometimes more straightforward to have data review directly within an admin panel - instead of on our custom website or in a custom exported format - to reduce the risk of website display or logic issues interfering with viewing the information.
+
+#### User expertise and tool access
 
 Most policy SMEs are comfortable with complex spreadsheets of content - they use them for a lot of their work.
 
@@ -36,6 +42,13 @@ Both internal and partner SME review work may include:
 * Check whether an obsolete or withdrawn piece of content is included
 * Check whether a brand-new piece of content is included
 * Review what’s been added or changed since the last time they checked
+
+Policy SME suggested that these views would be helpful for review work:
+
+ * Choose a regulation section and see a readable list of the documents attached to that section.
+ * Choose a document and see a readable list of the regulation sections that are attached to it.
+ * See a list of documents that don't have any regulation sections attached to them.
+ * See a list of regulation sections that don't have any documents attached to them.
 
 ## Things we need to decide + options for them
 

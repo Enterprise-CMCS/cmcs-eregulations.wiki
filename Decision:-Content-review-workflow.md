@@ -44,7 +44,7 @@ Both internal and partner SME review work may include:
 * Review what’s been added or changed since the last time they checked
 * Check whether supplemental content is tagged to the appropriate subpart/section, including if a subpart/section is missing or needs to be deleted
 * Determine whether a document or resource link should not be included on the site 
-* Check whether supplemental content is tagged to the category
+* Check whether supplemental content is tagged to the right category
 
 Policy SME suggested that these views would be helpful for review work:
 

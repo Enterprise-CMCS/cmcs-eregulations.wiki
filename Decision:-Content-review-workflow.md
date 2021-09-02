@@ -22,7 +22,7 @@ Supporting questions: What do we need to know more about before we can decide? H
 
 #### Capabilities and tradeoffs
 
-It is possible to modify our admin panel and website to provide various functionality, including providing views of the data or downloadable CSVs that are easy to import into a spreadsheet.
+It is possible to modify our admin panel and website to provide various functionality, including providing views of the data or downloadable CSVs/spreadsheets.
 
 It is sometimes more straightforward to have data review directly within an admin panel - instead of on our custom website or in a custom exported format - to reduce the risk of website display or logic issues interfering with viewing the information.
 

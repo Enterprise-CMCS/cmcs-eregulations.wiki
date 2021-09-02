@@ -7,6 +7,7 @@
 * [[Policy content]]
 * [[Feature: site homepage]]
 * [[Feature: content authoring]]
+  * [[Admin panel structure]]
 * [[Feature: timeline]]
 * [[Feature: definitions]]
 

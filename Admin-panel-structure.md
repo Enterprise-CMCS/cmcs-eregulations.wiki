@@ -21,9 +21,15 @@ The main forms of content (called "models" according to Django documentation) in
 | 1.2.3.1 | Add suppl. content                                   | form      | /admin/supplementary_content/supplementarycontent/add/ |
 
 ## Admin panel levels
+
+[Click to open full size image](https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/admin-levels.png)
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/admin-levels.png]]
 
 ## Admin panel connections
+
+[Click to open full size image](https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/admin-connections.png)
+
 [[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/admin-connections.png]]
 
 ### Figma link

@@ -1,5 +1,4 @@
 ### Product
-* [[What's new?]]
 * [[Use cases]]
 * [[Audiences]]
 * [[Pilot stage]]
@@ -10,6 +9,7 @@
   * [[Admin panel structure]]
 * [[Feature: timeline]]
 * [[Feature: definitions]]
+* [[What's new?]]
 
 ### Decisions
 * [[Decision: Reg content sources]]

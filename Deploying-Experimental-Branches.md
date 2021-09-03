@@ -1,4 +1,4 @@
-Sometimes we want to show work done in branches before they are merged into main. This is where the [deploy-experimental GitHub action](https://github.com/CMSgov/cmcs-eregulations/blob/main/.github/workflows/deploy-experimental.yml) comes in.
+Sometimes we want to show work done in branches before they are merged into main, such as for review by a policy and domain SME. This is where the [deploy-experimental GitHub action](https://github.com/CMSgov/cmcs-eregulations/blob/main/.github/workflows/deploy-experimental.yml) comes in.
 
 **Note:** your branch name cannot be longer than **27 characters**.
 

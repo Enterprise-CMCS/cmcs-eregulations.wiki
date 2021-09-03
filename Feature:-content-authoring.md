@@ -35,3 +35,5 @@ How content gets in:
 * Our team is working to get the existing spreadsheets uploaded by machine, so that Policy SME doesn't have to manually re-add them.
 * For additional content (not in spreadsheets) now and in the future, Policy SME will add in the authoring interface by hand.
 * Based on what we learn about CMCS policy staff needs and content governance needs, we may need to adjust or change our plans - for example, what kind of content workflow do we need? Can we make the Django admin tool support that?
+
+Here's a detailed look at [eRegulations' instance of the admin interface](https://github.com/CMSgov/cmcs-eregulations/wiki/Admin-panel-structure) for a better understanding of how it is structured.

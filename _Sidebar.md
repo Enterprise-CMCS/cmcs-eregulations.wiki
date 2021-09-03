@@ -20,6 +20,7 @@
 * [[Decision: Browser support (desktop)]]
 * [[Decision: Focus in left nav submenu]]
 * [[Decision: Multiple content views]]
+* [[Decision: Content review workflow]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

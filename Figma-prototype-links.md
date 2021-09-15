@@ -72,7 +72,7 @@
 ### Share & copy interactions
 * [Round 2 copy link or citation interactions](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=545%3A380&node-id=552%3A1516&viewport=294%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=552%3A1516&show-proto-sidebar=1) 
    - _Note: We plan on moving forward with Option 2_
-* [Round 1 copy link to paragraph interactions & indenting edge cases](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=750%3A3028&node-id=750%3A4426&starting-point-node-id=750%3A4426) 
+* [Round 1 copy link to paragraph interactions & indenting edge cases](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Share-and-Copy?page-id=700%3A740&node-id=700%3A741&viewport=276%2C48%2C0.14&scaling=min-zoom&starting-point-node-id=700%3A741) 
 * [Round 1 share page interactions (reg part ToC and subpart)](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=334%3A0&node-id=334%3A1&viewport=294%2C48%2C0.3&scaling=min-zoom)
 
 

@@ -42,7 +42,7 @@
 * [Round 1 low-lift design experimentation](https://www.figma.com/proto/pSAh3Kve15y47bnus9dQ0v/eRegs-Multiple-Views-Full-Part-Supplemental-Sidebar?page-id=1270%3A1112&node-id=1273%3A3066&viewport=276%2C48%2C0.06&scaling=scale-down&starting-point-node-id=1273%3A3066&show-proto-sidebar=1) 
 
 ### Reg part ToC 
-* [Round 2 reg part ToC designs](https://www.figma.com/proto/RmyGXJUhym6ks1hUNY7w2p/eRegs-Features-Reg-Part-ToC?page-id=101%3A32&node-id=421%3A417&viewport=294%2C48%2C0.17&scaling=min-zoom&starting-point-node-id=421%3A417)
+* [Round 2 reg part ToC designs](https://www.figma.com/proto/8qWariBepxpCHfL3ZLIVJ9/eRegs-Features-Reg-Part-ToC?page-id=101%3A32&node-id=421%3A417&viewport=276%2C48%2C0.42&scaling=min-zoom&starting-point-node-id=421%3A417)
 * Round 1 reg part landing page designs
     - [Option A (table of contents)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A3516&viewport=505%2C-3031%2C0.5081982612609863&scaling=scale-down)
     - [Option B (full reg text)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A4582&viewport=364%2C-2052%2C0.24229896068572998&scaling=scale-down)

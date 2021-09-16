@@ -90,8 +90,8 @@
 ### Supplemental content 
 * [Round 2 supplemental content designs](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Cross-references-Subreg-Search?page-id=1012%3A0&node-id=1012%3A1&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down) 
 * Round 1 supplemental content designs 
-    - [Option A (dropdown menu)](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=3%3A2645&node-id=3%3A3185&starting-point-node-id=3%3A3185) 
-    - [Option B (slide out menu)](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&starting-point-node-id=3%3A620)
+    - [Option A (dropdown menu)](https://www.figma.com/proto/tVxiF16IQgeDynPP7roHyK/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=3%3A2645&node-id=3%3A3185&viewport=276%2C48%2C0.24&scaling=scale-down&starting-point-node-id=3%3A3185) 
+    - [Option B (slide out menu)](https://www.figma.com/proto/tVxiF16IQgeDynPP7roHyK/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&viewport=276%2C48%2C0.3&scaling=scale-down&starting-point-node-id=3%3A620)
 
 ## December MVP designs 
 * [Design style guide & final visual designs](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=341%3A33&node-id=341%3A539&viewport=294%2C48%2C0.11&scaling=min-zoom) 

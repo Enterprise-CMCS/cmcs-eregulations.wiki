@@ -4,8 +4,8 @@
 ## Features
 
 ### About page 
-* [Round 2 about page design](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=490%3A372&node-id=490%3A373&viewport=241%2C48%2C0.42&scaling=min-zoom)
-* [Round 1 about page design](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=220%3A0&node-id=220%3A489&viewport=241%2C48%2C0.28&scaling=min-zoom&starting-point-node-id=220%3A489&show-proto-sidebar=1)
+* [Round 2 about page design](https://www.figma.com/proto/JdUo4DgBzN7X9AQXtOombX/eRegs-About?page-id=490%3A372&node-id=490%3A373&viewport=276%2C48%2C0.35&scaling=min-zoom)
+* [Round 1 about page design](https://www.figma.com/proto/JdUo4DgBzN7X9AQXtOombX/eRegs-About?page-id=220%3A0&node-id=220%3A489&viewport=276%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=220%3A489)
 
 
 ### Content authoring

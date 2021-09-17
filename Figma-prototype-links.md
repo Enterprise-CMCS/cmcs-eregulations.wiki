@@ -48,15 +48,15 @@
     - [Option B (full reg text)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A4582&viewport=364%2C-2052%2C0.24229896068572998&scaling=scale-down)
 
 ### Reg timeline 
-* [Round 3 timeline designs](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=731%3A0&node-id=744%3A1&viewport=294%2C48%2C0.05&scaling=min-zoom) 
-* [Round 2 timeline designs](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=71%3A2&node-id=128%3A1307&viewport=294%2C48%2C0.06&scaling=contain) 
-    - [Option A (modal)](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=134%3A2467&node-id=134%3A3051&viewport=294%2C48%2C0.11&scaling=scale-down&starting-point-node-id=134%3A3051) 
-    - [Option B (top bar)](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=453%3A2379&node-id=453%3A2997&viewport=294%2C48%2C0.11&scaling=scale-down&starting-point-node-id=453%3A2997) 
-* [Round 1 timeline designs](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=127%3A12&node-id=127%3A1433&viewport=294%2C48%2C0.07&scaling=contain) 
-* [Round 2 timeline wireframes](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=74%3A374&node-id=74%3A517&viewport=294%2C48%2C0.08&scaling=min-zoom)
+* [Round 3 timeline designs](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=731%3A0&node-id=744%3A1&viewport=334%2C48%2C0.09&scaling=min-zoom) 
+* [Round 2 timeline designs](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=71%3A2&node-id=128%3A1307&viewport=334%2C48%2C0.09&scaling=contain) 
+    - [Option A (modal)](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=134%3A2467&node-id=134%3A3051&viewport=334%2C48%2C0.11&scaling=scale-down&starting-point-node-id=134%3A3051) 
+    - [Option B (top bar)](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=453%3A2379&node-id=453%3A2997&viewport=334%2C48%2C0.14&scaling=scale-down&starting-point-node-id=453%3A2997) 
+* [Round 1 timeline designs](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=127%3A12&node-id=127%3A1433&viewport=334%2C48%2C0.08&scaling=contain) 
+* [Round 2 timeline wireframes](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=74%3A374&node-id=74%3A517&viewport=334%2C48%2C0.09&scaling=min-zoom)
 * Round 1 timeline wireframes
-    - [Option A (modal)](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=12%3A2&node-id=27%3A60&viewport=294%2C48%2C0.11&scaling=min-zoom)
-    - [Option B (top bar)](https://www.figma.com/proto/xAK8pTFTSHm68SmeYU8hKg/eRegs-Features-Reg-Timeline?page-id=0%3A1&node-id=1%3A937&viewport=294%2C48%2C0.11&scaling=min-zoom)
+    - [Option A (modal)](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=12%3A2&node-id=27%3A60&viewport=334%2C48%2C0.11&scaling=min-zoom)
+    - [Option B (top bar)](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=0%3A1&node-id=1%3A937&viewport=334%2C48%2C0.13&scaling=min-zoom)
 
 
 ### Responsive designs

@@ -77,15 +77,15 @@
 
 
 ### Sidebar & ToC navigation
-* [Round 3 sidebar nav designs](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=690%3A0&node-id=699%3A0&viewport=380%2C48%2C0.16&scaling=min-zoom&starting-point-node-id=699%3A0) 
-* [Round 2 sidebar nav designs](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=106%3A1424&node-id=106%3A1737&viewport=380%2C48%2C0.07&scaling=min-zoom&starting-point-node-id=106%3A1737) 
-    - [Reg part landing page with full part text](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=106%3A4507&node-id=354%3A2790&viewport=380%2C48%2C0.12&scaling=scale-down&starting-point-node-id=354%3A2790) 
-    - [Reg part landing page with ToC](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=106%3A3359&node-id=106%3A3516&viewport=380%2C48%2C0.18&scaling=scale-down&starting-point-node-id=106%3A3516)
-    - [Sidebar nav with expand / collapse tabs](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=106%3A7343&node-id=106%3A7631&viewport=380%2C48%2C0.44&scaling=scale-down&starting-point-node-id=106%3A7631) 
-    - [Sidebar nav with expand / collapse labeled icons](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=83%3A83&node-id=83%3A126&viewport=380%2C48%2C0.4&scaling=scale-down&starting-point-node-id=83%3A126) 
-* [Round 1 sidebar nav designs](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=59%3A386&node-id=76%3A135&viewport=380%2C48%2C0.07&scaling=min-zoom) 
-* [Round 2 sidebar nav wireframes](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=44%3A0&node-id=66%3A525&viewport=380%2C48%2C0.19&scaling=min-zoom) 
-* [Round 1 sidebar nav wireframes](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views-and-Navigation?page-id=0%3A1&node-id=1%3A191&viewport=380%2C48%2C0.14&scaling=min-zoom) 
+* [Round 3 sidebar nav designs](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=690%3A0&node-id=699%3A0&viewport=334%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=699%3A0) 
+* [Round 2 sidebar nav designs](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A1424&node-id=106%3A1737&viewport=334%2C48%2C0.02&scaling=min-zoom&starting-point-node-id=106%3A1737) 
+    - [Reg part landing page with full part text](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A4507&node-id=354%3A2790&viewport=334%2C48%2C0.13&scaling=scale-down&starting-point-node-id=354%3A2790) 
+    - [Reg part landing page with ToC](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A3359&node-id=106%3A3516&viewport=334%2C48%2C0.19&scaling=scale-down&starting-point-node-id=106%3A3516)
+    - [Sidebar nav with expand / collapse tabs](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A7343&node-id=106%3A7631&viewport=334%2C48%2C0.13&scaling=scale-down&starting-point-node-id=106%3A7631) 
+    - [Sidebar nav with expand / collapse labeled icons](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=83%3A83&node-id=83%3A126&viewport=334%2C48%2C0.13&scaling=scale-down&starting-point-node-id=83%3A126) 
+* [Round 1 sidebar nav designs](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=59%3A386&node-id=76%3A135&viewport=334%2C48%2C0.09&scaling=min-zoom) 
+* [Round 2 sidebar nav wireframes](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=44%3A0&node-id=66%3A525&viewport=334%2C48%2C0.23&scaling=min-zoom) 
+* [Round 1 sidebar nav wireframes](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=0%3A1&node-id=1%3A191&viewport=334%2C48%2C0.14&scaling=min-zoom) 
 
 ### Supplemental content 
 * [Round 2 supplemental content designs](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Cross-references-Subreg-Search?page-id=1012%3A0&node-id=1012%3A1&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down) 

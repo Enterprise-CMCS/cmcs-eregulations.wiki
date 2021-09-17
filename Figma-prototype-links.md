@@ -94,8 +94,8 @@
     - [Option B (slide out menu)](https://www.figma.com/proto/tVxiF16IQgeDynPP7roHyK/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&viewport=276%2C48%2C0.3&scaling=scale-down&starting-point-node-id=3%3A620)
 
 ## December MVP designs 
-* [Design style guide & final visual designs](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=341%3A33&node-id=341%3A539&viewport=294%2C48%2C0.11&scaling=min-zoom) 
-* [Visual design exploration](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=54%3A29&node-id=57%3A30&viewport=294%2C48%2C0.09&scaling=min-zoom) 
-* [Reg text page wireframes](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=0%3A1&node-id=1%3A2&viewport=294%2C48%2C0.19&scaling=min-zoom) 
-* [Reg part ToC page wireframes](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=6%3A154&node-id=6%3A155&viewport=294%2C48%2C0.2&scaling=min-zoom)
-* [Homepage wireframes](https://www.figma.com/proto/qcMM7Vkyts2YQPCxF7DTzN/eRegs-Dec-MVP-Designs?page-id=8%3A33&node-id=8%3A34&viewport=294%2C48%2C0.13&scaling=min-zoom)
+* [Design style guide & final visual designs](https://www.figma.com/proto/OKvk0xGIZ9Lv49SOe8Etjo/eRegs-Dec-MVP-Designs?page-id=341%3A33&node-id=341%3A539&viewport=276%2C48%2C0.12&scaling=min-zoom) 
+* [Visual design exploration](https://www.figma.com/proto/OKvk0xGIZ9Lv49SOe8Etjo/eRegs-Dec-MVP-Designs?page-id=54%3A29&node-id=57%3A30&viewport=276%2C48%2C0.1&scaling=min-zoom) 
+* [Reg text page wireframes](https://www.figma.com/proto/OKvk0xGIZ9Lv49SOe8Etjo/eRegs-Dec-MVP-Designs?page-id=0%3A1&node-id=1%3A2&viewport=276%2C48%2C0.08&scaling=min-zoom) 
+* [Reg part ToC page wireframes](https://www.figma.com/proto/OKvk0xGIZ9Lv49SOe8Etjo/eRegs-Dec-MVP-Designs?page-id=6%3A154&node-id=6%3A155&viewport=276%2C48%2C0.54&scaling=min-zoom)
+* [Homepage wireframes](https://www.figma.com/proto/OKvk0xGIZ9Lv49SOe8Etjo/eRegs-Dec-MVP-Designs?page-id=8%3A33&node-id=8%3A34&viewport=276%2C48%2C0.14&scaling=min-zoom)

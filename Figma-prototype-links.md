@@ -77,7 +77,7 @@
 
 
 ### Sidebar & ToC navigation
-* [Round 3 sidebar nav designs](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=690%3A0&node-id=699%3A0&viewport=334%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=699%3A0) 
+* [Round 3 sidebar nav designs](https://www.figma.com/proto/3dhoiS9hvl3zGwgEscOrO8/eRegs-Left-Sidebar-Expand-Collapse?page-id=690%3A0&node-id=699%3A0&viewport=334%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=699%3A0) 
 * [Round 2 sidebar nav designs](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A1424&node-id=106%3A1737&viewport=334%2C48%2C0.02&scaling=min-zoom&starting-point-node-id=106%3A1737) 
     - [Reg part landing page with full part text](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A4507&node-id=354%3A2790&viewport=334%2C48%2C0.13&scaling=scale-down&starting-point-node-id=354%3A2790) 
     - [Reg part landing page with ToC](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=106%3A3359&node-id=106%3A3516&viewport=334%2C48%2C0.19&scaling=scale-down&starting-point-node-id=106%3A3516)

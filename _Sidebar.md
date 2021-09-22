@@ -21,6 +21,7 @@
 * [[Decision: Focus in left nav submenu]]
 * [[Decision: Multiple content views]]
 * [[Decision: Content review workflow]]
+* [[Decision: Wayfinding while reading content]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

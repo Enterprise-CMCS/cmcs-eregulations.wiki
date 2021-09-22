@@ -46,10 +46,7 @@ Options:
 Should we have some kind of persistent auto-updating wayfinding line [like ATF eRegulations does](https://regulations.atf.gov/478-112/2019-24570#478-112-b-1-vii-C)?
 
 
-### What do we need to know before we can decide?
-
-
-### How can we learn more, including prototypes people can try and questions we can ask?
+### What do we need to learn before we can decide?
 
 
 ## Consequences

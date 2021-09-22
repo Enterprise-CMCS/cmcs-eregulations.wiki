@@ -16,11 +16,13 @@ When a regulation reader is reading through reg content, it can be easy to lose 
 
 ### Core questions
 
-How should the left sidebar behave when you click a link / use “jump to” to go somewhere new?
+What would be the best ways to help a reader better understand where they are? This may include:
 
-How should the left sidebar behave when you scroll up and down the page?
+* How should the left sidebar behave when you click a link or use “jump to” to go somewhere new?
 
-Should we have some kind of persistent auto-updating wayfinding line like ATF eRegulations does? [Example](https://regulations.atf.gov/478-112/2019-24570#478-112-b-1-vii-C)
+* How should the left sidebar behave when you scroll up and down the page?
+
+* Should we have some kind of persistent auto-updating wayfinding line like ATF eRegulations does? [Example](https://regulations.atf.gov/478-112/2019-24570#478-112-b-1-vii-C)
 
 ### What we know
 

@@ -30,6 +30,8 @@ We already highlight where you are within the left sidebar (subparts and section
 
 When we redesign our navigation to accommodate multi-view (section, subpart, and part view) and add parts of Title 45, that complexity will mean we'll need even more communication to the reader about where they are. Ideally, whatever we decide should be compatible with those concepts as well.
 
+Multiple scrolls and transitions on page may be interrupting each other (e.g. scrolling in middle reader column affecting scrolling in left sidebar on page load).
+
 ## Things we need to decide + options for them
 
 ### How should the left sidebar behave when you click a link / use “jump to” to go somewhere new?

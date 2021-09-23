@@ -88,8 +88,9 @@
 * [Round 1 sidebar nav wireframes](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=0%3A1&node-id=1%3A191&viewport=334%2C48%2C0.14&scaling=min-zoom) 
 
 ### Supplemental content 
-* [Round 2 supplemental content designs](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Cross-references-Subreg-Search?page-id=1012%3A0&node-id=1012%3A1&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down) 
-* Round 1 supplemental content designs 
+* [Round 3 supplemental content (separate sections for part & subpart resources)](https://www.figma.com/proto/zmL3WDsKmqvHZp2Aeh8sS7/eRegs-Supplemental-Sidebar-NPRMs-and-RFIs?page-id=1012%3A0&node-id=1913%3A22&viewport=334%2C48%2C0.18&scaling=scale-down&starting-point-node-id=1913%3A22)
+* [Round 2 supplemental content](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Cross-references-Subreg-Search?page-id=1012%3A0&node-id=1012%3A1&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down) 
+* Round 1 supplemental content 
     - [Option A (dropdown menu)](https://www.figma.com/proto/tVxiF16IQgeDynPP7roHyK/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=3%3A2645&node-id=3%3A3185&viewport=276%2C48%2C0.24&scaling=scale-down&starting-point-node-id=3%3A3185) 
     - [Option B (slide out menu)](https://www.figma.com/proto/tVxiF16IQgeDynPP7roHyK/eRegs-Prototype-Supplemental-Content-Cross-reference-Search?page-id=0%3A1&node-id=3%3A620&viewport=276%2C48%2C0.3&scaling=scale-down&starting-point-node-id=3%3A620)
 

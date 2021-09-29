@@ -47,6 +47,9 @@
     - [Option A (table of contents)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A3516&viewport=505%2C-3031%2C0.5081982612609863&scaling=scale-down)
     - [Option B (full reg text)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A4582&viewport=364%2C-2052%2C0.24229896068572998&scaling=scale-down)
 
+### Reg text
+* [Round 1 formulas, tables, and other special text cases](https://www.figma.com/proto/nptdltpNKxcamwdhk5Vfo1/eRegs-Tables-and-Formulas?page-id=700%3A740&node-id=802%3A567&viewport=241%2C48%2C0.34&scaling=min-zoom&starting-point-node-id=802%3A567&show-proto-sidebar=1) 
+
 ### Reg timeline 
 * [Round 3 timeline designs](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=731%3A0&node-id=744%3A1&viewport=334%2C48%2C0.09&scaling=min-zoom) 
 * [Round 2 timeline designs](https://www.figma.com/proto/V57yQN2vkuBXv4tbvkmax5/eRegs-Timeline-History?page-id=71%3A2&node-id=128%3A1307&viewport=334%2C48%2C0.09&scaling=contain) 

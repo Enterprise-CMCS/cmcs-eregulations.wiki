@@ -30,4 +30,4 @@ _Generally, while we do want to be succinct, lean toward being more descriptive 
 
 **eCFR** is always capitalized like that
 
-**eRegulations** / **eRegs** is an internal project nickname, not a user-facing product name. It doesn't have a user-facing product name, just a plain title describing it (Medicaid & CHIP Regulations), because it's part of the Medicaid.gov family of tools - similar to the [Federal Policy Guidance tool](https://www.medicaid.gov/federal-policy-guidance/index.html).
+**eRegulations** is our product name. **eRegs** is an internal project nickname. We use a plain title describing the site (Medicaid & CHIP eRegulations) because it's part of the Medicaid.gov family of tools.

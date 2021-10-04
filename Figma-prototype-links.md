@@ -48,6 +48,7 @@
     - [Option B (full reg text)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A4582&viewport=364%2C-2052%2C0.24229896068572998&scaling=scale-down)
 
 ### Reg text
+* [Round 2 formulas, tables, and other special text cases](https://www.figma.com/proto/nptdltpNKxcamwdhk5Vfo1/eRegs-Tables-and-Formulas?page-id=868%3A418&node-id=868%3A1413&viewport=312%2C48%2C0.09&scaling=scale-down&starting-point-node-id=868%3A1413&show-proto-sidebar=1) 
 * [Round 1 formulas, tables, and other special text cases](https://www.figma.com/proto/nptdltpNKxcamwdhk5Vfo1/eRegs-Tables-and-Formulas?page-id=700%3A740&node-id=802%3A567&viewport=241%2C48%2C0.34&scaling=min-zoom&starting-point-node-id=802%3A567&show-proto-sidebar=1) 
 
 ### Reg timeline 
@@ -92,6 +93,9 @@
 
 ### Supplemental content 
 * Supplemental content empty state designs
+    - Round 2 empty state design options
+      - [Option A (display categories with content)](https://www.figma.com/proto/FQdMse0AA2oerZSkJqiWrX/eRegs-Supplemental-Sidebar-Empty-State?page-id=2047%3A3996&node-id=2047%3A3998&viewport=312%2C48%2C0.13&scaling=scale-down&starting-point-node-id=2047%3A3998&show-proto-sidebar=1)
+       - [Option B (display all categories)](https://www.figma.com/proto/FQdMse0AA2oerZSkJqiWrX/eRegs-Supplemental-Sidebar-Empty-State?page-id=2047%3A3996&node-id=2047%3A4124&viewport=312%2C48%2C0.13&scaling=scale-down&starting-point-node-id=2047%3A4124&show-proto-sidebar=1)
     - [Round 1 empty state design exploration](https://www.figma.com/proto/FQdMse0AA2oerZSkJqiWrX/eRegs-Supplemental-Sidebar-Empty-State?page-id=1012%3A0&node-id=2008%3A370&viewport=241%2C48%2C0.07&scaling=scale-down&starting-point-node-id=2008%3A370&show-proto-sidebar=1)
 * [Round 3 supplemental content (separate sections for part & subpart resources)](https://www.figma.com/proto/zmL3WDsKmqvHZp2Aeh8sS7/eRegs-Supplemental-Sidebar-NPRMs-and-RFIs?page-id=1012%3A0&node-id=1913%3A22&viewport=334%2C48%2C0.18&scaling=scale-down&starting-point-node-id=1913%3A22)
 * [Round 2 supplemental content](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Prototype-Cross-references-Subreg-Search?page-id=1012%3A0&node-id=1012%3A1&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down) 

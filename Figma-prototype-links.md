@@ -8,7 +8,8 @@
 * [Round 1 about page design](https://www.figma.com/proto/JdUo4DgBzN7X9AQXtOombX/eRegs-About?page-id=220%3A0&node-id=220%3A489&viewport=276%2C48%2C0.22&scaling=min-zoom&starting-point-node-id=220%3A489)
 
 
-### Content authoring
+### Admin panel
+* [Round 1 reporting flows](https://www.figma.com/proto/2ZtupnotesO1QG2e2cp6qC/eRegs-Admin-Report?page-id=18%3A58&node-id=18%3A74&viewport=241%2C48%2C0.14&scaling=scale-down&starting-point-node-id=18%3A74&show-proto-sidebar=1)
 * [Round 2 content authoring wireframes](https://www.figma.com/proto/n1U7MZOkE9Lof9Z2ahvvQz/eRegs-Content-Authoring-Wireframes?page-id=0%3A1&node-id=13%3A62&viewport=276%2C48%2C0.11&scaling=min-zoom) 
 * [Round 1 content authoring wireframes](https://www.figma.com/proto/n1U7MZOkE9Lof9Z2ahvvQz/eRegs-Content-Authoring-Wireframes?page-id=34%3A0&node-id=34%3A23&viewport=276%2C48%2C0.08&scaling=min-zoom)
 

@@ -31,6 +31,8 @@ Each Federal Register document (such as a rule or NPRM) includes unstructured in
 
 Each Federal Register document also includes a structured list of the parts it is related to. For example, [for that same rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), the right sidebar includes: `42 CFR 433` `42 CFR 438` `42 CFR 447` `42 CFR 456`. The [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1#/) includes this structured data for documents (`cfr_references`).
 
+Older FR documents (mostly 1994 and older) often have incomplete information in the Federal Register API, either plain text or scans without OCR - for example, see [this 1994 rule available in plain text](https://www.federalregister.gov/documents/1994/07/25/94-17816/medicaid-program-home-and-community-based-services-and-respiratory-care-for-ventilator-dependent).
+
 #### CFR parts, subparts, and sections cite relevant FR documents
 
 CFR text includes semi-structured data about its relationship to FR documents:
@@ -78,6 +80,10 @@ So far, we've used the FR API to create lists of documents relevant to specific 
 Stories that exist:
 
 * [Spike: Can we correlate NPRMs and Final Rules automatically?](https://jiraent.cms.gov/browse/EREGCSC-925)
+
+### How should we handle older NPRMs and Final Rules in the sidebar?
+
+
 
 ## Consequences
 

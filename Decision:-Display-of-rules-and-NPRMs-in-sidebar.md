@@ -14,9 +14,9 @@ We want to display relevant rules in the sidebar subpart-by-subpart and section-
 
 How can we do this?
 
-How far can we get to that goal in an automated fashion? What elements would need to be done by hand?
+How far can we get to that goal in an automated fashion? What elements might need to be done by hand?
 
-What are helpful intermediate steps in iterative development toward this goal?
+What should we do as helpful intermediate steps in iterative development toward this goal?
 
 ### What we know
 
@@ -42,12 +42,40 @@ CFR text includes semi-structured data about its relationship to FR documents:
 * Most **sections** have footnotes that tell which FR documents established that section and updated it.
   * Example: [Part 438, Subpart A, Section 438.4](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438#438.4) says: "[81 FR 27853, May 6, 2016, as amended at 85 FR 72837, Nov. 13, 2020; 85 FR 72837, Nov. 13, 2020]"
 
+#### Related documents have related docket numbers
+
+Each FR document has a structured "Agency/Docket Number". We may be able to use this docket number to automatically group Final Rules and NPRMs.
+
+* For example, [for that same May 2021 proposed rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), the number is `CMS-2482-P2`. This number is available via the FR API (`docket_ids`).
+* That proposed rule says that it is proposing to delay the implementation of [a December 2020 final rule (85 FR 87000) that has the docket ID of `CMS-2482-F`](https://www.federalregister.gov/documents/2020/12/31/2020-28567/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and). It has the same list of related parts: `42 CFR 433` `42 CFR 438` `42 CFR 447` `42 CFR 456`.
+* That final rule references a June 2020 proposed rule with the number of 85 FR 37256, but the FR site links it to an unrelated rule because there appears to be a typo (?!?). The actual proposed rule it should reference is [85 FR 372**8**6, which has a docket ID of `CMS-2482-P`](https://www.federalregister.gov/documents/2020/06/19/2020-12970/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and). Also same list of related parts: `42 CFR 433` `42 CFR 438` `42 CFR 447` `42 CFR 456`.
+
+We're not sure how consistent CMS has been over the last few decades about using these docket numbers in a structured way consistently.
+
+Also, as that example shows, there is not a simple 1:1 relationship between a Final Rule and an NPRM. It's messy:
+
+* A Final Rule can be related to a later followup NPRM
+* A Final Rule can be related to multiple earlier NPRMs
+* A NPRM can be related to multiple earlier Final Rules
+* There can be a NPRM that never has a Final Rule
+* There can be an Interim Final Rule that didn't have an NPRM (although rare)
+
+## What we've done so far
+
+So far, we've used the FR API to create lists of documents relevant to specific parts (rules, NPRMs, and RFIs). We display them in our subpart sidebars and on our homepage.
+
+## What we don't know
+
+* Can we collect up the semi-structured FR citations in the CFR text and use them to create section-by-section and subpart-by-subpart lists of related final rules? (Can we automate that reliably?)
+* Can we use the docket numbers to group together related NPRMs and Final Rules? (Can we automate that reliably?)
+
 ## Things we need to decide + options for them
 
+### What could be a good sequence of stories to get toward this goal?
 
+Stories that exist:
 
-### What do we need to learn before we can decide?
-
+* [Spike: Can we correlate NPRMs and Final Rules automatically?](https://jiraent.cms.gov/browse/EREGCSC-925)
 
 ## Consequences
 

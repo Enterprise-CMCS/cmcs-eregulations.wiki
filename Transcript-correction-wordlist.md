@@ -1,7 +1,5 @@
 When we upload recordings of our usability study sessions to Dovetail, it prompts for a list of specific jargon to help it automatically correct the transcript. This is our collection of words to feed to Dovetail, to support readability and searchability of transcripts.
 
-`1115`
-`1135`
 `CHIP`
 `CIB`
 `CIBs`
@@ -23,6 +21,7 @@ When we upload recordings of our usability study sessions to Dovetail, it prompt
 `SHOs`
 `SMDL`
 `SMDLs`
+`SMD`
 `SMDs`
 `statute`
 `subchapter`

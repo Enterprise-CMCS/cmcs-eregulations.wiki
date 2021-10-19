@@ -67,7 +67,7 @@ So far, we've used the FR API to create lists of documents relevant to specific 
 ## What we don't know
 
 * Can we collect up the semi-structured FR citations in the CFR text and use them to create section-by-section and subpart-by-subpart lists of related final rules? (Can we automate that reliably?)
-* Can we use the docket numbers to group together related NPRMs and Final Rules? (Can we automate that reliably?)
+* Can we use the docket numbers to group together related NPRMs and Final Rules? (Can we automate that reliably? If we can't automate that reliably, can we build a way for a program to do a rough pass that a person can then correct in our admin UI?)
 
 ## Things we need to decide + options for them
 

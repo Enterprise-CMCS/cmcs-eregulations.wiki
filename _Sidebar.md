@@ -22,6 +22,7 @@
 * [[Decision: Multiple content views]]
 * [[Decision: Content review workflow]]
 * [[Decision: Wayfinding while reading content]]
+* [[Decision: Display of rules and NPRMs in sidebar]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

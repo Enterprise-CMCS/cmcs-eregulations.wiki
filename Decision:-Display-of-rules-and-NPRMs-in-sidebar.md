@@ -31,7 +31,15 @@ Each Federal Register document (such as a rule or NPRM) includes unstructured in
 
 Each Federal Register document also includes a structured list of the parts it is related to. For example, [for that same rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), the right sidebar includes: `42 CFR 433` `42 CFR 438` `42 CFR 447` `42 CFR 456`. The [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1#/) includes this structured data for documents (`cfr_references`).
 
-Older FR documents (mostly 1994 and older) often have incomplete information in the Federal Register API, either plain text or scans without OCR - for example, see [this 1994 rule available in plain text](https://www.federalregister.gov/documents/1994/07/25/94-17816/medicaid-program-home-and-community-based-services-and-respiratory-care-for-ventilator-dependent).
+#### Older FR documents have limited or no structured data available
+
+The FR API only has data going back to 1994. Documents from the 1990s may have incomplete information in the Federal Register API, either plain text or scans without OCR - for example, see [this 1994 rule available in plain text](https://www.federalregister.gov/documents/1994/07/25/94-17816/medicaid-program-home-and-community-based-services-and-respiratory-care-for-ventilator-dependent).
+
+There are many older FR documents that are still important to our readers. For example, 42 CFR § 456.2 has the following footnote indicating that its sources are all rules from the 1980s: [[46 FR 48566](https://federalregister.gov/citation/46-FR-48566), Oct. 1, 1981, as amended at [50 FR 15327](https://www.federalregister.gov/citation/50-FR-15327), Apr. 17, 1985; [51 FR 43198](https://www.federalregister.gov/citation/51-FR-43198), Dec. 1, 1986]. The best that the Federal Register website can do in an automated way is provide a link to a not-very-readable yellowish scan. This system has some errors - it doesn't always fetch a relevant PDF.
+
+The Library of Congress also has PDFs of old rules available, typically in better scans [like this one](https://tile.loc.gov/storage-services/service/ll/fedreg/fr043/fr043190/fr043190.pdf#page=359). When we tested this aspect of cross-reference linking, our readers preferred the LoC PDFs that Rebecca had selected by hand for the older rules. [From our study summary](https://github.com/CMSgov/cmcs-eregulations/wiki/Supplemental-content---crossrefs-findings-and-recommendations-II#part-2-cross-reference-sources):
+
+> Both options for older rules had issues: page load timeouts with the Library of Congress (LOC) scans vs Federal Register’s less readable scans. Participants vastly preferred being linked to the Library of Congress PDFs for older rules instead of the Federal Register citation url, even though they ran the risk of page load timeouts.
 
 #### CFR parts, subparts, and sections cite relevant FR documents
 
@@ -83,7 +91,7 @@ Stories that exist:
 
 ### How should we handle older NPRMs and Final Rules in the sidebar?
 
-
+This is a question both from a UX perspective (how should it behave?) and a data perspective: should there be some way for a content author to input additional FR documents by hand that can be aggregated with the automated data?
 
 ## Consequences
 

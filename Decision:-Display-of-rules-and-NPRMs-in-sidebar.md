@@ -8,9 +8,9 @@
 
 ## Background/context
 
-When you need to interpret or update a piece of regulation, you often need to look up the rules and NPRMs that contributed to that piece, because they include essential background information about CMCS regulatory decisions. It can be very tedious to track down whole sequences of NPRMs and final rules.
+When you need to interpret or update a piece of regulation, you often need to look up the final rules and proposed rules (NPRMs) that contributed to that piece, because they include essential background information about CMCS regulatory decisions, particularly in the rule preambles. It can be very tedious to track down whole sequences of NPRMs and final rules.
 
-We want to display relevant rules in the sidebar subpart-by-subpart (and ideally also section-by-section), and we want those rules to be connected to their relevant NPRMs. [See our supplemental content sidebar prototype, under "Rules with Preambles"](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Supplemental-Sidebar?page-id=1012%3A0&node-id=1035%3A347&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down). Our users have been very excited about this prototype.
+We want to display relevant final rules in the sidebar subpart-by-subpart (and ideally also section-by-section), and we want those final rules to be connected to their relevant NPRMs. [See our supplemental content sidebar prototype, under "Rules with Preambles"](https://www.figma.com/proto/fZbSjl2Jk3Pr2rVEgCh5Vz/eRegs-Supplemental-Sidebar?page-id=1012%3A0&node-id=1035%3A347&viewport=1322%2C291%2C0.048673756420612335&scaling=scale-down). Our users have been very excited about this prototype.
 
 ### Core questions
 

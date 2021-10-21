@@ -22,14 +22,18 @@ What should we do as helpful intermediate steps in iterative development toward 
 
 ### What we know
 
-#### FR documents cite relevant CFR parts and sections
+#### Rules and NPRMs cite relevant CFR parts and sections
 
-Each Federal Register document (such as a rule or NPRM) includes unstructured information about which sections it amends. For example, [for this proposed rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), it says:
+Each rule and NPRM includes unstructured information about which sections it amends. For example, [for this proposed rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), it says:
 
 * In the Preamble: "we are proposing to amend § 447.502"
 * In the end part where it describes the specific proposed change: "Amend § 447.502 by revising the definitions of “States” and “United States” to read as follows"
 
-Each Federal Register document also includes a structured list of the parts it is related to. For example, [for that same rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), the right sidebar includes: `42 CFR 433` `42 CFR 438` `42 CFR 447` `42 CFR 456`. The [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1#/) includes this structured data for documents (`cfr_references`).
+Each rule and NPRM also includes a structured list of the parts it is related to. For example, [for that same rule](https://www.federalregister.gov/documents/2021/05/28/2021-11160/medicaid-program-establishing-minimum-standards-in-medicaid-state-drug-utilization-review-dur-and), the right sidebar includes: `42 CFR 433` `42 CFR 438` `42 CFR 447` `42 CFR 456`. The [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1#/) includes this structured data for documents (`cfr_references`).
+
+#### RFIs may not have structured info about relevant CFR parts and sections
+
+RFIs often mention some sections or parts of the regulations but may not suggest any specific amendments to a section or part. The FR structured data for an RFI may say "42 CFR chapter undef" - for example, see [this January 2020 RFI](https://www.federalregister.gov/documents/2020/01/21/2020-00796/coordinating-care-from-out-of-state-providers-for-medicaid-eligible-children-with-medically-complex) and [this May 2020 RFI](https://www.federalregister.gov/documents/2020/05/04/2020-09392/coordinating-care-from-out-of-state-providers-for-medicaid-eligible-children-with-medically-complex). However, the second RFI mentions 431.52 in the unstructured (handwritten) text, and it could be helpful to readers researching 431.52.
 
 #### Older FR documents have limited or no structured data available
 
@@ -83,16 +87,20 @@ So far, we've used the FR API to create lists of documents relevant to specific 
 
 ## Things we need to decide + options for them
 
-### What could be a good sequence of stories to get toward this goal?
+### How should we handle older NPRMs and Final Rules in the sidebar?
+
+This is a question both from a UX perspective (how should it behave?) and a data perspective: should there be some way for a content author to input additional FR documents by hand that can be aggregated with the automated data?
+
+### How could we add section info to RFIs?
+
+### Should we add the titles of Final Rules, NPRMs, and RFIs to the items people can search?
+
+### What could be a good sequence of stories to get toward these goals?
 
 Stories that exist:
 
 * [Spike: Can we correlate NPRMs and Final Rules automatically?](https://jiraent.cms.gov/browse/EREGCSC-925)
 * [Spike: Can we create lists of subpart by subpart rules?](https://jiraent.cms.gov/browse/EREGCSC-1009)
-
-### How should we handle older NPRMs and Final Rules in the sidebar?
-
-This is a question both from a UX perspective (how should it behave?) and a data perspective: should there be some way for a content author to input additional FR documents by hand that can be aggregated with the automated data?
 
 ## Consequences
 

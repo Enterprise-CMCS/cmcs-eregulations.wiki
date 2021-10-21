@@ -95,7 +95,11 @@ This is a question both from a UX perspective (how should it behave?) and a data
 
 ### How could we add section info to RFIs?
 
+This is also a question about adding manual data to enrich the automated data.
+
 ### Should we add the titles of Final Rules, NPRMs, and RFIs to the items people can search?
+
+The Federal Register API includes a way to search the FR. We just have to determine what fields we want to filter on, and what fields are available for filtering.
 
 ### What could be a good sequence of stories to get toward these goals?
 

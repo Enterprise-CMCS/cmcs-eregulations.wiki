@@ -88,6 +88,7 @@ So far, we've used the FR API to create lists of documents relevant to specific 
 Stories that exist:
 
 * [Spike: Can we correlate NPRMs and Final Rules automatically?](https://jiraent.cms.gov/browse/EREGCSC-925)
+* [Spike: Can we create lists of subpart by subpart rules?](https://jiraent.cms.gov/browse/EREGCSC-1009).
 
 ### How should we handle older NPRMs and Final Rules in the sidebar?
 

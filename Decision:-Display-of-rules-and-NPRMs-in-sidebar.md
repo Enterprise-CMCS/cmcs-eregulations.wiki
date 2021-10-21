@@ -99,7 +99,9 @@ This is also a question about adding manual data to enrich the automated data.
 
 ### Should we add the titles of Final Rules, NPRMs, and RFIs to the items people can search?
 
-The Federal Register API includes a way to search the FR. We just have to determine what fields we want to filter on, and what fields are available for filtering.
+People have asked for a multi-faceted search that would cover reg text and the titles of supplemental content - should the FR documents be in there too?
+
+The Federal Register API includes a way to search the FR. We would need to review the fields available for filtering and determine what fields we want to filter on.
 
 ### What could be a good sequence of stories to get toward these goals?
 

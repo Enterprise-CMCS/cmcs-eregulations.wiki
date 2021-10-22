@@ -6,6 +6,7 @@ When we upload recordings of our usability study sessions to Dovetail, it prompt
 `citation`
 `CMCS`
 `CMS`
+`cost-sharing`
 `DEPO`
 `eCFR`
 `eRegs`

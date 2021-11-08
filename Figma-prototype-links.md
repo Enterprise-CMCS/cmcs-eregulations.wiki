@@ -93,7 +93,8 @@
 * [Round 2 sidebar nav wireframes](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=44%3A0&node-id=66%3A525&viewport=334%2C48%2C0.23&scaling=min-zoom) 
 * [Round 1 sidebar nav wireframes](https://www.figma.com/proto/S5SgsbPtKQUPkndW8TqEAB/eRegs-Sidebar-and-ToC-Navigation?page-id=0%3A1&node-id=1%3A191&viewport=334%2C48%2C0.14&scaling=min-zoom) 
 
-### Supplemental content 
+### Supplemental content resources 
+* [Supplemental content resources page (concept sketch)](https://www.figma.com/proto/PiPOpubJ0Iv9gFZSK2EmJq/Resources-Page?page-id=51%3A164&node-id=51%3A2653&viewport=241%2C48%2C0.25&scaling=scale-down&starting-point-node-id=51%3A2653&show-proto-sidebar=1)
 * Supplemental content empty state designs
     - Round 2 empty state design options
       - [Option A (display categories with content)](https://www.figma.com/proto/FQdMse0AA2oerZSkJqiWrX/eRegs-Supplemental-Sidebar-Empty-State?page-id=2047%3A3996&node-id=2047%3A3998&viewport=312%2C48%2C0.13&scaling=scale-down&starting-point-node-id=2047%3A3998&show-proto-sidebar=1)

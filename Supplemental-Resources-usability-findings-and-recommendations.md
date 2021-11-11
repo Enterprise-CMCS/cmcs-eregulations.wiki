@@ -5,7 +5,7 @@
 
 **About these findings**
 - Date presented to the eRegs team: 2021-11-08
-- Report exported from [Dovetail](https://dovetailapp.com/stories/eRegulations-Suppl-Content-usability-findings-5RP8uqMOCiyHr9sOzpcgJt)🔒 
+- Report exported from [Dovetail (CMCS Dovetail account required 🔒)](https://dovetailapp.com/stories/eRegulations-Suppl-Content-usability-findings-5RP8uqMOCiyHr9sOzpcgJt) 
 - Note: video snippets not included in this version for privacy reasons
 
 **Next Steps**

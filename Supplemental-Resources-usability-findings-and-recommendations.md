@@ -27,7 +27,7 @@ Key Takeaways
     
     -   Using search to navigate to regulations, something that was not possible during our last usability study!
         
-    -   The category, labels, and descriptions were clear and interacting with them was smooth and intuitive
+    -   The categories, labels, and descriptions were clear and interacting with them was smooth and intuitive
         
 -   Where people struggled
     

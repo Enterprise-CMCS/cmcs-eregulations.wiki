@@ -55,28 +55,28 @@ ___
 
 **Task 1**: All 6 participants were able to identify a viable strategy for finding a familiar reg using Figma
 
--   5/6 participants said they would use the ToC first, with jump-to being second.
+-   5/6 participants said they would use the Table of Contents (ToC) first, with jump-to feature being second.
     
--   1/6 said they would use Jump-to for known sections, but then use keyword search if it was on something they didn’t know by heart.
+-   1/6 said they would use jump-to feature for known sections, but then use keyword search if they were looking for something they didn’t know by heart.
     
 
 **Task 2**: All 6 participants were able to successfully find a reg they were familiar with using the live site
 
--   4/6 participants used the TOC on the homepage for navigation
+-   4/6 participants used the ToC on the homepage for navigation
     
--   2/6 used search: P4 typed 435.831 and P5 typed “community first” and both used search results page links for navigation
+-   2/6 used search: P4 typed "435.831" and P5 typed “community first” and both used search results page links for navigation
     
 
-**Task 3**: All participants used the search box to look for a subreg guidance document, but only half were able to successfully find a subreg guidance document
+**Task 3**: All participants used the search box to look for a subregulatory guidance document, but only half were able to successfully find a subregulatory guidance document
 
--   2 of the 3 participants who did locate a document expressed doubt on how they would find something that is not tied to a reg.
+-   2 of the 3 participants who did locate a document expressed doubt on how they would find something that is not tied to a reg (the policy is in the statute and not in regulation).
     
 -   The 3 participants who were unable to locate a document were hoping to see the document they hand in mind in the search results. 1 of those 3 seemed confused by the eCFR link on the right-hand side of the search results page.
     
 
 **Task 4**: 4/4 participants were able to locate a reg they were less familiar with.
 
--   They used a variety of strategies: going to eRegs HP TOC, using the sidebar nav’s jump-to, or scrolling down the sidebar nav to another section.
+-   They used a variety of strategies: going to eRegs Home Page ToC, using the sidebar navigation’s jump-to feature, or scrolling down the sidebar navigation to another section.
     
 -   The remaining 2 were not asked due to time constraints.
     
@@ -90,47 +90,47 @@ ___
 
 ## Primary findings
 
-### Finding #1: The connection between reg text and subpart resources isn't clear, resulting in information overload and extra work from participants to reduce or avoid that overload
+### Finding #1: The connection between reg text and subpart resources isn't clear, resulting in information overload and extra work from participants to reduce or avoid that overload.
 
 #### **INSIGHT SUMMARY**
 
 We asked participants a few questions around browsing the sidebar content and also looking for a specific piece of subregulatory guidance they used recently. Our purpose was to test how usable the sidebar content was for policy experts.
 
-We found it was difficult for some participants to see the connection between the reg text and the resources on the side — not so much because it was confusing, but because it didn’t match their expectations or needs. Participants expected to see subregulatory guidance that was directly applicable to the section they were looking at. It was also not readily apparent that subreg guidance was already assigned by topic, as some participants expressed wanting to see and filter guidance by topic. 
+We found it was difficult for some participants to see the connection between the reg text and the resources on the right side — not so much because it was confusing, but because it didn’t match their expectations or needs. Participants expected to see subregulatory guidance that was directly applicable to the section they were looking at. It was also not readily apparent that subregulatory guidance was already assigned by topic, as some participants expressed wanting to see and filter guidance by topic. 
 
-While subreg guidance documents are technically organized by topic because they are manually linked to regs they are topically related to (whether explicitly or implicitly), how eRegulations surfaces (or doesn’t surface) this connection between reg text and resources resulted in an experience that is neither clear nor usable to participants.
+While subregulatory guidance documents are technically organized by topic because they are manually linked to regs that they are topically related to (whether explicitly or implicitly), how eRegulations surfaces (or doesn’t surface) this connection between reg text and resources resulted in an experience that is neither clear nor usable to participants.
 
-We observed issues with a participant (P4) who starts with the section first and then looks for guidance, as well as a participant who starts with the guidance first and then looks up the relevant regs (P2). This issue also dovetails with P5 looking for a subreg guidance doc that’s not tied to a reg. 
+We observed issues with a participant (P4) who starts with the regulation section first and then looks for guidance, as well as a participant who starts with the guidance first and then looks up the relevant regs (P2). This issue also dovetails with P5 looking for a subregulatory guidance document that’s not tied to a reg (policy is only in statute not regulations). 
 
-The impact of this problem is an information overload that forces the user to perform additional tasks to sift what’s explicitly relevant to the section or topic they are researching from what’s implicitly relevant their research, such as combing through all the guidance in the sidebar or turning to a colleague instead.
+The impact of this problem is an information overload that forces the user to perform additional tasks to sift what’s explicitly relevant to the section or topic they are researching from what’s implicitly relevant to their research, such as combing through all the guidance in the sidebar or turning to a colleague instead.
 
 #### **SUPPORTING EVIDENCE**
 _**Problem: an unclear connection between the reg text and resources**_
 
-When asked to browse the sidebar resources, P2 was excited about seeing the available subreg guidance, but remarked that:
+When asked to browse the sidebar resources, P2 was excited about seeing the available subregulatory guidance, but remarked that:
 
 > It's not really connecting it to what I'm seeing in the middle of the screen. This is just a general set of letters that fit in the part, but not in the specific citation.
 
-P2 explained that there is not enough information in the sidebar for them to determine whether a sidebar item is connected to a citation. Specifically with SMDLs, they wouldn’t know which letter among the list of letters is connected to the specific citation they are looking for, so it would still require effort to determine that connection. 
+P2 explained that there is not enough information in the sidebar for them to determine whether a sidebar item is connected to a citation. Specifically with State Medicaid Director Letters (SMDLs), they wouldn’t know which letter among the list of letters is connected to the specific citation they are looking for, so it would still require effort to determine that connection. 
 
 > P2: Okay. Well, I love, love that you have, as in SMDLs here, I'm curious now I don't know where this connects, right? Like it doesn't, it's super general, so I'll have to still open it. Like, I wouldn't know, like if I'm looking just for anything, that's 440.180 that that's not here. Right? Like it's possible that there's nothing.  Is it, do you mean that the label for the link that you clicked on, doesn't quite have enough information and you'd have to click on it anyways.  I don't know if yes. Yes and no. So if the label was to tell me, what does the citation, you know, what the connection is to a citation. Then I think that will sort of answer like, or, or address my concern. But now that I know that everything that's on this right side column is just for the, you know, 42 CFR in general for part 440. Like I wouldn't know which letter is connected to the specific citation I'm looking for. So I'm still going to have to go through them or at least try to identify it by the title. So that's a lot  
 
 After this comment, we confirmed with P2 our understanding that when going to an exact citation, they expected to only see resource items that only related to that specific citation or section.
 
-When asking P3 to find a familiar piece of subreg guidance, they remarked that it was nice to have the subreg guidance there but hard to know what is there. They said this in the context of being within a reg. P3 stressed that [paraphrased because not recorded]:
+When asking P3 to find a familiar piece of subregulatory guidance, they remarked that it was nice to have the subregulatory guidance there but hard to know what is there. They said this in the context of being within a reg. P3 stressed that [paraphrased because not recorded]:
 
-> 1) It’s more important to have a topic than the document title or vehicle (SMD, SHO, CIB, etc.)
+> 1) It’s more important to have a topic than the document title or vehicle (SMDL, SHO, CIB, etc.)
 > 2) Internal and external audiences almost always go by topic - mostly go search by topic.
 
-P3 said to the degree that subreg guidance is linked to the reg could be helpful, but if they didn’t know some guidance was put out, they wouldn’t know how to go about looking for it on eRegulations. They would go to Medicaid.gov where they could search by topic. 
+P3 said to the degree that subregulatory guidance is linked to the reg could be helpful, but if they didn’t know some guidance was put out, they wouldn’t know how to go about looking for it on eRegulations. They would go to Medicaid.gov where they could search by topic. 
 
-Simply displaying the subreg guidance next to the related reg text wasn't enough to communicate to P3 or P2 that it was already topically arranged by regulation structure.
+Simply displaying the subregulatory guidance next to the related reg text wasn't enough to communicate to P3 or P2 that it was already topically arranged by regulation structure.
 
 _**Impact: too much noise, not enough signal**_
 
 Sidebar resources are tied to regulations through explicit or implicit relationships. Participants preferred that explicit relationships be made visible when looking up specific regulations in order to find relevant information quickly and efficiently. Not differentiating between what’s explicitly related and what’s implicitly related led P4 to believe that most resources are not relevant to the particular section they were looking at.
 
-> P4: I have, you know, and I'll say my experience here is that this is not as tailored to what I'm looking for. Like this seems to have all the information and I'm, I'm not sure if it's necessarily going to be relevant to the specific reg section that I'm, I'm looking at same with the subreg guidance, you know, it, it seems like there's, you know, the potential to have a lot of stuff that, that maybe is maybe isn't relevant to my particular section that I'm looking at. 
+> P4: I have, you know, and I'll say my experience here is that this is not as tailored to what I'm looking for. Like this seems to have all the information and I'm, I'm not sure if it's necessarily going to be relevant to the specific reg section that I'm, I'm looking at same with the subregulatory guidance, you know, it, it seems like there's, you know, the potential to have a lot of stuff that, that maybe is maybe isn't relevant to my particular section that I'm looking at. 
 
 They anticipated that they would have to reach out to a colleague who might have the relevant information they need instead.
 
@@ -146,15 +146,15 @@ An additional confusion point is that, within subpart resources, P3 in particula
 
 A few participants described solutions to the problems they had with the disconnectedness between reg text and subpart resources sidebar and the information overload they encountered within the resources sidebar.
 
-P5 asked if subreg guidance that isn’t directly related would be made visually distinct somehow. We asked if that would be helpful and they said that while they’d like that level of detail to be teased out, they know that the subject matter is so nuanced it might not be worth the effort:
+P5 asked if subregulatory guidance that isn’t directly related would be made visually distinct somehow. We asked if that would be helpful and they said that while they’d like that level of detail to be teased out, they know that the subject matter is so nuanced it might not be worth the effort:
     
-> P5: Well, I, one question I do have, so for subreg guidance that isn't directly related, but maybe tied to like, is that going to be distinct? Like, is it gonna be another color or is there going to be like a little mark next to it? Or will it be like these all look like in order of publication, if you had, like, if we were to drive, we were in a reg that had subreg guidance, like SMDL is tied to it and some are directly referring to the regulation itself and some fall in that bucket where it's like it references it or it's like an overarching principle that's kind of somehow tied to it. Like, will that be delineated at all? Or will it just be a straight read of everything that has been tagged?  Who would like to speak to this. I could, but it may be better if someone else did.  I guess I was going to ask, what would you want, how would that be helpful to you? What wouldn't be?  I don't know. There's part of me that likes the idea of having it teased out. And then there's part of me that's like Medicaid. So nuanced. I feel like that's going to get really muddy. And like, I don't know that the juice is worth the squeeze.
+> P5: Well, I, one question I do have, so for subregulatory guidance that isn't directly related, but maybe tied to like, is that going to be distinct? Like, is it gonna be another color or is there going to be like a little mark next to it? Or will it be like these all look like in order of publication, if you had, like, if we were to drive, we were in a reg that had subregulatory guidance, like SMDL is tied to it and some are directly referring to the regulation itself and some fall in that bucket where it's like it references it or it's like an overarching principle that's kind of somehow tied to it. Like, will that be delineated at all? Or will it just be a straight read of everything that has been tagged?  Who would like to speak to this. I could, but it may be better if someone else did.  I guess I was going to ask, what would you want, how would that be helpful to you? What wouldn't be?  I don't know. There's part of me that likes the idea of having it teased out. And then there's part of me that's like Medicaid. So nuanced. I feel like that's going to get really muddy. And like, I don't know that the juice is worth the squeeze.
 
 P4 talked about needing to see which sections are mentioned in this guidance with tags, or if there were different sections, being able to filter down to a specific section. They’re highlighting a need to quickly identify whether something in the sidebar mentions the section they are looking at, and also the ability to filter everything that’s ever been written that, for example, mentions §435.831(g).
 
 > P4: It might be putting too much information out there, but if there's a way for me to see easily over here, like maybe with tags or something, specifically what sections are mentioned in this guidance. So does it tell me 435.831(a), does it tell me 435.831(g) that would be helpful. Or, you know, if it has, if, if it talks about a lot of different sections here, that would also be helpful for me to be able to filter somehow by picking up on, again, the specific, you know, I know that I need anything that has ever been written about 831(g) if there is a way to tag it so that I could then filter just for that information, that would be helpful. 
 
-P2 described the disjointed feeling they were experiencing where they were in the reg text (looking at the nav sidebar) and trying to make a connection to the subpart resources. They expressed a need for a greater visual connection between everything they were seeing by using a metaphor familiar to them: an email inbox that reads from left to right (sidebar nav, subpart resources, reg text):
+P2 described the disjointed feeling they were experiencing where they were in the reg text (looking at the navigation sidebar) and trying to make a connection to the subpart resources. They expressed a need for a greater visual connection between everything they were seeing by using a metaphor familiar to them: an email inbox that reads from left to right (sidebar navigation, subpart resources, reg text):
 
 > P2: So I'm like doing a lot of this. I feel like I'm jumping from side to side, so I might actually will want this two columns to be together. So I'm not necessarily putting this in the middle, but maybe putting it on the side. Kinda like when you're looking at email, you have your list of emails, then you could like preview it and then you have the whole email. Like I think I'm, I tend to just maybe look more at left to right. Sort of like we read things. So I'm wondering if this will help me then understand what I'm looking at because being so far apart, I didn't make a connection
 
@@ -201,7 +201,7 @@ The scope of the search bar in the header was unclear to some, but all participa
 
 Because the search bar said “Search Regulations,” P4 wondered if it only searched for text within regulations or if there was also a way to search for subregulatory guidance. 
 
-> P4: So I'm wondering, does, does the search box only search for texts within regulations? Is there a way to have a search also for the subreg guidance? 
+> P4: So I'm wondering, does, does the search box only search for texts within regulations? Is there a way to have a search also for the subregulatory guidance? 
 
 P1 wanted to search, but didn’t see an obvious place to search. 
 
@@ -277,7 +277,7 @@ P1, P3, P5, P6 preferred Option B.
 
 > P3: Depends on how it would be populated. If I went from page to page and saw a bunch of blank spaces, if I saw the ones that were grayed out it might explain it more. 
 
-> P5: So my question here is, and it's a pretty static page. It's not very interactive. Can you find a CIB on here?  No, because it says no CIBs.  Okay, good. What about option a, can you do the same there?  I there's no sibs, but I'm what are you trying to figure out? Is it better? Just not to listen or to specifically say now  Pretty much. Yeah. Which is more helpful to you, but also to someone who maybe isn't as familiar with this stuff?  I kind of like the idea of just saying no, sir.
+> P5: So my question here is, and it's a pretty static page. It's not very interactive. Can you find a CIB on here?  No, because it says no CIBs.  Okay, good. What about option a, can you do the same there?  I there's no CIBs, but I'm what are you trying to figure out? Is it better? Just not to listen or to specifically say now  Pretty much. Yeah. Which is more helpful to you, but also to someone who maybe isn't as familiar with this stuff?  I kind of like the idea of just saying no, sir.
 
 > P6: I mean, even though it's wordier, I prefer this option only because of the way my brain works is like, I like to know that I've ruled out things rather than having to guess that it's all like, that it's already been assumed in here. Right. It's like, right. So I don't, so in my mind, I'm like in absence of that information, does it, because there's just isn't the functionality or is it just not, it's lack it, you know, like, whereas this just has a little bit more information to be able to process just at least you can start asking yourself some questions like, oh, there's, there may be some statutes, but you clearly say state route there there's no related statutes compiled for this Subpart.
 
@@ -289,7 +289,7 @@ _**More precise empty state copy would be helpful**_
 
 P1 questioned why the copy stated, “No related statutes compiled for this subpart” as opposed to something more precise like, “No related statutes have been issued for this subpart.”
 
-> P1: I mean, my immediate, if I thought that the site was fully operational and that, so I, you know, and then it could, you know, it was trusted up comprehensive information that there was no CIB, that had been issued related to the subregulatory oh, sorry, related to432 Subpart C.  Okay. Yep. Yeah, definitely. And I'm also curious whether the, the little blue circles caught your eye or not  The little blues, the information. Yeah. Well, I think so. I think that if I didn't see any CIBs, I would go into the information because I would find that,  Sorry, go ahead, please stop.  I think I would just be worried that something was potentially wrong with the site or, you know, I don't like instead of you again, if someone was like, no, no, you can absolutely trust the site has everything that it says it has. Then I would make the inference that, that there were no CIBs issued. But again, I think I would be really nervous that it wasn't comprehensive, but I think immediately after not seeing this, I would go into the information.  Okay. Yeah. I'm curious what you think about the wording here.  So I think, I think that my first question would be well, does that mean that it's comprehensive and because resources are curated and updated by a Medicaid subject matter expert, but it's still not using the word comprehensive. Also, I hate to say this, but like, I think that a lot of people both inside and outside of CMS, what, that concerns that, that it was lacking comprehensibility. This wouldn't the first sons would not assure me that everything was here, that I needed. The next part. I think it's close. Like, I, I totally know what you're saying. Oh, you say Subpart C resources. Okay. So see, I think, yeah. Cause you have more than sub-regulatory guidance. So I think that if you only had subregulatory guidance, then I'd want to see that it would say each Subpart may have different or each Subpart something to the effect of like, it may not have had all types of subregulatory guidance issues. Gotcha. Yeah. Something to that effect. Okay.  So to compare, go ahead and look at MTC option B, which is on the site again. Sure. So w what we want to know is, is whether this is more clear and feels more accurate or not  The information about, Well, I, so it's just that it has the first sentence, not the second.  Yeah. There there's that. And then if you toggle between the two, like option B this, all of the possible categories that we could have documents under. Yes. Whereas with option a we're just showing or displaying subregulatory.  Yeah. No, I love that. This is way better. Oops. I think that this is way better. No question. Right. I thought you were just asking me about the information about  Yeah, yeah, no, I know it's, it's, it's a lot of detail. It can be hard to make.  No, no, no. Yeah. I like this much with it. So this makes it a lot more competent. I mean, the only other piece, but I think that like, and I get why you have to do this, but no related statutes compiled for the Subpart. I mean, I think that my mind would immediately question, well, why wouldn't they have said no related statutes have been issued for the Subpart. That would, I would just be nervous and then I'd go hunting and otherwise. Right. 
+> P1: I mean, my immediate, if I thought that the site was fully operational and that, so I, you know, and then it could, you know, it was trusted up comprehensive information that there was no CIB, that had been issued related to the subregulatory oh, sorry, related to 432 Subpart C.  Okay. Yep. Yeah, definitely. And I'm also curious whether the, the little blue circles caught your eye or not  The little blues, the information. Yeah. Well, I think so. I think that if I didn't see any CIBs, I would go into the information because I would find that,  Sorry, go ahead, please stop.  I think I would just be worried that something was potentially wrong with the site or, you know, I don't like instead of you again, if someone was like, no, no, you can absolutely trust the site has everything that it says it has. Then I would make the inference that, that there were no CIBs issued. But again, I think I would be really nervous that it wasn't comprehensive, but I think immediately after not seeing this, I would go into the information.  Okay. Yeah. I'm curious what you think about the wording here.  So I think, I think that my first question would be well, does that mean that it's comprehensive and because resources are curated and updated by a Medicaid subject matter expert, but it's still not using the word comprehensive. Also, I hate to say this, but like, I think that a lot of people both inside and outside of CMS, what, that concerns that, that it was lacking comprehensibility. This wouldn't the first sons would not assure me that everything was here, that I needed. The next part. I think it's close. Like, I, I totally know what you're saying. Oh, you say Subpart C resources. Okay. So see, I think, yeah. Cause you have more than sub-regulatory guidance. So I think that if you only had subregulatory guidance, then I'd want to see that it would say each Subpart may have different or each Subpart something to the effect of like, it may not have had all types of subregulatory guidance issues. Gotcha. Yeah. Something to that effect. Okay.  So to compare, go ahead and look at MTC option B, which is on the site again. Sure. So w what we want to know is, is whether this is more clear and feels more accurate or not  The information about, Well, I, so it's just that it has the first sentence, not the second.  Yeah. There there's that. And then if you toggle between the two, like option B this, all of the possible categories that we could have documents under. Yes. Whereas with option a we're just showing or displaying subregulatory.  Yeah. No, I love that. This is way better. Oops. I think that this is way better. No question. Right. I thought you were just asking me about the information about  Yeah, yeah, no, I know it's, it's, it's a lot of detail. It can be hard to make.  No, no, no. Yeah. I like this much with it. So this makes it a lot more competent. I mean, the only other piece, but I think that like, and I get why you have to do this, but no related statutes compiled for the Subpart. I mean, I think that my mind would immediately question, well, why wouldn't they have said no related statutes have been issued for the Subpart. That would, I would just be nervous and then I'd go hunting and otherwise. Right. 
 
 The empty state message reassured P4 that they weren't simply overlooking a resource. However, they mentioned wanting to verify that there wasn't a resource.
 
@@ -411,14 +411,14 @@ P2 quote:
 
 P2 experienced an issue we’ve identified in the decision/problem doc we have on our wiki: [Wayfinding while reading](https://github.com/CMSgov/cmcs-eregulations/wiki/Decision%3A-Wayfinding-while-reading-content). They found it difficult to tell which subpart they were in after jumping to a specific section.
 
-### Finding #6: making eRegs' value prop more prominent
+### Finding #6: making eRegulations' value prop more prominent
 
 P1 quote:
 > I, so when I was here one time, I was like, oh no, they removed the right hand column. And so, and I might've just missed it, but I, I, if I were on this page, I wouldn't know that I could access sub-regulatory guidance and I might, and then I might not go any part of that, like, oh, I already know what the redevelopment standards are.
 
 **Relevance**
 
-P1 had participated in an earlier study, and noticed one day that the Part TOC sidebar wan’t there (unlike the prototype we were testing). They made the good point of noting that if they didn’t know subreg guidance wasn’t inside the reg text, they likely would not click into the reg text because they already are familiar with it.
+P1 had participated in an earlier study, and noticed one day that the Part ToC sidebar wasn’t there (unlike the prototype we were testing). They made the good point of noting that if they didn’t know subreg guidance wasn’t inside the reg text, they likely would not click into the reg text because they already are familiar with it.
 
 A good reminder to surface the key value proposition of subregulatory guidance alongside the regulations more consistently.
 
@@ -441,7 +441,7 @@ ___
 
 **Relationship between reg text and sidebar resources**
 -   Explore ways of making the relationship between the reg text and the content within the subpart resources sidebar more concrete to users 
--   Explore ways to increase the [signal–to–noise ratio](https://www.nngroup.com/articles/signal-noise-ratio/), such as differentiating explicitly relevant content from less relevant content, as it will lessen the information overload participants experience 
+-   Explore ways to increase the [signal–to–noise ratio](https://www.nngroup.com/articles/signal-noise-ratio/), such as differentiating explicitly relevant content from less relevant content, as it will lessen the information overload participants experience. 
 
 **Searching, filtering, and viewing resources**
 -   Expand the scope of the search feature to include resources in addition to regulation text 

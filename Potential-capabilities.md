@@ -1,6 +1,6 @@
-# Out of scope
+# Out of scope for pilot
 
-Potential capabilities for a next stage! This is a companion to [Pilot stage](https://github.com/CMSgov/cmcs-eregulations/wiki/Pilot-stage).
+Potential capabilities! This is a companion to [Pilot stage](https://github.com/CMSgov/cmcs-eregulations/wiki/Pilot-stage).
 
 What are additional services we might want eRegs to offer to fulfill stakeholder needs?
 

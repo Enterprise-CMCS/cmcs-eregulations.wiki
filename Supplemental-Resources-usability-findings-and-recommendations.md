@@ -18,7 +18,7 @@ Our product manager will take the recommendations/key points and identify which 
 
 The eRegulations team has been adding supplemental content to the (CMCS-internal-for-now) eRegulations website. We want to learn what works and what doesn’t work well for intended users and why, so we can decide what to do about it.
 
--   October 2021 [Research plan (purpose, goals, methodology)](https://dovetailapp.com/projects/5doiY2jx85AdqfOTUSBc0d/readme)
+-   October 2021 [Research purpose, goals, methodology (CMCS Dovetail account required 🔒)](https://dovetailapp.com/projects/5doiY2jx85AdqfOTUSBc0d/readme)
     
 ## Key Takeaways
 

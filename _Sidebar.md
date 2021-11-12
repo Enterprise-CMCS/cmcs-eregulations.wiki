@@ -38,6 +38,7 @@
 * [[Supplemental content + crossrefs findings and recommendations II]]
   * [[Study: Cross references]]
 * [[Site flow findings and recommendations]]
+* [[Supplemental Resources usability findings and recommendations]]
 ### Design
 * [[Design standards and conventions]]
 * [[Figma prototype links]]

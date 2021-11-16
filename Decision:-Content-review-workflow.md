@@ -1,4 +1,3 @@
-[DRAFT]
 
 | Thing | Info |
 |-|-|
@@ -14,17 +13,17 @@ Our policy SME team members and our CMS partner policy SMEs need to be able to r
 
 ### Core questions
 
-Primary question: How should we enable them to do this work?
+How should we enable our CMS partner policy SMEs to do review work?
 
-Supporting questions: What do we need to know more about before we can decide? How can we learn more, including prototypes people can try and questions we can ask?
+How would we incorporate their comments and actions (such as approvals, additions of sections, etc)?
 
 ### What we know
 
 #### Capabilities and tradeoffs
 
-It is possible to modify our admin panel and website to provide various functionality, including providing views of the data or downloadable CSVs/spreadsheets.
+It is possible to modify our admin panel to provide various functionality, including providing views of the data or downloadable CSVs/spreadsheets. When people are logged in, we can record their actions to provide creation/audit/review trails.
 
-It is sometimes more straightforward to have data review directly within an admin panel - instead of on our custom website or in a custom exported format - to reduce the risk of website display or logic issues interfering with viewing the information.
+Our options include data review directly within an admin panel (with information added) or in an editable spreadsheet.
 
 #### User expertise and tool access
 
@@ -33,6 +32,8 @@ Some policy SMEs may be comfortable with complex spreadsheets of content, but wo
 CMS policy SMEs usually don’t have access to Google Sheets for collaboration, but some of them use Box.net for a similar purpose - you can upload a spreadsheet and work on it in the browser together. Could also potentially use SharePoint but requires access permissions. 
 
 #### What do people need to do?
+
+People may need a "regulation-first" view (view all pieces of supplemental content associated with a specific regulation subpart or section) or a "supplemental-content-first" view (view all regulation sections/subparts associated with a specific piece of supplemental content).
 
 Both internal and partner SME review work may include:
 
@@ -46,13 +47,19 @@ Both internal and partner SME review work may include:
 * Determine whether a document or resource link should not be included on the site 
 * Check whether supplemental content is tagged to the right category
 
-Policy SME suggested that these views would be helpful for review work:
+Views that would be helpful for review work:
 
  * Choose a regulation subpart or section and see a readable list of the documents attached to that subpart or section
  * Choose a document and see a readable list of the regulation sections that are attached to it
  * See a list of documents that don't have any regulation sections attached to them
  * See a list of regulation subparts and sections that don't have any documents attached to them
- * Choose a category and see what documents are are attached to that category 
+ * Choose a category and see what documents are are attached to that category
+
+#### What specific workflow views and actions do we anticipate?
+
+Information needed for each piece of subregulatory guidance: document info, what it's tagged to, who added it, who last updated it, who approved it.
+
+Actions a reviewer could do (or recommend doing): delete, approve, add or delete section, delete document. We may need some form of permissions management, for example if people are allowed to directly delete items.
 
 ## Things we need to decide + options for them
 

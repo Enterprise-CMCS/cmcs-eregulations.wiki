@@ -55,8 +55,8 @@ Brief outline of eRegulations features as of December 2021.
 * Keywords in search results are highlighted
 
 *Working on currently or in next couple months:*
-* *Search results include both plural and single versions of the terms entered*
-* *Search results include synonyms of terms entered, defined by policy SMEs, including expansions of abbreviations and acronyms*
+* *Search results include both plural and single versions of search terms*
+* *Search results include synonyms of search terms, defined by policy SMEs, including expansions of abbreviations and acronyms*
 
 *Later:*
 * *There's a way to filter search results by part*

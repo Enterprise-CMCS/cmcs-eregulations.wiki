@@ -1,3 +1,5 @@
+*This was a point-in-time planning document in April-May 2021, to help us scope the pilot.*
+
 # In scope
 
 What are the core services we want the eRegs pilot to offer to fulfill stakeholder needs?

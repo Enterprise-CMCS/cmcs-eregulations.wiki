@@ -1,4 +1,4 @@
-Brief outline of eRegulations functionality as of December 2021.
+Brief outline of eRegulations features as of December 2021.
 
 ## Meet fundamental expectations for web applications
 

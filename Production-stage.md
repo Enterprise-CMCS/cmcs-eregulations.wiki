@@ -13,8 +13,8 @@ Brief outline of eRegulations functionality as of December 2021.
 ## Regulation content that people read and trust
 
 * Use content versions directly from eCFR, updated approximately once a day
-* Display complete regulation content (including Federal Register citations, "Authority", "Scope", and "Editorial Note" info from the CFR)
-* Footnotes, formulas, and tables are readable
+* Display complete regulation content (including Federal Register citations, Authority, Scope, and Editorial Note information from the CFR)
+* Footnotes, formulas, tables, and other pieces of special text are readable
 * Nested paragraphs are indented
 * Always tells you when the regulation content was last updated
 * Always displays appropriate disclaimer about the content
@@ -33,7 +33,7 @@ Brief outline of eRegulations functionality as of December 2021.
 
 *Working on currently or in next couple months:*
 * *Enable reader to decide whether they want to see a section, subpart, or whole part at once*
-* *There's a way to copy the text of section or paragraph with a click. When you paste that text into a document or email, it's plain unstyled text.*
+* *There's a way to copy the text of section or paragraph with a click; when you paste that text into a document or email, it's plain un-styled text*
 
 ## Integration of supplemental content in context with regulations
 
@@ -45,12 +45,14 @@ Brief outline of eRegulations functionality as of December 2021.
 *Working on currently or in next couple months:*
 * *Display supplemental content associated with a specific section, not just at the subpart level*
 * *Display related rules and NPRMs specific to the subpart*
-* *Enable "reverse" path: enable readers to start their research with a piece of supplemental content, looking up the associated sections or subparts*
+* *Enable "reverse" path: readers can start their research with a piece of supplemental content, looking up the associated sections or subparts*
 
 ## Usable keyword search
 
 * Global search is available from every page
-* Literal keywords in search results are highlighted
+* Literal keyword search returns relevant results
+* Searching for a citation, such as 433.112, returns that section as a top result
+* Keywords in search results are highlighted
 
 *Working on currently or in next couple months:*
 * *Search results include both plural and single versions of the terms entered*
@@ -58,7 +60,7 @@ Brief outline of eRegulations functionality as of December 2021.
 
 *Later:*
 * *There's a way to filter search results by part*
-* *Search box has type-ahead search suggestions, drawing from an existing source of data*
+* *Search box has type-ahead search suggestions*
 * *Search results include both regulation text and supplemental content titles/descriptions*
 
 ## Helpful site homepage
@@ -80,7 +82,7 @@ Brief outline of eRegulations functionality as of December 2021.
 
 ## Usable navigation of regulation lifecycle
 
-* Ability to view a past version of a regulation *[May remove or adjust this if eCFR's existing, already-working regulation history navigation and comparison functionality proves to be usable and effective for CMCS staff use]*
+* Ability to view a past version of a regulation *[May remove or adjust this if [eCFR's existing regulation history navigation and comparison functionality](https://www.ecfr.gov/reader-aids/using-ecfr/ecfr-changes-through-time) proves to be usable and effective for CMCS staff use]*
 
 *Later:*
 * *We tell the user when there is a final rule that has content that will become effective in the future for the part they're looking at*

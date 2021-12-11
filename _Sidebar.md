@@ -1,15 +1,17 @@
 ### Product
 * [[Use cases]]
 * [[Audiences]]
-* [[Pilot stage]]
-* [[Potential capabilities]]
+* [[Functionality]]
 * [[Policy content]]
+* Pilot:
+  * [[Pilot stage]]
+  * [[Potential capabilities]]
+  * [[What's new?]]
 * [[Feature: site homepage]]
 * [[Feature: content authoring]]
   * [[Admin panel structure]]
 * [[Feature: timeline]]
 * [[Feature: definitions]]
-* [[What's new?]]
 
 ### Decisions
 * [[Decision: Reg content sources]]

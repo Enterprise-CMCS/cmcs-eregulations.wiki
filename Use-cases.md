@@ -1,6 +1,6 @@
 ## General narratives
 
-_Purpose: define what eRegs is for, so that we know what's in scope or totally out of scope for us in the indefinite future._
+_Purpose: define what eRegulations is for, so that we know what's in scope or totally out of scope for us in the indefinite future._
 
 I need to find everything relevant to me about the current, past, and/or proposed state of a specific policy thing
 
@@ -36,9 +36,9 @@ Search for something:
 
 Look up a citation:
 
-* I have a specific citation I want to look up (title 42, part, subpart), so I go to the eRegs homepage to get to it.
+* I have a specific citation I want to look up (title, part, subpart), so I go to the eRegs homepage to get to it.
 * I scan the page to find the part number I want, and I go to it.
-* I see the part table of contents with subpart and section numbers. The subpart and section titles on the table of contents help me check that I’m in the right place.
+* I see the part table of contents with subpart and section numbers. The subpart and section titles in the table of contents help me check that I’m in the right place.
 * I look for the subpart. I prefer to just scroll for it, to use the context clues, in case I have the wrong number in mind somehow.
 * I go to the subpart to get to the text of it.
 * To make sure I’m in the right place, I read a few sentences and check the citation number.
@@ -57,7 +57,3 @@ Learn about a topic and view related information:
 * I need to navigate from one section to another section in the same part, several times.
 * I also need to navigate to a section in a different part or title that eRegs does not contain.
 * I share what I got from eRegs to others in writing, including links and copy-and-paste text.
-
-Check my understanding of a topic to make sure I'm not missing something:
-
-[Write out example steps]

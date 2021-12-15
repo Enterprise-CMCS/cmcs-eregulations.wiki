@@ -65,10 +65,6 @@ Additional supplemental content for each subpart (related regulations, State imp
 
 A one sentence summary of each part (for reg part homepage). When the part text has a good intro sentence, reuse/adapt that sentence - if it doesn’t, write a new one. Should be plain-ish language (thread the needle between “policy experts would think that’s a decent description” and “informed but inexperienced readers can understand it”).
 
-### Related statutes for parts
-
-Brief list of key related statutes for each part (for reg part homepage).
-
 ### Key topics for parts
 
 List of 3-5 key topics for each Part that inexperienced readers are likely looking for in that part, with links to key sections (for reg part homepages). Plain-ish language.

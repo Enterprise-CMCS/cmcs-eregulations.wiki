@@ -51,7 +51,7 @@ The top-level categories and subregulatory guidance subcategories are arranged i
   * Waiver Resources
 * Terms (alphabetical order)
 
-## Potential supplemental content for each part
+## Established supplemental content for each part
 
 ### Key supplemental content
 
@@ -60,6 +60,8 @@ Key supplemental content for each subpart: related statutes, State Medicaid Dire
 ### Additional supplemental content
 
 Additional supplemental content for each subpart (related regulations, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and subpart/section. In addition, research has indicated that it would be helpful to include the State Medicaid Manual (SMM), so we will continue to research the best way to include references to the relevant sections of the SMM.
+
+## Potential supplemental content for each part
 
 ### Part summary
 

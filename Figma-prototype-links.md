@@ -40,6 +40,8 @@
     - [Option B (copy-forward)](https://www.figma.com/proto/uCTW3F3AKDgo9Iw1r6pynK/eRegs-Features-Homepage-and-About?page-id=220%3A0&node-id=220%3A350&viewport=341%2C48%2C0.33&scaling=min-zoom&starting-point-node-id=220%3A350&show-proto-sidebar=1)
 
 ### Multiple content views 
+* Round 3 wireframes
+    - [Options A & B](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=241%3A662&node-id=318%3A1520&viewport=241%2C48%2C0.14&scaling=scale-down&starting-point-node-id=318%3A1520&show-proto-sidebar=1) 
 * Round 2 wireframes
     - [Option A](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=153%3A127&node-id=182%3A1510&viewport=241%2C48%2C0.02&scaling=scale-down&starting-point-node-id=182%3A1510&show-proto-sidebar=1) 
     - [Option B](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=198%3A299&node-id=198%3A527&viewport=241%2C48%2C0.08&scaling=min-zoom&starting-point-node-id=198%3A527) 

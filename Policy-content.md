@@ -29,9 +29,11 @@ In priority order for supplemental content:
 * 460 - Programs of All-inclusive Care for the Elderly
 * 400 - Introduction; Definitions [Subparts not applicable - only 400.203 is relevant to Medicaid]
 
-## Supplemental content hierarchy
+## Supplemental content system
 
 _For reference for the team._
+
+### Hierarchy
 
 The top-level categories and subregulatory guidance subcategories are arranged in order of authoritativeness.
 
@@ -43,6 +45,7 @@ The top-level categories and subregulatory guidance subcategories are arranged i
   * State Health Official Letter (SHO)
   * CMCS Informational Bulletin (CIB)
   * Frequently Asked Questions (FAQs)
+  * State Medicaid Manual (SMM)
 * Implementation Resources (alphabetical order)
   * State Plan Amendment Resources
   * Technical Assistance for States
@@ -51,15 +54,16 @@ The top-level categories and subregulatory guidance subcategories are arranged i
   * Waiver Resources
 * Terms (alphabetical order)
 
-## Established supplemental content for each part
+### Supplemental content item structure
 
-### Key supplemental content
+Each item has an item ID and some combination of the following aspects (all are optional):
 
-Key supplemental content for each subpart: related statutes, State Medicaid Director Letters (SMDLs), State Health Official Letters (SHOs), CMCS Informational Bulletins (CIBs), Frequently Asked Questions (FAQs). Include title, date, link, and subpart/section.
-
-### Additional supplemental content
-
-Additional supplemental content for each subpart (related regulations, State implementation materials like toolkits, SPA implementation guides, etc). Include title, date, link, and subpart/section. In addition, research has indicated that it would be helpful to include the State Medicaid Manual (SMM), so we will continue to research the best way to include references to the relevant sections of the SMM.
+* Date [can be year, year + month, or year + month + day, such as "2021-10-18"]
+* Name [identifier, such as "SHO # 21-005"]
+* Description [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
+* Category [such as "State Health Official (SHO) Letter"]
+* URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
+* Locations [section or subpart tags, such as "42 435.4", "42 435.907", etc.]
 
 ## Potential supplemental content for each part
 

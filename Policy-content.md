@@ -35,7 +35,7 @@ _For reference for the team._
 
 ### Hierarchy
 
-The top-level categories and subregulatory guidance subcategories are arranged in order of authoritativeness.
+The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We are adding and updating categories as we work on the content; the following list is an example.
 
 * Statutes (alphabetical order)
 * Rules with Preambles (most recent first, sorted by final rule)

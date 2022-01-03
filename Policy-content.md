@@ -71,7 +71,7 @@ Each item has an item ID and some combination of the following aspects (all are 
 * Description [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
 * Category [such as "State Health Official (SHO) Letter"]
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
-* Locations [section or subpart tags, such as "42 435.4", "42 435.907", etc.]
+* Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
 
 ## Potential supplemental content for each part
 

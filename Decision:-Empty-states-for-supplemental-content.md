@@ -10,7 +10,7 @@
 
 ## Background/context
 
-Currently supplemental resource categories and subcategories don't appear if they are empty. Empty can mean that corresponding content doesn’t exist or our team hasn’t compiled the content yet.
+Currently supplemental resource categories and subcategories don't appear if they are empty. Empty can mean that corresponding publicly available content was not found by the eRegulations SMEs, or our team hasn’t compiled the content yet.
 
 Based on our usability research, our users need to understand the comprehensiveness of eRegulations, including to help them evaluate whether they need to do more research for a particular question or topic. They would prefer to see a list of all potential categories and brief explanations of why some are empty.
 
@@ -56,11 +56,11 @@ What should the site say?
 
 ### Options discussed: focus on "available"
 
-To address the two scenarios resulting in missingness, we need language that conveys either corresponding resources do not exist or the content hasn’t been added yet. Previously, we’ve tested terms like “displayed” or “compiled” and the concern was they implied a root cause. Using a more open-ended term, like “available”, seems preferable. 
+To address the two scenarios resulting in missingness, we need language that conveys either corresponding resources have not been found by the eRegulations SMEs or the content may exist that hasn’t been added yet. Previously, we’ve tested terms like “displayed” or “compiled” and the concern was they implied a root cause. Using a more open-ended term, like “available”, seems preferable. 
 
 The term “available” is defined as being able to be used or obtained or at someone's disposal, which likely encapsulates both causes of missingness.
 
-Further, since missingness is potentially a temporal concern (i.e., corresponding supplemental resources could always be released and the team will continue to add new content), the language should convey to users the dynamic nature of the displayed content.
+Further, since missingness is potentially a temporal concern (i.e., corresponding supplemental resources could always be released and the team will continue to add new content), the language should convey to users the dynamic nature of the displayed content. However, there will always be some categories for some regulation sections and subparts for which there is no supplemental content.
 
 Potential variations:
 
@@ -71,11 +71,13 @@ Potential variations:
 * SMDLs are currently unavailable for display for Subpart C
 * SMDLs are currently unavailable. Check back as content is
 continuously added.
+* No publicly available content was found by eRegulations SMEs
 
 Points from discussion:
 
 * "Currently unavailable" could imply that that there is a technical error preventing display of content.
 * Choosing a single phrase for all categories and locations would simplify initial implementation.
+* We do not want to imply that definitive policy analysis has been done since it has not been reviewed by CMCS SMEs
 * We want to start as simple as possible with something we can put on the site and test.
 
 ### Alternative approach based on discussion

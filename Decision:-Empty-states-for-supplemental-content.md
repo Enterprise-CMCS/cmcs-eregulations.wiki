@@ -46,7 +46,7 @@ This "show if empty" option enables us to experiment with new categories without
 
 What should the site say?
 
-## Goals
+### Goals
 
 1. Keep language short and simple
 1. Ensure the language is informative for users
@@ -54,7 +54,7 @@ What should the site say?
 1. Convey content will be available when either docs/resources are added or they’re released
 1. Ensure the language is precise and does not imply more authority or comprehensiveness than it should
 
-## Options discussed on 2021-12-16: focus on "available"
+### Options discussed: focus on "available"
 
 To address the two scenarios resulting in missingness, we need language that conveys either corresponding resources do not exist or the content hasn’t been added yet. Previously, we’ve tested terms like “displayed” or “compiled” and the concern was they implied a root cause. Using a more open-ended term, like “available”, seems preferable. 
 
@@ -78,7 +78,7 @@ Points from discussion:
 * Choosing a single phrase for all categories and locations would simplify initial implementation.
 * We want to start as simple as possible with something we can put on the site and test.
 
-## Alternative approach based on discussion
+### Alternative approach based on discussion
 
 For all categories and subcategories that we mark as "show if empty", two potential variations:
 

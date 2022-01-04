@@ -25,6 +25,7 @@
 * [[Decision: Content review workflow]]
 * [[Decision: Wayfinding while reading content]]
 * [[Decision: Display of rules and NPRMs in sidebar]]
+* [[Decision: Empty states for supplemental content]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

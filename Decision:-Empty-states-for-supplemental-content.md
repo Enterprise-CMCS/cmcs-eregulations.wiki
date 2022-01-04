@@ -1,5 +1,3 @@
-[DRAFT]
-
 | Thing | Info |
 |-|-|
 | Relevant features | Supplemental content sidebar |
@@ -77,15 +75,16 @@ Points from discussion:
 
 * "Currently unavailable" could imply that that there is a technical error preventing display of content.
 * Choosing a single phrase for all categories and locations would simplify initial implementation.
-* We do not want to imply that definitive policy analysis has been done since it has not been reviewed by CMCS SMEs
+* We do not want to imply that definitive policy analysis has been done, since it has not been reviewed by CMCS SMEs.
 * We want to start as simple as possible with something we can put on the site and test.
 
 ### Alternative approach based on discussion
 
-For all categories and subcategories that we mark as "show if empty", two potential variations:
+For all categories and subcategories that we mark as "show if empty", potential variations:
 
 * None available
 * None to display
+* None
 
 This would be ambiguous about _why_, but that is ok. Avoiding implying a root cause is appropriate, because there could be multiple root causes. It's good for our readers to know the right kinds of questions to ask!
 

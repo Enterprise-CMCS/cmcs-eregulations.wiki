@@ -5,7 +5,7 @@
 | Relevant features | Supplemental content sidebar |
 | Date started | 2021-12-16 |
 | Date finished | |
-| Decision status |  |
+| Decision status | In progress |
 | Summary of outcome |  |
 
 ## Background/context
@@ -87,7 +87,7 @@ For all categories and subcategories that we mark as "show if empty", two potent
 
 This would be ambiguous about _why_, but that is ok. Avoiding implying a root cause is appropriate, because there could be multiple root causes. It's good for our readers to know the right kinds of questions to ask!
 
-It's also relatively straightforward to implement a single phrase.
+It should also be relatively straightforward to implement a single phrase.
 
 We could also add explanatory language, like the "i" in the prototype that said "Resources are curated and updated by Medicaid subject experts." We could link to the about page and provide a more detailed explanation there. But since we're in the middle of redesigning how the supplemental content should be displayed in general, it makes sense to stick to one small incremental change for now.
 

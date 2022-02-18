@@ -71,6 +71,7 @@
     - [Option B (full reg text)](https://www.figma.com/proto/zqgmyot2E65v42sD7EmOUe/eRegs-Features-Reg-Views?node-id=106%3A4582&viewport=364%2C-2052%2C0.24229896068572998&scaling=scale-down)
 
 ### Reg text
+* [Print styles](https://www.figma.com/proto/jCnnjnn4O0XrAd6ibPYtMb/Basic-print-style?page-id=116%3A358&node-id=116%3A1148&viewport=241%2C48%2C0.08&scaling=min-zoom&starting-point-node-id=116%3A1148&show-proto-sidebar=1)
 * Formulas, tables, and other special text cases
    - [Round 2 formulas, tables, etc.](https://www.figma.com/proto/nptdltpNKxcamwdhk5Vfo1/eRegs-Tables-and-Formulas?page-id=868%3A418&node-id=868%3A1413&viewport=312%2C48%2C0.09&scaling=scale-down&starting-point-node-id=868%3A1413&show-proto-sidebar=1) 
    - [Round 1 formulas, tables, etc.](https://www.figma.com/proto/nptdltpNKxcamwdhk5Vfo1/eRegs-Tables-and-Formulas?page-id=700%3A740&node-id=802%3A567&viewport=241%2C48%2C0.34&scaling=min-zoom&starting-point-node-id=802%3A567&show-proto-sidebar=1) 

@@ -48,8 +48,8 @@
 
 ### Multiple content views 
 * Round 5 visual design
-    - [Options A](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=665%3A10168&node-id=665%3A13977&viewport=241%2C48%2C0.02&scaling=scale-down&starting-point-node-id=665%3A13977&show-proto-sidebar=1) 
-    - [Options B](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=665%3A10168&node-id=665%3A11951&viewport=241%2C48%2C0.02&scaling=scale-down&starting-point-node-id=665%3A11951&show-proto-sidebar=1) 
+    - [Option A](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=665%3A10168&node-id=665%3A13977&viewport=241%2C48%2C0.02&scaling=scale-down&starting-point-node-id=665%3A13977&show-proto-sidebar=1) 
+    - [Option B](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=665%3A10168&node-id=665%3A11951&viewport=241%2C48%2C0.02&scaling=scale-down&starting-point-node-id=665%3A11951&show-proto-sidebar=1) 
     - [Option C](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=607%3A10286&node-id=607%3A10318&viewport=241%2C48%2C0.06&scaling=min-zoom&starting-point-node-id=607%3A10287) 
 * Round 4 wireframes
     - [Options A & B](https://www.figma.com/proto/CgNr2dlFenI9b49NWGpkgU/eRegs-Multi-View-Pattern?page-id=485%3A6384&node-id=574%3A10393&viewport=241%2C48%2C0.79&scaling=scale-down&starting-point-node-id=574%3A10393&show-proto-sidebar=1) 

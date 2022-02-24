@@ -10,8 +10,11 @@ Receive an e-mail from Entrust with the new certificate attached.  Download and 
 
 Log into AWS and go to certificate manager.  Select import certificate.
 The next screen asks for the following 3 things:
+
 Certificate body - ServerCertificate.crt from E-mail from entrust
+
 Certificate private key - The .key file generated in step 1
+
 Certificate chain - SRoot.crt from E-mail from entrust
 
 Go to API Gateway and choose "prod-cmcs-eregs-site"

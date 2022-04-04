@@ -1,0 +1,95 @@
+| Thing | Info |
+|-|-|
+| Relevant features | Search |
+| Date started | 2022-04-04 |
+| Date finished | |
+| Decision status | In progress |
+| Summary of outcome |  |
+
+## Background/context
+
+Our current search feature is very basic, and our users expect a lot more than that to help with their research.
+
+## Core questions
+
+How should we support the more sophisticated types of searches that our users need to do?
+
+## What we know
+
+### Helpful things about current search system
+
+* Results are granular at the level of a regulation section, which makes sense to our audience.
+* Search query keywords are highlighted in bold on the results page, which is helpful for quickly deciding which result to click on.
+* Searching for a regulation section citation number (like 433.112) reliably brings up that section as the first result, which is what people expect.
+
+### Functionality that we need
+
+For users:
+
+* **Quoted phrases** / phrase matching: when I search for a quoted phrase (such as "State Medicaid Manual"), the results feature sections that match that specific phrase.
+* **Plurals** (stemming): when I search for terms that have equivalent meaning to me in singular or plural form (such as "person" and "persons"), search results include sections that have terms in both of those forms.
+* **Verb tenses** (stemming): when I search for terms that have equivalent meaning to me in different forms of the verb (such as "assess" and "assessed"), search results include sections that have terms in all of those forms.
+* **Search by part**: when I search for a term, I want to be able to restrict my search results to a specific part of the regulations.
+* **Search supplemental content** (by keyword and/or citation): I want to be able to search supplemental content by keyword (document name and title) or citation (search for a section number and see the associated content) or both (search for a section number and a keyword, expecting a keyword search that is filtered to items associated with that section). See [Supplemental content search stories](https://dovetailapp.com/stories/eRegulations-supplemental-content-search-stories-5KvLPNlGX6G1uNZHwxzJvv).
+
+For the team:
+
+* Log search terms so that we can analyze them to improve the system
+
+### Related need: thesaurus
+
+In research, our users have described the frustration of searching for a term they use frequently that does not match the term for that concept in the regulations.
+
+We want to help our users navigate common synonyms and abbreviations. This does not need to happen within the search engine itself. For example, we could compile a thesaurus by hand and use it to suggest alternate search queries.
+
+## Things we need to decide + options for them
+
+What technology should we use? What do we need to do to support these use cases?
+
+### Option: Existing Postgres full text search
+
+We already have this in place. [Documentation](https://www.postgresql.org/docs/current/textsearch.html).
+
+Pros:
+
+* This *should* be able to support the functionality that we need.
+
+Cons:
+
+* 
+
+### Option: Amazon OpenSearch
+
+We did some research into this. [Documentation](https://aws.amazon.com/opensearch-service/).
+
+Pros:
+
+* Fancy
+
+Cons:
+
+* Complicated to set up
+* Expensive
+
+### Option: Running database off an EC2 instance
+
+Pros:
+
+* 
+
+Cons:
+
+* 
+
+### Option: Search.gov
+
+Pros:
+
+* We wouldn't have to maintain everything ourselves
+
+Cons:
+
+* We've worked with them on this some, but it's been difficult to get it fully working.
+* It relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public.
+
+## Consequences

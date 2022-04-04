@@ -46,6 +46,8 @@ We want to help our users navigate common synonyms and abbreviations. This does 
 
 What technology should we use? What do we need to do to support these use cases?
 
+Related stories: ["Search Results" Epic in JIRA](https://jiraent.cms.gov/browse/EREGCSC-1138).
+
 ### Option: Existing Postgres full text search
 
 We already have this in place. [Documentation](https://www.postgresql.org/docs/current/textsearch.html).
@@ -91,5 +93,9 @@ Cons:
 
 * We've worked with them on this some, but it's been difficult to get it fully working.
 * It relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public.
+
+## Decision
+
+For now, we're trying to figure out if Postgres full text search is sufficient, since that would be the most efficient option.
 
 ## Consequences

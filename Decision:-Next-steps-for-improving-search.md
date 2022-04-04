@@ -44,6 +44,8 @@ In research, our users have described the frustration of searching for a term th
 
 We want to help our users navigate common synonyms and abbreviations. This does not need to happen within the search engine itself. For example, we could compile a thesaurus by hand and use it to suggest alternate search queries.
 
+[[https://github.com/CMSgov/cmcs-eregulations/wiki/screenshots/search-thesaurus.png]]
+
 ## Things we need to decide + options for them
 
 What technology should we use? What do we need to do to support these use cases?

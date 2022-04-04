@@ -26,6 +26,7 @@
 * [[Decision: Wayfinding while reading content]]
 * [[Decision: Display of rules and NPRMs in sidebar]]
 * [[Decision: Empty states for supplemental content]]
+* [[Decision: Next steps for improving search]]
 ### Research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]

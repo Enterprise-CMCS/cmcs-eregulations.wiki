@@ -1,5 +1,7 @@
 ## Primary audience: CMCS Staff
 
+These are generalized archetypes based on our research with many CMCS staff members who have generously shared their time and expertise with our eRegulations team.
+
 ### "Learner"
 _Titles may be: Healthcare Policy Analyst, Health Insurance Specialist, State Officer_
 * **Needs:** An onramp into conducting policy research, easier than eCFR or a printed CFR book

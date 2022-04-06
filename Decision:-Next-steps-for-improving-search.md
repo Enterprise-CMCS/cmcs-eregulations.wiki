@@ -62,7 +62,7 @@ Pros:
 
 Cons:
 
-* 
+* The [custom dictionary and synonym features](https://www.postgresql.org/docs/current/textsearch-dictionaries.html) would be great for us, but AWS RDS doesn't enable using them.
 
 ### Option: Amazon OpenSearch
 
@@ -81,11 +81,11 @@ Cons:
 
 Pros:
 
-* 
+* Could maybe work around the constraints of AWS RDS
 
 Cons:
 
-* 
+* Annoying to maintain
 
 ### Option: Search.gov
 
@@ -100,6 +100,6 @@ Cons:
 
 ## Decision
 
-For now, we're trying to figure out if Postgres full text search is sufficient, since that would be the most efficient option.
+For now, we're trying to figure out if Postgres full text search on AWS RDS would be sufficient, since that would be the most efficient option.
 
 ## Consequences

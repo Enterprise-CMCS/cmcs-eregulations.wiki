@@ -29,13 +29,15 @@
 * [[Decision: Display of rules and NPRMs in sidebar]]
 * [[Decision: Empty states for supplemental content]]
 * [[Decision: Next steps for improving search]]
-### Research
+
+### User research
 * [[Fundamental needs and preferences]]
 * [[Research plan]]
 * [[Comparative analysis]]
 * [[Medicaid and CHIP regulations user experience]]
 * [[Initial pilot research outline]]
 * [[Transcript correction wordlist]]
+
 ### Usability studies
 * [[Usability study SOP]]
 * [[Timeline findings and recommendations]]
@@ -45,14 +47,17 @@
   * [[Study: Cross references]]
 * [[Site flow findings and recommendations]]
 * [[Supplemental Resources usability findings and recommendations]]
+
 ### Design
 * [[Design standards and conventions]]
 * [[Figma prototype links]]
+
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]
 * [[Deploying Experimental Branches]]
 * [[Certificate Renewal]]
 * [[Federal Register docket number structure]]
+
 ### Reference
 * [[Team terminology]]

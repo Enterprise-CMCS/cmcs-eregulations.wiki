@@ -33,6 +33,19 @@ In priority order for supplemental content:
 
 _For reference for the team._
 
+### Caching
+
+When you view a regulation page on eRegulations, the website "caches" the supplemental content for that page - in other words, it saves a copy of the list in a tiny file on your computer (as part of a hidden browser storage folder). That tiny cache file expires (gets automatically deleted) when it's 8 hours old, so people should see fresh data at least once a day.
+
+Pros: 
+
+* If you refresh that page or load it again in a little while, the supplemental content loads instantly. This should be a good experience for users doing research, especially anyone on a slower internet connection.
+
+Cons:
+
+* When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache. You have to do a [hard refresh](https://www.namecheap.com/support/knowledgebase/article.aspx/10078/2194/how-to-do-a-hard-refresh-in-chrome-firefox-and-ie/) to ask the browser to show you the new info.
+* A user doing research may not see any the new links until their next work day.
+
 ### Category hierarchy
 
 The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We are adding and updating categories as we work on the content; the following list is an example.

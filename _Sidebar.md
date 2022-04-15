@@ -7,6 +7,8 @@
   * [[Pilot stage]]
   * [[Potential capabilities]]
   * [[What's new?]]
+
+### Feature briefs
 * [[Feature: site homepage]]
 * [[Feature: content authoring]]
   * [[Admin panel structure]]

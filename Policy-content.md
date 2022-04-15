@@ -46,6 +46,8 @@ Cons:
 * When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache. You have to do a [hard refresh](https://www.namecheap.com/support/knowledgebase/article.aspx/10078/2194/how-to-do-a-hard-refresh-in-chrome-firefox-and-ie/) to ask the browser to show you the new info.
 * A user doing research may not see brand-new links until their next work day.
 
+It is easy for the devs to adjust the length of time for caching, for example to change it from 8 hours to 1 hour or 1 day.
+
 ### Category hierarchy
 
 The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We are adding and updating categories as we work on the content; the following list is an example.

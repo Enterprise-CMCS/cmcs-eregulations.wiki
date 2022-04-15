@@ -1,5 +1,3 @@
-[draft]
-
 | Thing | Info |
 |-|-|
 | Relevant features | Search |

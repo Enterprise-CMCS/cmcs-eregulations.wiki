@@ -1,5 +1,5 @@
 ### Product
-* [[Project context / problem statement|.]]
+* [[Project context / problem statement|./Home]]
 * [[Use cases]]
 * [[Audiences]]
 * [[Functionality]]

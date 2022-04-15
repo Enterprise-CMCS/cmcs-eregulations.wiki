@@ -39,7 +39,7 @@ When you view a regulation page on eRegulations, the website "caches" the supple
 
 Pros: 
 
-* If you refresh that page or load it again in a little while, the supplemental content loads instantly. This should be a good experience for users doing research, especially anyone on a slower internet connection.
+* If you view a page and then refresh it or load it again in a little while, the supplemental content loads instantly. This should be a good experience for users doing research, especially anyone on a slower internet connection.
 
 Cons:
 

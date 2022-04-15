@@ -1,5 +1,5 @@
 ### Product
-* [[Project context / problem statement|./Home]]
+* [[Project context / problem statement|https://github.com/CMSgov/cmcs-eregulations/wiki]]
 * [[Use cases]]
 * [[Audiences]]
 * [[Functionality]]

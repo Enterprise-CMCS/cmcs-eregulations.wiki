@@ -56,9 +56,7 @@ On the site sidebars, categories can display a list of subcategories **or** a li
 
 If a category contains a mix of items and subcategories, the category will **only show the subcategories**. The items won't show up. For example, if you categorize an item as directly belonging to "Subregulatory Guidance" even though that category contains subcategories, that item won't show up on the site. To get them to show up, put them into a relevant subcategory.
 
-Subcategories contain items.
-
-We have the option to have sub-sub-categories, but we haven't used it so far.
+Subcategories contain items. (We have the option to have sub-sub-categories, but we haven't made any so far. If we did, subcategories would have the same pattern: they could only contain sub-sub-categories **or** items.)
 
 ### Category hierarchy
 

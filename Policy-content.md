@@ -39,14 +39,26 @@ When you view a regulation page on eRegulations, the website "caches" the supple
 
 Pros: 
 
-* If you view a page and then refresh it or load it again in a little while, the supplemental content loads instantly. This should be a good experience for users doing research, especially anyone on a slower internet connection.
+* If you view a page and then refresh it or load it again in a little while, the supplemental content loads instantly. This is intended to be a good experience for users doing research, especially anyone on a slower internet connection.
 
 Cons:
 
-* When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache. You have to do a [hard refresh](https://www.namecheap.com/support/knowledgebase/article.aspx/10078/2194/how-to-do-a-hard-refresh-in-chrome-firefox-and-ie/) to ask the browser to show you the new info.
+* When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache. You can open an incognito window to see the new material: Ctrl-Shift-N (Windows) or Command-Shift-N (mac OS) in Chrome or Edge.
 * A user doing research may not see brand-new links until their next work day.
 
 It is easy for the devs to adjust the length of time for caching, for example to change it from 8 hours to 1 hour or 1 day.
+
+### Category structure
+
+You can assign an item to a **category**, **subcategory**, or **neither**. If you assign it to neither, it won't show up on the site sidebars.
+
+On the site sidebars, categories can display a list of subcategories **or** a list of items. For example, the category "Subregulatory Guidance" only shows subcategories, while the category "Reports to Congress" only shows items.
+
+If a category contains a mix of items and subcategories, the category will **only show the subcategories**. The items won't show up. For example, if you categorize an item as directly belonging to "Subregulatory Guidance" even though that category contains subcategories, that item won't show up on the site. To get them to show up, put them into a relevant subcategory.
+
+Subcategories contain items.
+
+We have the option to have sub-sub-categories, but we haven't used it so far.
 
 ### Category hierarchy
 

@@ -2,4 +2,4 @@ When we upload recordings of our usability study sessions to Dovetail, it prompt
 
 Copy the entire list below and paste it into Dovetail when prompted:
 
-CHIP, CIB, CIBs, citation, CMCS, CMS, cost-sharing, DEPO, eCFR, eRegs, eRegulations, Medicaid, Medicaid.gov, NPRM, OGC, reg, regs, rule, SHO, SHOs, SMDL, SMDLs, SMD, SMDs, statute, subchapter, subpart, subreg, subregulatory
+CFR, CHIP, CIB, CIBs, citation, CMCS, CMS, cost-sharing, DEPO, eCFR, eRegs, eRegulations, Medicaid, Medicaid.gov, NPRM, OGC, reg, regs, rule, SHO, SHOs, SMDL, SMDLs, SMD, SMDs, statute, subchapter, subpart, subreg, subregulatory

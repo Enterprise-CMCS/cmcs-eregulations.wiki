@@ -102,7 +102,7 @@ ___
 3. Explore ways to include a numerical count representing the number of section or subpart resources
 4. Explore ways to adjust the location or visual weight of the sidebar’s ‘Expand all’ link to increase its discoverability
 5. Iterate on the sidebar’s View All Resources button label
-    *Consider testing View All Resources button findability once new layout is finalized
+    * Consider testing View All Resources button findability once new layout is finalized
 7. Consider incorporating Concept C’s handlebar UI to enable users to adjust the column width
 
 **Resources page**

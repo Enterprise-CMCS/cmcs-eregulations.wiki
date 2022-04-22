@@ -11,16 +11,26 @@ Our product manager will take the recommendations/key points and identify which 
 
 # Background
 
-The eRegulations team has been adding supplemental content to the (CMCS-internal-for-now) eRegulations website. We want to learn what works and what doesn’t work well for intended users and why, so we can decide what to do about it.
+Informed by prior research studies, the eRegulations team has been designing and prototyping improvements to the (CMCS-internal-for-now) eRegulations website. We’ve created three design concepts and want to learn what works and what doesn’t work well for intended users and why, so we can decide which concepts to revise and move forward with.
 
 -  [Research purpose, goals, methodology (CMCS Dovetail account required 🔒)](https://dovetailapp.com/projects/6r3WaD7NUGgeMh3LNM3zde/readme)
     
 ## Key Takeaways
 
--   What worked well
+What worked well
+* Figuring out how to find subregulatory guidance
+* Offering supplemental resources at the section level (as opposed to only at the subpart level)
+* Understanding the connection between the reg text and supplemental resources
+* Understanding the connection between the reg content page and the pre-filtered resources page 
+* Filtering the resources page
+* Toggling between list and grid views
     
--   Where people struggled
-
+Where people struggled
+* The ‘View Section Resources’ button could be easier to access and more closely connected to its reg section
+* The sidebar’s ‘View All Resources’ button was confusing 
+* The subpart filter could be adjusted to make it more obvious that it’s optional 
+* The ‘related section’ links were too prominent for some, resulting in information overload 
+* Several participants wanted to use search to filter (searching wasn’t functional in the prototype, but we plan to offer this feature) 
         
 
 ___

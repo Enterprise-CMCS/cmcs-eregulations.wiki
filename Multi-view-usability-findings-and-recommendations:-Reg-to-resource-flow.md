@@ -102,7 +102,7 @@ ___
 3. Explore ways to include a numerical count representing the number of section or subpart resources
 4. Explore ways to adjust the location or visual weight of the sidebar’s ‘Expand all’ link to increase its discoverability
 5. Iterate on the sidebar’s View All Resources button label
-    6. Consider testing View All Resources button findability once new layout is finalized
+    *Consider testing View All Resources button findability once new layout is finalized
 7. Consider incorporating Concept C’s handlebar UI to enable users to adjust the column width
 
 **Resources page**
@@ -111,7 +111,7 @@ ___
 1. Omit the “subpart” dropdown or make clear that it’s optional  
 1. Enable participants to toggle between a list and grid view
 1. Downplay the prominence of the related section links
-1. Consider putting the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability
+    * Consider putting the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability
 1. Investigate further UI iterations of the related section links that could clarify the relationship between reg and resource as “related to” but not necessarily “explicitly mentioned in”
 
 ___

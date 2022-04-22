@@ -48,6 +48,7 @@
   * [[Study: Cross references]]
 * [[Site flow findings and recommendations]]
 * [[Supplemental Resources usability findings and recommendations]]
+* [[Multi-view usability findings and recommendations: Reg to resource flow]]
 
 ### Design
 * [[Design standards and conventions]]

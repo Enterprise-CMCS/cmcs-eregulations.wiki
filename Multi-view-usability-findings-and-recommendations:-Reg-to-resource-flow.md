@@ -102,7 +102,7 @@ ___
 3. Explore ways to include a numerical count representing the number of section or subpart resources
 4. Explore ways to adjust the location or visual weight of the sidebar’s ‘Expand all’ link to increase its discoverability
 5. Iterate on the sidebar’s View All Resources button label
-6. Consider testing View All Resources button findability once new layout is finalized
+    6. Consider testing View All Resources button findability once new layout is finalized
 7. Consider incorporating Concept C’s handlebar UI to enable users to adjust the column width
 
 **Resources page**
@@ -120,7 +120,7 @@ ___
 **Research questions**
 * Are people able to find and recognize the relevant guidance/supplemental content for the piece of reg that they’re interested in?
 * Are people able to understand the relationship between the regs and the resources? 
-- Do they understand that resources are linked to sections? Can they tell which section a resource is linked to? 
+* Do they understand that resources are linked to sections? Can they tell which section a resource is linked to? 
 * Are people aware that resources are available, if they’re not displayed initially? (drawer and sidebar concepts) 
 * Do people understand the handlebar UI and do they think being able to resize the page columns is useful? 
 * Drawer concept: How do people react to the reading experience when the drawer is open? 

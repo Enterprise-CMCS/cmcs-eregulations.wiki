@@ -119,37 +119,20 @@ ___
 ## Appendix 
 **Research questions**
 * Are people able to find and recognize the relevant guidance/supplemental content for the piece of reg that they’re interested in?
-
 * Are people able to understand the relationship between the regs and the resources? 
-
-* Do they understand that resources are linked to sections? Can they tell which section a resource is linked to? 
-
+- Do they understand that resources are linked to sections? Can they tell which section a resource is linked to? 
 * Are people aware that resources are available, if they’re not displayed initially? (drawer and sidebar concepts) 
-
 * Do people understand the handlebar UI and do they think being able to resize the page columns is useful? 
-
 * Drawer concept: How do people react to the reading experience when the drawer is open? 
-
 * If they expand the drawer, do they find it useful to be able to expand and only focus on resources? Or is it disorienting? 
-
 * What do people think the ‘View All Resources’ button will do / where will it take them? 
-
 * When people get to the resources page (from the sidebar) do they understand why the page has been pre-filtered?
-
 * Are people able to understand the concept of filtering accurately and can they find a specific resource? 
-
 * Do they understand the difference in scope between the resources alongside the regs and the resource page itself? 
-
 * Are existing filter concepts suitable, or is there a need for additional filtering? 
-
 * Will people want to use the filters? How prominent should they be (hidden/exposed by default)? 
-
 * Do more people prefer the grid or list view? Are these toggles useful?
-
 * Which concept performed better?
-
-* Navigation
-
 * Do people notice the jump-to feature in the header enough to use it? 
 
 **Participants**

@@ -30,12 +30,14 @@ Where people struggled
 * The sidebar’s ‘View All Resources’ button was confusing 
 * The subpart filter could be adjusted to make it more obvious that it’s optional 
 * The ‘related section’ links were too prominent for some, resulting in information overload 
+    * It’s unclear what we meant by ‘related’ 
 * Several participants wanted to use search to filter (searching wasn’t functional in the prototype, but we plan to offer this feature) 
         
 
 ___
 
 # Task metrics overview
+Tasks 1–5 were the same across concepts and tasks 6 and 7 were unique to each concept. 
 
 | **Tasks** | **Success** | **Partial** | **Error** |
 | --- | --- | --- | --- |
@@ -55,13 +57,82 @@ ___
 
 ## Primary findings
 
-### Finding #1: 
+### Finding #1: When viewing regulations and related resources, people preferred requesting resources that then appeared on the right
 
 #### **SUMMARY**
+When viewing resources alongside reg text, the majority of participants preferred Concept B’s design, which presented the reg on the left and the resources on the right, and only displayed the resources they requested for a specific reg section.
+
+The ability to see both the reg text and resources list simultaneously, combined with reiterating the reg section number in the sidebar heading (e.g., § 435.110 Resources), made the relationship between the two more concrete. All participants understood they were viewing resources for a specific reg section and were able to name the section.
+
+Across concepts, participants were able to successfully find subregulatory guidance for a specific reg section, but the experience was more intuitive and efficient in Concept B. Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right. 
 
 #### **RECOMMENDATIONS**
+Although we can confidently move forward with Concept B, a few revisions would improve the experience: 
+
+* A couple participants (P2, P3) struggled to locate the correct ‘View Section Resources’ button, so it needs to be easier to access and more closely connected to its associated reg
+    * This also applies to the ‘View Subpart Resources’ and ‘View Part Resources’ buttons — it should be easy to distinguish between the three
+* The majority of participants (P1, P2, P3) correctly assumed Concept C’s numerical count represented the number of resources associated with a section, so it could be helpful to incorporate this into Concept B
+* The majority of participants (P1, P2, P4, P5) found the 'Expand All' link in Concept B's sidebar and understood what it would do, but a couple missed it at first (P1, P5). Only one participant (P3) was unable to find the link.
+* The majority of participants (P2, P3, P4, P5) easily found the handlebar in Concept C and wanted to use it, so incorporating this into the revised design would be a welcome change
 
 #### **SUPPORTING EVIDENCE**
+**The ability to see the reg text and resources list in a two-column, left-to-right layout, made the relationship between the two more concrete**
+
+Including the section number in the sidebar heading (e.g., § 435.110 Resources) helped reinforce the connection. When viewing Concepts A and B, which both reiterated the section number in the heading, all participants understood they were viewing resources for a specific reg section and were able to name the section.
+
+P3 said they liked the left-to-right view better than the top-to-bottom layout because they like to see things at the same time. They also tend to move left to right, so that orientation resonated better for them. 
+
+By contrast, although the reg text and resources could be viewed simultaneously in Concept C, the connection between the reg text and resources was unclear to some participants. 
+
+[summarize video snippet]
+
+A couple participants liked aspects of Concept A’s design, but their preference was more about being able to focus on the resources (P2) or the color contrast between the white cards and gray background (P5), as opposed to the top-down arrange of the reg text and resources. 
+
+[summarize video snippet]
+[summarize video snippet]
+
+**Concepts B and C both displayed resources to the right of the reg text, but because Concept B’s sidebar was initially empty and required people to request resources, the experience was more intuitive than Concept C’s, which initially presented numerous resources that people were then required to filter down**
+
+Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right.
+
+[summarize video snippet]
+[summarize video snippet]
+
+By contrast with Concept B’s more curated resources sidebar, Concept C’s resources sidebar had too much information. Because there was more content to explore, it generally took participants longer to find the correct resource.
+
+[summarize video snippet]
+[summarize video snippet]
+
+**To help make the research experience more efficient, the View Section Resources button should be easier to access and more closely connected to its associated reg**
+
+P5 expected to be able to click on the section name to see associated resources, they also expected to see a button closer to the section name.
+
+[summarize video snippet]
+
+Due to close proximity, P3 assumed the button for the previous section was associated with the reg section they were reviewing. To help with clicking the correct button, we could explore displaying the section number in the button label (e.g., View § 447.26 Resources) in addition to making the button easier to access. 
+
+[summarize video snippet]
+
+It might also be helpful to display the number of available resources for a section or subpart, similar to Concept C. The majority of participants correctly assumed the numerical count represented the number of resources associated with a section, and those who were unsure at first understood after interacting with it. This feature is meant to have a tooltip hover state that would further clarify what it represents. 
+
+[summarize video snippet]
+[summarize video snippet]
+
+**Although the majority of participants found the 'Expand All' link in Concept B's sidebar and understood what it would do, a few missed it at first**
+
+To increase discoverability, we could explore ways to adjust the location or visual weight of the link. 
+[summarize video snippet]
+
+[summarize video snippet]
+[summarize video snippet]
+
+**The majority of participants easily found the handlebar in Concept C and would want to use it**
+
+This feature could be incorporated into Concept B’s design. 
+[summarize video snippet]
+[summarize video snippet]
+
+
 
 ### Finding #2: 
 

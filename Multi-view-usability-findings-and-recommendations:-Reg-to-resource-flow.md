@@ -225,24 +225,113 @@ Additionally, one participant had trouble finding the button in concept B.
 
 When asked whether the pre-filtered resources page matched their expectations, nearly all users said yes.
 
-* P5
-* P2
-* P4
-
 When asked why certain filters had been applied to the page, nearly all users correctly identified that the filters were applied based on the previous section they’d navigated from.
 
-* P2
-* P4
-* P5
+* P2 said the page was showing results based on where she navigated from
+* P4 and P5 said the page was pre-filtered by the reg they reviewed on the prior page and it carried over
 
 
-### Finding #4: 
+### Finding #4: Filtering the resources page worked, and people want search-to-filter too
+
+#### **BACKGROUND**
+We presented three resource page concepts with filtering options intended to help policy researchers narrow in on supplemental content items:
+
+* Keyword search box (not functional in this test)
+* Location in the regulations (A and B had title/part/subpart/section; C had title/part/section)
+* Resource category
+* Concept C also presented options to sort the results by relevance, recency, regulation hierarchy, and resource type
+
+Participants arrived on a resources page pre-filtered to show items relevant to the part and section that they came from. Next we asked them to find resources relevant to a different part and section, then narrow those to only a specific category of content.
+
+We wanted to find out: which interface elements helped participants interpret and use these filters, what they thought of the filters overall, and whether we were missing anything important for helping people find relevant resources.
 
 #### **SUMMARY**
+In general, the set of available filtering options made sense to people, and they didn’t have ideas for other types of filters they’d like to see for supplemental content.
+
+Several participants wanted to use search as their first method of filtering, because they expected typing into the search box would be faster than clicking through the filters to apply them. People expected that searching for a citation would show resource items associated with that section.
+
+People stumbled a little on the subpart drop-down filter in Concept A/B, which could have been because we asked them to look up resources associated with a part and section number (not a subpart). But citations are generally formatted as title + part + section, so that’s often how people navigate the regulations. Concept C didn’t have a subpart filter, and people didn’t seem to notice that it was missing.
+
+The blue “chips” indicating selected filters made sense to people, and the “clear all” button helped them confidently choose a different filter. We didn’t get a chance to ask much about expectations for what would happen in the results if you selected multiple locations.
+
+Most of the people who tried the results sorting options in concept C were looking for something else. Two people did talk about wanting to sort resources by date to see newest first.
+
+We didn’t get much feedback on the search and filtering options displayed on the regulation page sidebars.
 
 #### **RECOMMENDATIONS**
+* If a person enters a citation into the keyword box (such as 433.112), display the items associated with that section
+
+* Try alternative treatments for the “subpart” filter to ensure people know it’s optional - that you can skip it and go directly to selecting a section - or combine with section selection
+
+* Keep the prominent “clear all” button
+
+* We can start without results sorting options, then add sort by date, then see if the other options seem helpful. Also ok to start without search/sorting on sidebars.
+
+* Make sure results are visible and drop-down lists work even when people are using low-resolution small laptop screens
+
+Aspects of filtering that need further study (or at least further experimenting with a prototype):
+* What do people expect to happen when they select multiple locations — do you get items associated with both of those locations, or everything in either location?
+
+* If a person has entered filters and then enters a search keyword, does it search within the current filters, or does the keyword wipe the filters?
+
+* When (if at all) should the subpart filter just display resources tagged to the subpart itself? When should it should resources tagged to the subpart and to any section in the subpart?
 
 #### **SUPPORTING EVIDENCE**
+P1, P4, and P5 wanted to use search to navigate the resources page, including by typing in a citation number to find resources associated with that citation. For example, P5 said they would use search if they knew the citation number and would use the filters if they weren’t sure about the exact citation.
+
+* P1 
+
+* P4
+
+* P5
+
+In particular, P4 was interested in being able to type in “435.110 CIB” to filter without clicking.
+
+* P4
+
+P2 was interested in searching by keyword, but they weren’t sure whether putting in a search would replace the current set of filters or search within the current set.
+
+* P2
+
+The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it.
+
+* P3
+
+* P4
+
+* P5
+
+In Concepts A & B, which both had a noticeable 'Clear All' link, the majority of participants started by clearing the existing filters before applying new filters. This increased the success of getting what they wanted.
+
+* P1
+
+* P3
+
+* P5
+
+People found the resource category filter helpful, and it seemed to be labeled in a way that made sense to them.
+
+* P1
+
+* P5
+
+We saw some additional ambiguity in how people interpreted “and” vs “or” in the filters.
+
+In concept C, P1 expected the subpart filter to display “all resources for the subpart”. We didn’t follow up on exactly what they meant by that, but it seemed to mean resources related to all the sections in the subpart.
+
+When P4 was looking at a page with an existing part filter, they selected another part (without removing the first one) and was unsure if they should have removed 435 - didn't think it would have made a difference. When two parts were showing in the “chips”, P4 expected to see resources related to either part, not just the intersection of the two parts.
+
+* P1
+
+* P4
+
+People didn’t interact much with the sort options in concept C, but P2 and P3 asked for sorting by date, so that they could see the most recent items first.
+
+* P2
+
+* P3
+
+
 
 ### Finding #5: 
 

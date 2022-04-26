@@ -89,7 +89,6 @@ By contrast, although the reg text and resources could be viewed simultaneously 
 A couple participants liked aspects of Concept A’s design, but their preference was more about being able to focus on the resources (P2) or the color contrast between the white cards and gray background (P5), as opposed to the top-down arrange of the reg text and resources. 
 
 * P5 liked the split screen layout of C, but the visual design of A. They liked the separation between the white cards and gray background, which made it feel easier for them to navigate the content. They also mentioned wanting the ability to adjust the height of A's drawer, like they could adjust the column width in C.  
-
 * P2 liked A's drawer because if they were looking for resources, it made sense to have a screen that was focused only on the resources. 
 
 **Concepts B and C both displayed resources to the right of the reg text, but because Concept B’s sidebar was initially empty and required people to request resources, the experience was more intuitive than Concept C’s, which initially presented numerous resources that people were then required to filter down**
@@ -97,13 +96,11 @@ A couple participants liked aspects of Concept A’s design, but their preferenc
 Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right.
 
 * P5 said they expected to see resources on the right because when the page loaded, they saw the 'Resources' heading on the right and the empty state message instructed them to select a reg section on the left to view resources. 
-
 * P1 also said they expected to see resources on the right because of the empty state message. 
 
 By contrast with Concept B’s more curated resources sidebar, Concept C’s resources sidebar had too much information. Because there was more content to explore, it generally took participants longer to find the correct resource.
 
 * P5 recalled seeing resource content on the right, but after clicking around the page, they were unsure how to get back to the original view of the resources sidebar. 
-
 * P2 said Concept C's approach felt like too much information at once, and wanted to see the content more condensed by category, so they could see everything that was available before starting to dig in. 
 
 **To help make the research experience more efficient, the View Section Resources button should be easier to access and more closely connected to its associated reg**
@@ -121,9 +118,7 @@ It might also be helpful to display the number of available resources for a sect
 To increase discoverability, we could explore ways to adjust the location or visual weight of the link. 
 
 * P1 had manually expanded each category before locating the 'Expand All' link. 
-
 * P5 missed the link at first, but saw it after scrolling back to the top of the sidebar
-
 * P2 found it, but said she wasn't sure she would have noticed it without the prompt. 
 
 **The majority of participants easily found the handlebar in Concept C and would want to use it**
@@ -153,9 +148,7 @@ Although we can confidently move forward with Concept A’s layout, a few revisi
 The layout and clear separation between the search field, filters, and resources helped instruct people in how to use the page. 
 
 * P5 said the layout of the page and filters reminded them of shopping online, so it felt familiar and more usable to them. 
-
 * P1 said they liked the way the page was organized because it guided them to the information they should enter to filter the results. 
-
 * P2 immediately commented on the horizontal filters and said they were clear. Because the filters were at the top of the page, they were the first thing P2 saw and they described instantly knowing how to navigate the page. 
 
 **Enabling participants to toggle between a list and grid view would be useful**
@@ -164,9 +157,7 @@ When we tested the list/grid toggle in Concept A’s resources drawer (on the re
 Concept A’s resources page was designed with a list/grid toggle, but this feature was deprioritized for the testing prototype. Based on the drawer toggle’s feedback, we can conclude that this feature would be a welcome addition to the resources page.
 
 * P3 said their preference depended on what they were doing and when looking for a specific date, the grid view made it easier for them to scan because they could see more dates at once. 
-
 * P1 liked the list view because it was easier for them to see the date of each resource. In the grid view, they would have to look left-to-right instead of top-to-bottom, and the latter was easier for them.  
-
 * P5 said they liked the grid view because it was the default, so it felt like the content was meant to be viewed in a grid. They also said the information was laid out well in each card, and the color contrast between the white cards and gray background made it easier for them to quickly scan from card to card. 
 
 
@@ -201,7 +192,6 @@ We asked people whether the pre-filtered resources page matched their expectatio
 
 #### **RECOMMENDATIONS**
 * Test iterations on the View All Resources button label
-
 * Consider testing View All Resources button findability once new layout is finalized
 
 #### **SUPPORTING EVIDENCE**
@@ -210,11 +200,8 @@ We asked people whether the pre-filtered resources page matched their expectatio
 When asked what they thought the View All Resources button would do, people gave a range of responses that differed from the button’s intended purpose.
 
 * P2 said they might see additional resources related to the part they were viewing because they didn't see the Federal Register
-
 * P3 said they would see more options beyond what was covered in the sidebar, like associated FAQs
-
 * P4 said they would see all of the resources under the section, but on a full webpage, as opposed to the split screen view they were currently on
-
 * P5 said it would give them a more concise list, like a bulleted list of the same resources. They also thought the button would each resource in a new tab. 
 
 Additionally, one participant had trouble finding the button in concept B.
@@ -260,29 +247,21 @@ We didn’t get much feedback on the search and filtering options displayed on t
 
 #### **RECOMMENDATIONS**
 * If a person enters a citation into the keyword box (such as 433.112), display the items associated with that section
-
 * Try alternative treatments for the “subpart” filter to ensure people know it’s optional - that you can skip it and go directly to selecting a section - or combine with section selection
-
 * Keep the prominent “clear all” button
-
 * We can start without results sorting options, then add sort by date, then see if the other options seem helpful. Also ok to start without search/sorting on sidebars.
-
 * Make sure results are visible and drop-down lists work even when people are using low-resolution small laptop screens
 
 Aspects of filtering that need further study (or at least further experimenting with a prototype):
 * What do people expect to happen when they select multiple locations — do you get items associated with both of those locations, or everything in either location?
-
 * If a person has entered filters and then enters a search keyword, does it search within the current filters, or does the keyword wipe the filters?
-
 * When (if at all) should the subpart filter just display resources tagged to the subpart itself? When should it should resources tagged to the subpart and to any section in the subpart?
 
 #### **SUPPORTING EVIDENCE**
 P1, P4, and P5 wanted to use search to navigate the resources page, including by typing in a citation number to find resources associated with that citation. For example, P5 said they would use search if they knew the citation number and would use the filters if they weren’t sure about the exact citation.
 
 * P1 
-
 * P4
-
 * P5
 
 In particular, P4 was interested in being able to type in “435.110 CIB” to filter without clicking.
@@ -296,23 +275,18 @@ P2 was interested in searching by keyword, but they weren’t sure whether putti
 The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it.
 
 * P3
-
 * P4
-
 * P5
 
 In Concepts A & B, which both had a noticeable 'Clear All' link, the majority of participants started by clearing the existing filters before applying new filters. This increased the success of getting what they wanted.
 
 * P1
-
 * P3
-
 * P5
 
 People found the resource category filter helpful, and it seemed to be labeled in a way that made sense to them.
 
 * P1
-
 * P5
 
 We saw some additional ambiguity in how people interpreted “and” vs “or” in the filters.
@@ -322,13 +296,11 @@ In concept C, P1 expected the subpart filter to display “all resources for the
 When P4 was looking at a page with an existing part filter, they selected another part (without removing the first one) and was unsure if they should have removed 435 - didn't think it would have made a difference. When two parts were showing in the “chips”, P4 expected to see resources related to either part, not just the intersection of the two parts.
 
 * P1
-
 * P4
 
 People didn’t interact much with the sort options in concept C, but P2 and P3 asked for sorting by date, so that they could see the most recent items first.
 
 * P2
-
 * P3
 
 

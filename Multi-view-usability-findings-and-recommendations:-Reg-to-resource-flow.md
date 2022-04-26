@@ -148,19 +148,93 @@ Although we can confidently move forward with Concept A’s layout, a few revisi
     * Participants appreciated having easy access to a list of related regs for each resource, but the prominence of this information was distracting to P3. They wanted to focus on the core information for the resource first (title, date, resource type) then drill down a level, if needed. See the Finding #5 for more details.
 
 #### **SUPPORTING EVIDENCE**
+**Concept A’s top-down content hierarchy helped participants navigate the steps of filtering and getting results**
+
+The layout and clear separation between the search field, filters, and resources helped instruct people in how to use the page. 
+
+* P5 said the layout of the page and filters reminded them of shopping online, so it felt familiar and more usable to them. 
+
+* P1 said they liked the way the page was organized because it guided them to the information they should enter to filter the results. 
+
+* P2 immediately commented on the horizontal filters and said they were clear. Because the filters were at the top of the page, they were the first thing P2 saw and they described instantly knowing how to navigate the page. 
+
+**Enabling participants to toggle between a list and grid view would be useful**
+When we tested the list/grid toggle in Concept A’s resources drawer (on the reg content page), we learned that participant’s preference for viewing content in a list or grid was split. P1 and P4 preferred scanning from the top down in the list view, P2 and P5 preferred scanning from left to right in the grid view, and P3 said their preference depended on what they were researching.  
+
+Concept A’s resources page was designed with a list/grid toggle, but this feature was deprioritized for the testing prototype. Based on the drawer toggle’s feedback, we can conclude that this feature would be a welcome addition to the resources page.
+
+* P3 said their preference depended on what they were doing and when looking for a specific date, the grid view made it easier for them to scan because they could see more dates at once. 
+
+* P1 liked the list view because it was easier for them to see the date of each resource. In the grid view, they would have to look left-to-right instead of top-to-bottom, and the latter was easier for them.  
+
+* P5 said they liked the grid view because it was the default, so it felt like the content was meant to be viewed in a grid. They also said the information was laid out well in each card, and the color contrast between the white cards and gray background made it easier for them to quickly scan from card to card. 
 
 
 ___
 
 ## Secondary findings
 
-### Finding #3: 
+### Finding #3: View All Resources button is confusing, but once people see the pre-filtered resources page they understand its purpose and filtering
 
 #### **SUMMARY**
+**Intended purpose of the View All Resources button and pre-filtered Resources page**
+
+In each prototype, the View All Resources button appears at the bottom of the related resources component (drawer, sidebar, etc.) that displays all resources for the specified section.  The View All Resources button takes the user to the pre-filtered Resources page, which displays all resources for all sections. When users arrive on this page, the list of resources is already filtered down to match the section they were looking under previously. So, the Resources page contains all resources, but the initial view is still filtered down.
+
+**Findings: View All Resources button**
+
+We asked people to describe what they thought the View All Resources button would do. The answers varied widely, and most participants guessed that the button would reveal additional resources related to the specific section. Assumptions included:
+
+* The button would show more resources under the same section (most common response)
+* The button would reveal all resources for the overarching part they were in
+* The button would show the same resources, but in a full-page layout
+* The button would open up all displayed resources as new tabs
+* The button would generate a more concise list of the displayed resources
+
+The range of answers, and the low incidence of correct assumptions (of the 12 times we asked, we got 2 mostly-right answers), indicates an issue with the clarity of this button. We should test variations of the button label to explore whether microcopy can clarify the button’s purpose.
+
+We did not explore button findability in this round of testing, but one participant (P4) said they did not see the button at all in concept B until we pointed it out. Once we finalize layout, we can decide whether we’d like to test findability.
+
+**Findings: Pre-filtered Resources page**
+
+We asked people whether the pre-filtered resources page matched their expectations, and whether they understood why certain filters were applied to the page when they landed on it. People largely felt that the page matched their expectations, and nearly every participant correctly identified that the filters were applied because of the previous section they’d navigated from. The confusion all came from prototype C, which was incorrectly implemented (the filters only applied by part, not by section). These insights are invalidated by the prototype error.
 
 #### **RECOMMENDATIONS**
+* Test iterations on the View All Resources button label
+
+* Consider testing View All Resources button findability once new layout is finalized
 
 #### **SUPPORTING EVIDENCE**
+**View All Resources button**
+
+When asked what they thought the View All Resources button would do, people gave a range of responses that differed from the button’s intended purpose.
+
+* P2 said they might see additional resources related to the part they were viewing because they didn't see the Federal Register
+
+* P3 said they would see more options beyond what was covered in the sidebar, like associated FAQs
+
+* P4 said they would see all of the resources under the section, but on a full webpage, as opposed to the split screen view they were currently on
+
+* P5 said it would give them a more concise list, like a bulleted list of the same resources. They also thought the button would each resource in a new tab. 
+
+Additionally, one participant had trouble finding the button in concept B.
+
+* P4 said they didn't notice the button until the moderator pointed it out 
+
+**Pre-filtered Resources page**
+
+When asked whether the pre-filtered resources page matched their expectations, nearly all users said yes.
+
+* P5
+* P2
+* P4
+
+When asked why certain filters had been applied to the page, nearly all users correctly identified that the filters were applied based on the previous section they’d navigated from.
+
+* P2
+* P4
+* P5
+
 
 ### Finding #4: 
 

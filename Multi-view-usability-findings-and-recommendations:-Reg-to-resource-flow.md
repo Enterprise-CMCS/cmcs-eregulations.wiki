@@ -80,67 +80,76 @@ Although we can confidently move forward with Concept B, a few revisions would i
 
 Including the section number in the sidebar heading (e.g., § 435.110 Resources) helped reinforce the connection. When viewing Concepts A and B, which both reiterated the section number in the heading, all participants understood they were viewing resources for a specific reg section and were able to name the section.
 
-P3 said they liked the left-to-right view better than the top-to-bottom layout because they like to see things at the same time. They also tend to move left to right, so that orientation resonated better for them. 
+* P3 said they liked the left-to-right view better than the top-to-bottom layout because they like to see things at the same time. They also tend to move left to right, so that orientation resonated better for them. 
 
 By contrast, although the reg text and resources could be viewed simultaneously in Concept C, the connection between the reg text and resources was unclear to some participants. 
 
-[summarize video snippet]
+* P5 assumed they would be able to find resources on the right, but they wondered if the resources on the right would update as they scrolled through the reg text on the left, or if the resources would remain at the part level. 
 
 A couple participants liked aspects of Concept A’s design, but their preference was more about being able to focus on the resources (P2) or the color contrast between the white cards and gray background (P5), as opposed to the top-down arrange of the reg text and resources. 
 
-[summarize video snippet]
-[summarize video snippet]
+* P5 liked the split screen layout of C, but the visual design of A. They liked the separation between the white cards and gray background, which made it feel easier for them to navigate the content. They also mentioned wanting the ability to adjust the height of A's drawer, like they could adjust the column width in C.  
+
+* P2 liked A's drawer because if they were looking for resources, it made sense to have a screen that was focused only on the resources. 
 
 **Concepts B and C both displayed resources to the right of the reg text, but because Concept B’s sidebar was initially empty and required people to request resources, the experience was more intuitive than Concept C’s, which initially presented numerous resources that people were then required to filter down**
 
 Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right.
 
-[summarize video snippet]
-[summarize video snippet]
+* P5 said they expected to see resources on the right because when the page loaded, they saw the 'Resources' heading on the right and the empty state message instructed them to select a reg section on the left to view resources. 
+
+* P1 also said they expected to see resources on the right because of the empty state message. 
 
 By contrast with Concept B’s more curated resources sidebar, Concept C’s resources sidebar had too much information. Because there was more content to explore, it generally took participants longer to find the correct resource.
 
-[summarize video snippet]
-[summarize video snippet]
+* P5 recalled seeing resource content on the right, but after clicking around the page, they were unsure how to get back to the original view of the resources sidebar. 
+
+* P2 said Concept C's approach felt like too much information at once, and wanted to see the content more condensed by category, so they could see everything that was available before starting to dig in. 
 
 **To help make the research experience more efficient, the View Section Resources button should be easier to access and more closely connected to its associated reg**
 
 P5 expected to be able to click on the section name to see associated resources, they also expected to see a button closer to the section name.
 
-[summarize video snippet]
-
 Due to close proximity, P3 assumed the button for the previous section was associated with the reg section they were reviewing. To help with clicking the correct button, we could explore displaying the section number in the button label (e.g., View § 447.26 Resources) in addition to making the button easier to access. 
-
-[summarize video snippet]
 
 It might also be helpful to display the number of available resources for a section or subpart, similar to Concept C. The majority of participants correctly assumed the numerical count represented the number of resources associated with a section, and those who were unsure at first understood after interacting with it. This feature is meant to have a tooltip hover state that would further clarify what it represents. 
 
-[summarize video snippet]
-[summarize video snippet]
+* P2 thought the number represented the number of resources for the section, and said they would have clicked on it out of curiosity. 
 
 **Although the majority of participants found the 'Expand All' link in Concept B's sidebar and understood what it would do, a few missed it at first**
 
 To increase discoverability, we could explore ways to adjust the location or visual weight of the link. 
-[summarize video snippet]
 
-[summarize video snippet]
-[summarize video snippet]
+* P1 had manually expanded each category before locating the 'Expand All' link. 
+
+* P5 missed the link at first, but saw it after scrolling back to the top of the sidebar
+
+* P2 found it, but said she wasn't sure she would have noticed it without the prompt. 
 
 **The majority of participants easily found the handlebar in Concept C and would want to use it**
 
 This feature could be incorporated into Concept B’s design. 
-[summarize video snippet]
-[summarize video snippet]
+
+* P5 said they often read documents in a split screen view, so they were familiar with the functionality and wanted to use it. 
 
 
-
-### Finding #2: 
+### Finding #2: When viewing and filtering resources on a dedicated resources page, people preferred having the search field and filters above the results 
 
 #### **SUMMARY**
+When viewing and filtering resources on a dedicated resources page, the majority of participants (P1, P2, P5) preferred Concept A’s design, with the search field and filters above the results. The page felt familiar to participants — a couple (P4, P5) mentioned it reminded them of online shopping — and the clear separation between the search field, filters, and resources helped instruct people in how to use the page.
 
 #### **RECOMMENDATIONS**
+Although we can confidently move forward with Concept A’s layout, a few revisions would improve the experience:
+
+* Enable participants to toggle between a list and grid view
+* Adjust the subpart filter to make it clear that it’s optional  
+    * The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it. See Finding #4 for more details. 
+* Downplay the prominence of the related section links
+    * Participants appreciated having easy access to a list of related regs for each resource, but the prominence of this information was distracting to P3. They wanted to focus on the core information for the resource first (title, date, resource type) then drill down a level, if needed. See the Finding #5 for more details.
 
 #### **SUPPORTING EVIDENCE**
+
+
 ___
 
 ## Secondary findings
@@ -173,23 +182,33 @@ ___
 
 ## Participant screen sizes
 
+#### **SUMMARY**
+Less content was visible on a couple participant’s screens due to low screen resolution and screen magnification   
+* P2’s screen resolution was low and the bottom of the filter list (when viewing Concepts B and C) was difficult to see without a lot of scrolling 
+* The content on P3’s screen appeared to be magnified, which reduced the amount of content in their viewport 
+
+#### **RECOMMENDATIONS**
+Test the revised designs on a variety of screen sizes, to ensure they’re easy to navigate regardless of screen size 
+
 ___
 
 ## Recap of recommendations
 
 **Reg content page**
 1. Move forward with Concept B’s reg content page 
-2. Explore ways to make the View Section Resources button easier to access and more closely connected to its reg section 
-3. Explore ways to include a numerical count representing the number of section or subpart resources
-4. Explore ways to adjust the location or visual weight of the sidebar’s ‘Expand all’ link to increase its discoverability
-5. Iterate on the sidebar’s View All Resources button label
+1. Explore ways to make the View Section Resources button easier to access and more closely connected to its reg section 
+1. Explore ways to include a numerical count representing the number of section or subpart resources
+1. Explore ways to adjust the location or visual weight of the sidebar’s ‘Expand all’ link to increase its discoverability
+1. Iterate on the sidebar’s View All Resources button label
     * Consider testing View All Resources button findability once new layout is finalized
-7. Consider incorporating Concept C’s handlebar UI to enable users to adjust the column width
+1. Consider incorporating Concept C’s handlebar UI to enable users to adjust the column width
 
 **Resources page**
 1. Move forward with Concept A’s resources page 
 1. If a person enters a citation into the keyword box (such as 433.112), display the items associated with that section
-1. Omit the “subpart” dropdown or make clear that it’s optional  
+1. Try alternative treatments for the “subpart” filter to ensure people know it’s optional — that you can skip it and go directly to selecting a section — or combine with section selection
+1. We can start without results sorting options, then add sort by date, then see if the other options seem helpful. Also ok to start without search/sorting on sidebars.
+1. Make sure results are visible and drop-down lists work even when people are using low-resolution small laptop screens
 1. Enable participants to toggle between a list and grid view
 1. Downplay the prominence of the related section links
     * Consider putting the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability

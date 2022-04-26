@@ -152,6 +152,7 @@ The layout and clear separation between the search field, filters, and resources
 * P2 immediately commented on the horizontal filters and said they were clear. Because the filters were at the top of the page, they were the first thing P2 saw and they described instantly knowing how to navigate the page. 
 
 **Enabling participants to toggle between a list and grid view would be useful**
+
 When we tested the list/grid toggle in Concept A’s resources drawer (on the reg content page), we learned that participant’s preference for viewing content in a list or grid was split. P1 and P4 preferred scanning from the top down in the list view, P2 and P5 preferred scanning from left to right in the grid view, and P3 said their preference depended on what they were researching.  
 
 Concept A’s resources page was designed with a list/grid toggle, but this feature was deprioritized for the testing prototype. Based on the drawer toggle’s feedback, we can conclude that this feature would be a welcome addition to the resources page.
@@ -258,25 +259,22 @@ Aspects of filtering that need further study (or at least further experimenting 
 * When (if at all) should the subpart filter just display resources tagged to the subpart itself? When should it should resources tagged to the subpart and to any section in the subpart?
 
 #### **SUPPORTING EVIDENCE**
-P1, P4, and P5 wanted to use search to navigate the resources page, including by typing in a citation number to find resources associated with that citation. For example, P5 said they would use search if they knew the citation number and would use the filters if they weren’t sure about the exact citation.
+P1, P4, and P5 wanted to use search to navigate the resources page, including by typing in a citation number to find resources associated with that citation. 
 
-* P1 
-* P4
-* P5
+* P1 said they would try typing the citation number into the search field because using the filters requires more work and more clicking to get results
+* P5 said they would use search if they knew the citation number and would use the filters if they weren’t sure about the exact citation
+* P4 also said they would use search because it's faster 
 
 In particular, P4 was interested in being able to type in “435.110 CIB” to filter without clicking.
 
-* P4
-
 P2 was interested in searching by keyword, but they weren’t sure whether putting in a search would replace the current set of filters or search within the current set.
 
-* P2
 
-The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it.
+The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one (P3) applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it.
 
-* P3
-* P4
-* P5
+* After P3 filtered the results, they wondered if they could have gotten the same results without designating a subpart
+* P4 opened the subpart filter, but didn't select a subpart because they thought the reg they were asked to find was within the same subpart as the reg the page was pre-filtered by 
+* P5 said the subpart filter threw them off because they don't usually filter by subpart. They liked that it was optional and thought some people might use it. 
 
 In Concepts A & B, which both had a noticeable 'Clear All' link, the majority of participants started by clearing the existing filters before applying new filters. This increased the success of getting what they wanted.
 

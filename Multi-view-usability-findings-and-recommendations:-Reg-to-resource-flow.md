@@ -115,13 +115,37 @@ Tasks 1–5 were the same across concepts and tasks 6 and 7 were unique to each 
     * Across concepts, the majority of participants understood that clicking on a ‘related section/relevant reg’ link would take them to the reg text 
 
 
-    
+### Specific to Concept A
 
 | **Tasks** | **Success** | **Partial** | **Error** |
-| --- | --- | --- | --- |
-| 1: Tk | - | - | - |
-| 2: Tk | - | - | - |
-| 3: Tk | - | - | - |
+| :-- | --- | --- | --- |
+| Task 6A: Understand drawer expand/collapse | 5/5 | - | - |
+| Task 7A: Understand drawer list/grid toggle | 5/5 | - | - |
+
+* **Task 6A**: All 5 participants were able to understand how to expand and collapse the resources drawer
+* **Task 7A**: All 5 participants were able to understand how to toggle between list and grid views in the resources drawer
+
+### Specific to Concept B
+
+| **Tasks** | **Success** | **Partial** | **Error** |
+| :-- | --- | --- | --- |
+| Task 6B: Expand sidebar categories | 4/5 | - | 1/5 |
+
+* **Task 6B**: The majority of participants were able to find the resource sidebar’s ‘Expand All’ link
+    * P1 and P5 initially scrolled past the link, but only P3 was unable to find the link 
+
+
+### Specific to Concept C
+
+| **Tasks** | **Success** | **Partial** | **Error** |
+| :-- | --- | --- | --- |
+| Task 6C: Understand numerical count on reg content page | 3/5 | 2/5 | - |
+| Task 7C: Use handlebar UI | 4/4 | - | - |
+
+* **Task 6C**: The majority of participants were able to interpret the numerical count on the reg content page
+    * P4 and P5 were initially unsure about what the number represented, but they understood after interacting with it 
+* **Task 7C**: All 4 participants who were asked, were able to easily find and use the handlebar UI
+    * P1 was not asked
 
 ___
 

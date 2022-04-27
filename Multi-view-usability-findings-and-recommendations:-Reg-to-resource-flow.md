@@ -276,16 +276,9 @@ The subpart filter was designed to be optional because we knew people wouldn’t
 * P4 opened the subpart filter, but didn't select a subpart because they thought the reg they were asked to find was within the same subpart as the reg the page was pre-filtered by 
 * P5 said the subpart filter threw them off because they don't usually filter by subpart. They liked that it was optional and thought some people might use it. 
 
-In Concepts A & B, which both had a noticeable 'Clear All' link, the majority of participants started by clearing the existing filters before applying new filters. This increased the success of getting what they wanted.
-
-* P1
-* P3
-* P5
+In Concepts A & B, which both had a noticeable 'Clear All' link, the majority of participants (P1, P3, P5) started by clearing the existing filters before applying new filters. This increased the success of getting what they wanted.
 
 People found the resource category filter helpful, and it seemed to be labeled in a way that made sense to them.
-
-* P1
-* P5
 
 We saw some additional ambiguity in how people interpreted “and” vs “or” in the filters.
 
@@ -293,23 +286,112 @@ In concept C, P1 expected the subpart filter to display “all resources for the
 
 When P4 was looking at a page with an existing part filter, they selected another part (without removing the first one) and was unsure if they should have removed 435 - didn't think it would have made a difference. When two parts were showing in the “chips”, P4 expected to see resources related to either part, not just the intersection of the two parts.
 
-* P1
-* P4
-
 People didn’t interact much with the sort options in concept C, but P2 and P3 asked for sorting by date, so that they could see the most recent items first.
 
-* P2
-* P3
 
 
-
-### Finding #5: 
+### Finding #5: The purpose and functionality of the Related Sections/Relevant Regulations UI is clear, and could be optimized
 
 #### **SUMMARY**
 
+**Testing note**
+
+We tested three prototypes with our participants. For the component discussed here, prototypes A and B (“Related Sections”) were identical, while prototype C (“Relevant Regulations”) had a different UI and different title.
+
+**Intended purpose**
+
+The purpose of the Related Sections/Relevant Regulations component is to reveal the connections between regs and resources. This feature is unique to eRegs and is something we want to emphasize with the multi-view layout, so we want to make sure that the connections are clear and easy to understand.
+
+We also have an underlying goal from a content governance angle. Because the linkages between reg and resource are all decided and implemented by humans, we want to surface the linkages so that we can increase the possibility of receiving feedback on our decisions.
+
+**Intended functionality**
+
+The functionality of the Related Sections/Relevant Regulations component is the same across prototypes A/B and C. This UI should enable people to jump directly from search results to sections within the regulation text pages. When people click on the listed section links (e.g. § 441.540), they are taken to the specific section within the subpart view, since this prototype version of eRegs does not currently have a section view.
+
+**Findings: Understanding the purpose of the component**
+
+We asked people about the purpose of the Related Sections/Relevant Regulations components, with the goal of determining whether they could identify what the information was communicating. We found that in both prototype implementations, the majority of participants correctly assumed that this component listed sections that were related to the resource. 
+
+Deeper dive: Regulation/resource associations
+
+The way we think of regulation/resource associations is “relevant to” or “related to”, but not necessarily directly mentioned in the resource text. Sometimes resources directly mention a section whose relevance is insignificant, and sometimes resources don’t directly mention a section but are clearly, obviously related to that section. People had a number of assumptions about the implied relationship between resource and section, and they were mostly incorrect. Assumptions included:
+
+* This resource impacts all these related sections
+* This shows any regs associated with the resource
+* These sections are mentioned in the resource
+* These regs are mentioned explicitly in the resource 
+
+Prototype C includes help text saying “This resource is linked to the following sections:” but it did not have any positive impact on user comprehension.
+
+It is tough to figure out how to draw the line between “related enough to include” and “not related enough to warrant including.” Our team wrote an entire [whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) about how we go about making these calls. Still, the relationship is not clear to our participants, so this is an area of further attention and study for us. 
+
+**Findings: Clicking on section labels**
+
+We also asked people what they thought would happen if they clicked on a section label (e.g. § 441.540). In prototype A/B, all participants correctly assumed that clicking on a section label would open that reg section within eRegs. In prototype C, the majority of participants correctly made the same assumption, but the interaction design caused some participants to question how the sections would appear. It’s important to note that we asked participants this question while they were in the “View All Resources” splitscreen layout of prototype C, so their confusion could be resulting from the screen layout, rather than the component in isolation.
+
+In prototype C, the Relevant Regulations component also appeared in the right panel within the standard view (i.e. before entering the “View All Resources” splitscreen layout). We did not receive any feedback on the component in this context. Since people didn’t seem to notice or use it, we are inferring that we don’t need the component in the right sidebar on prototype A/B.
+
+**Findings: UI feedback**
+
+We observed issues with a participant (P3) feeling distracted by the Related Section UI in prototype A/B. They noted that they wanted to focus on the core information for the resources first, and the related section information is a secondary need. We did not observe any similar issues with prototype C, in which the relevant regulations are hidden behind a dropdown. This indicates that the hidden UI in prototype C may be more favorable from an information overload standpoint. We were not able to directly test the A/B UI with a dropdown versus without, so this interaction needs more study in order to determine the optimal UI.
+
+In terms of title for the component (“related sections” versus “relevant regulations”), we did not identify any strong reactions either way. We have a resource category for “related statutes” and we’ll be using “part/subpart/section” once the view switching component is implemented, so “related sections” is more consistent with other copy on the site. 
+
+We also want to improve the following UI elements:
+
+* Add a hover state in for the section links that displays the section name
+* Add link formatting
+* Add UI for when we need to display a related subpart (we can tag resources as related to subparts as a whole)
+
+
 #### **RECOMMENDATIONS**
 
+* Adopt the UI of prototype A/B on the resources page
+* Put the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability
+* Investigate further UI iterations that could clarify the relationship between reg and resource as “related to” but not necessarily “explicitly mentioned in”
+* Move forward with “related sections” title
+* Design and implement the additional UI elements as listed above
+
 #### **SUPPORTING EVIDENCE**
+
+**Related Sections (A/B): Understanding the purpose of the component**
+
+When asked what the Related Sections is communicating in prototypes A/B, the majority of participants identified that the UI indicates all regs/sections related to the resource. They did not all understand the nuance between “related to” vs “mentioned in,” however, as seen below.
+
+* P1
+* P5
+
+One participant (P3) found the UI to be unnecessarily complex - they felt that it presented too much information.
+
+* P3
+
+**Related Sections (A/B): Clicking on section labels**
+
+When asked what they thought would happen after clicking on a section label (e.g. § 441.540), all participants correctly assumed that the section would open. 
+
+* P1
+
+One participant (P2) presented several options for what might happen; one of their guesses was correct, however, so the overall success rate is still strong.
+
+* P2
+
+**Relevant Regulations (C): Understanding the purpose of the component**
+
+When asked what the Related Sections is communicating in prototype C, the majority of participants identified that the UI indicates all regs/sections related to the resource. Again, however, the participants did not identify the nuance of “related to” versus “explicitly mentioned in.”
+
+* P5
+* P4
+
+**Relevant Regulations (C): Clicking on section labels**
+
+When asked what they thought would happen after clicking on a section label (e.g. § 441.540), the majority of participants correctly assumed that the section would open.
+
+* P1
+
+While the basic functionality was clear, the details of the interaction design caused some participants to question how the sections would appear. One participant (P4) guessed that the reg would open in a new tab, while another (P5) wondered whether they would be taken back to the previous screen, and whether the filters would stay applied or not.
+
+* P4
+* P5
 
 ___
 

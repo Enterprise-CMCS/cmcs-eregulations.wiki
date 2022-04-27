@@ -75,19 +75,53 @@ ___
 # Task metrics overview
 Tasks 1–5 were the same across concepts and tasks 6 and 7 were unique to each concept. 
 
+### All concepts
+
+| **Task 1: Find subreg guidance doc** | **Success** | **Partial** | **Error** |
+| :-- | --- | --- | --- |
+| Concept A | 5/5 | - | - |
+| Concept B | 5/5 | - | - |
+| Concept C | 5/5 | - | - |
+| **Task 2: Understand relationship between reg & resources** | **Success** | **Partial** | **Error** |
+| Concept A | 5/5 | - | - |
+| Concept B | 3/3 | - | - |
+| Concept C | 2/3 | - | 1/3 |
+| **Task 3: Understand why resources page was pre-filtered** | **Success** | **Partial** | **Error** |
+| Concept A | 4/5 | 1/5 | - |
+| Concept B | 5/5 | - | - |
+| Concept C | 2/4 | 2/4 | - |
+| **Task 4: Apply filters** | **Success** | **Partial** | **Error** |
+| Concept A | 5/5 | - | - |
+| Concept B | 5/5 | - | - |
+| Concept C | 4/5 | 1/5 | - |
+| **Task 5: Understand ‘related section/relevant regulation’ links** | **Success** | **Partial** | **Error** |
+| Concept A | 3/5 | 2/5 | - |
+| Concept B (_didn't ask, identical to Concept A_) | - | - | - |
+| Concept C | 2/5 | 3/5 | - |
+
+* **Task 1**: All 5 participants were able to find subregulatory guidance
+* **Task 2**: The majority of participants were able to understand the relationship between the reg and resources 
+    * Across concepts, most participants easily understood they were viewing resources for a specific reg section and were able to name the section
+    * When viewing Concept C, P2 thought the sidebar resources were for the whole part
+* **Task 3**: The majority of participants were able to understand why the resources page was pre-filtered 
+    * Across concepts, most participants easily understood the page was pre-filtered because they navigated to the page from a reg section
+    * When viewing Concept A, P1 was unsure how results on the resources page differed from the resources on the reg content page, but they understood after interacting with the page 
+    * When viewing Concept C, P3 and P5 were unsure if the results were for a specific reg section or the whole part 
+* **Task 4**: All 5 participants were able to successfully apply filters 
+    * Across concepts, 3 participants (P1, P4, P5) wanted to use search to filter because searching for a keyword or phrase is faster than applying filters
+* **Task 5**: The majority of participants were able to understand the ‘related section/relevant reg’ links 
+    * When viewing Concept A (identical to Concept B), the majority of participants assumed the resource impacted the related sections 
+    * When viewing Concept C, the majority of participants assumed the resource mentioned the relevant regs
+    * Across concepts, the majority of participants understood that clicking on a ‘related section/relevant reg’ link would take them to the reg text 
+
+
+    
+
 | **Tasks** | **Success** | **Partial** | **Error** |
 | --- | --- | --- | --- |
 | 1: Tk | - | - | - |
 | 2: Tk | - | - | - |
 | 3: Tk | - | - | - |
-| 4: Tk | - | - | - |
-| 5: Tk | - | - | - |
-
-
-**Task 1**: All 5 participants were able to
-
--   4/5 participants
-    
 
 ___
 

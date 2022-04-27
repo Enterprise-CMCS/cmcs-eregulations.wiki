@@ -358,40 +358,37 @@ We also want to improve the following UI elements:
 
 When asked what the Related Sections is communicating in prototypes A/B, the majority of participants identified that the UI indicates all regs/sections related to the resource. They did not all understand the nuance between “related to” vs “mentioned in,” however, as seen below.
 
-* P1
-* P5
+* P1 assumed each resource would affect all of the related sections
+* P5 thought each resource mentioned all of the related parts and sections
 
 One participant (P3) found the UI to be unnecessarily complex - they felt that it presented too much information.
 
-* P3
+* P3 said they wanted to focus on the core information for each resource first (date, title, resource type) before drilling down to the related sections
 
 **Related Sections (A/B): Clicking on section labels**
 
 When asked what they thought would happen after clicking on a section label (e.g. § 441.540), all participants correctly assumed that the section would open. 
 
-* P1
-
 One participant (P2) presented several options for what might happen; one of their guesses was correct, however, so the overall success rate is still strong.
 
-* P2
+* P2 thought the link might:
+    1. Pull out excerpts 
+    1. Send them to the regulation section 
+    1. Tell them how many times the regulation section was cited   
+
 
 **Relevant Regulations (C): Understanding the purpose of the component**
 
 When asked what the Related Sections is communicating in prototype C, the majority of participants identified that the UI indicates all regs/sections related to the resource. Again, however, the participants did not identify the nuance of “related to” versus “explicitly mentioned in.”
 
-* P5
-* P4
+* P5 assumed the relevant regs were mentioned directly and explicitly in each resource 
+* P4 assumed the relevant regs were mentioned within each resource 
 
 **Relevant Regulations (C): Clicking on section labels**
 
 When asked what they thought would happen after clicking on a section label (e.g. § 441.540), the majority of participants correctly assumed that the section would open.
 
-* P1
-
 While the basic functionality was clear, the details of the interaction design caused some participants to question how the sections would appear. One participant (P4) guessed that the reg would open in a new tab, while another (P5) wondered whether they would be taken back to the previous screen, and whether the filters would stay applied or not.
-
-* P4
-* P5
 
 ___
 

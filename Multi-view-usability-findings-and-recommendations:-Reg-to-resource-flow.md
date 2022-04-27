@@ -14,6 +14,42 @@ Our product manager will take the recommendations/key points and identify which 
 Informed by prior research studies, the eRegulations team has been designing and prototyping improvements to the (CMCS-internal-for-now) eRegulations website. We’ve created three design concepts and want to learn what works and what doesn’t work well for intended users and why, so we can decide which concepts to revise and move forward with.
 
 -  [Research purpose, goals, methodology (CMCS Dovetail account required 🔒)](https://dovetailapp.com/projects/6r3WaD7NUGgeMh3LNM3zde/readme)
+
+## Design concepts
+
+### Concept A ([view prototype](https://d2lqyeb11n476o.cloudfront.net/42/441/drawer)) 
+
+**Reg content page**
+
+<img src="https://user-images.githubusercontent.com/6118778/165536825-04bf7123-ed19-456a-b000-fb167d9fd217.png" width="700">
+
+**Resources page**
+
+<img src="https://user-images.githubusercontent.com/6118778/165538042-450cff11-2f1c-4db3-b2b5-7c8b837cfd59.png" width="700">
+
+
+### Concept B ([view prototype](https://d2lqyeb11n476o.cloudfront.net/42/441/sidebar)) 
+
+**Reg content page**
+
+<img src="https://user-images.githubusercontent.com/6118778/165538676-733a5ebb-7c37-4947-8ce8-c4466c11b643.png" width="700">
+
+
+**Resources page**
+
+<img src="https://user-images.githubusercontent.com/6118778/165538577-ababc2c1-e608-461e-9e15-bc90fd9773ff.png" width="700">
+
+### Concept C ([view prototype](https://d2lqyeb11n476o.cloudfront.net/PD/42/441)) 
+
+**Reg content page**
+
+<img src="https://user-images.githubusercontent.com/6118778/165538873-0eb2bdf1-dd72-4f85-bc8e-c14309fbbda1.png" width="700">
+
+
+**Resources page**
+
+<img src="https://user-images.githubusercontent.com/6118778/165538957-fafb021e-6d23-4523-8fa9-1da47f0face2.png" width="700">
+
     
 ## Key Takeaways
 

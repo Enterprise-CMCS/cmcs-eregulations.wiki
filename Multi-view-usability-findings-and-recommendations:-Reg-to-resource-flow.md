@@ -3,9 +3,9 @@
 - Report exported from [Dovetail (CMCS Dovetail account required 🔒)](https://dovetailapp.com/stories/eRegulations-multi-view-usability-findings-flow-1-reg-to-resource-2o0xOl4IJHt6evugEeQMqz) 
 - Note: video snippets not included in this version for privacy reasons
 
-**Next Steps**
+**Next steps**
 
-Our product manager will take the recommendations/key points and identify which stories are already addressing this, and what stories are missing.
+Our product manager is using the recommendations to create stories and plan sprints for implementing the tested features.
 
 ---
 
@@ -51,9 +51,9 @@ Informed by prior research studies, the eRegulations team has been designing and
 <img src="https://user-images.githubusercontent.com/6118778/165538957-fafb021e-6d23-4523-8fa9-1da47f0face2.png" width="700">
 
     
-## Key Takeaways
+## Key takeaways
 
-What worked well
+### What worked well
 * Figuring out how to find subregulatory guidance
 * Offering supplemental resources at the section level (as opposed to only at the subpart level)
 * Understanding the connection between the reg text and supplemental resources
@@ -61,7 +61,7 @@ What worked well
 * Filtering the resources page
 * Toggling between list and grid views
     
-Where people struggled
+### Where people struggled
 * The ‘View Section Resources’ button could be easier to access and more closely connected to its reg section
 * The sidebar’s ‘View All Resources’ button was confusing 
 * The subpart filter could be adjusted to make it more obvious that it’s optional 
@@ -73,7 +73,7 @@ Where people struggled
 ___
 
 # Task metrics overview
-Tasks 1–5 were the same across concepts and tasks 6 and 7 were unique to each concept. 
+Tasks 1–5 were the same across concepts, and tasks 6 and 7 were unique to each concept. 
 
 ### All concepts
 

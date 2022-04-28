@@ -149,11 +149,14 @@ Tasks 1–5 were the same across concepts and tasks 6 and 7 were unique to each 
 
 ___
 
-## Primary findings
 
-### Finding #1: When viewing regulations and related resources, people preferred requesting resources that then appeared on the right
+## Finding #1: When viewing regulations and related resources, people preferred requesting resources that then appeared on the right
+ 
+<img src="https://user-images.githubusercontent.com/6118778/165538676-733a5ebb-7c37-4947-8ce8-c4466c11b643.png" width="700"> 
+
 
 #### **SUMMARY**
+
 When viewing resources alongside reg text, the majority of participants preferred Concept B’s design, which presented the reg on the left and the resources on the right, and only displayed the resources they requested for a specific reg section.
 
 The ability to see both the reg text and resources list simultaneously, combined with reiterating the reg section number in the sidebar heading (e.g., § 435.110 Resources), made the relationship between the two more concrete. All participants understood they were viewing resources for a specific reg section and were able to name the section.
@@ -221,8 +224,11 @@ This feature could be incorporated into Concept B’s design.
 
 * P5 said they often read documents in a split screen view, so they were familiar with the functionality and wanted to use it. 
 
+___
 
-### Finding #2: When viewing and filtering resources on a dedicated resources page, people preferred having the search field and filters above the results 
+## Finding #2: When viewing and filtering resources on a dedicated resources page, people preferred having the search field and filters above the results 
+
+<img src="https://user-images.githubusercontent.com/6118778/165538042-450cff11-2f1c-4db3-b2b5-7c8b837cfd59.png" width="700">
 
 #### **SUMMARY**
 When viewing and filtering resources on a dedicated resources page, the majority of participants (P1, P2, P5) preferred Concept A’s design, with the search field and filters above the results. The page felt familiar to participants — a couple (P4, P5) mentioned it reminded them of online shopping — and the clear separation between the search field, filters, and resources helped instruct people in how to use the page.
@@ -258,9 +264,11 @@ Concept A’s resources page was designed with a list/grid toggle, but this feat
 
 ___
 
-## Secondary findings
 
-### Finding #3: View All Resources button is confusing, but once people see the pre-filtered resources page they understand its purpose and filtering
+## Finding #3: View All Resources button is confusing, but once people see the pre-filtered resources page they understand its purpose and filtering
+
+<img src="https://user-images.githubusercontent.com/6118778/165839580-c7c1fad3-1fec-4284-a895-f6a65972e035.png" width="700">
+
 
 #### **SUMMARY**
 **Intended purpose of the View All Resources button and pre-filtered Resources page**
@@ -312,8 +320,12 @@ When asked why certain filters had been applied to the page, nearly all users co
 * P2 said the page was showing results based on where she navigated from
 * P4 and P5 said the page was pre-filtered by the reg they reviewed on the prior page and it carried over
 
+___
 
-### Finding #4: Filtering the resources page worked, and people want search-to-filter too
+## Finding #4: Filtering the resources page worked, and people want search-to-filter too
+
+<img src="https://user-images.githubusercontent.com/6118778/165839875-d463293f-9370-4d19-a279-5894c97b5944.png" width="700">
+
 
 #### **BACKGROUND**
 We presented three resource page concepts with filtering options intended to help policy researchers narrow in on supplemental content items:
@@ -382,9 +394,13 @@ When P4 was looking at a page with an existing part filter, they selected anothe
 
 People didn’t interact much with the sort options in concept C, but P2 and P3 asked for sorting by date, so that they could see the most recent items first.
 
+___
+
+## Finding #5: The purpose and functionality of the Related Sections/Relevant Regulations UI is clear, and could be optimized
+
+<img src="https://user-images.githubusercontent.com/6118778/165840861-f7a03c1c-7d65-4406-8d24-485682ce049f.png" width="700">
 
 
-### Finding #5: The purpose and functionality of the Related Sections/Relevant Regulations UI is clear, and could be optimized
 
 #### **SUMMARY**
 

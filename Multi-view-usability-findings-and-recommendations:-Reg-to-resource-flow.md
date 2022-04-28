@@ -155,7 +155,7 @@ ___
 <img src="https://user-images.githubusercontent.com/6118778/165538676-733a5ebb-7c37-4947-8ce8-c4466c11b643.png" width="700"> 
 
 
-#### **SUMMARY**
+### **SUMMARY**
 
 When viewing resources alongside reg text, the majority of participants preferred Concept B’s design, which presented the reg on the left and the resources on the right, and only displayed the resources they requested for a specific reg section.
 
@@ -163,7 +163,7 @@ The ability to see both the reg text and resources list simultaneously, combined
 
 Across concepts, participants were able to successfully find subregulatory guidance for a specific reg section, but the experience was more intuitive and efficient in Concept B. Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right. 
 
-#### **RECOMMENDATIONS**
+### **RECOMMENDATIONS**
 Although we can confidently move forward with Concept B, a few revisions would improve the experience: 
 
 * A couple participants (P2, P3) struggled to locate the correct ‘View Section Resources’ button, so it needs to be easier to access and more closely connected to its associated reg
@@ -172,7 +172,7 @@ Although we can confidently move forward with Concept B, a few revisions would i
 * The majority of participants (P1, P2, P4, P5) found the 'Expand All' link in Concept B's sidebar and understood what it would do, but a couple missed it at first (P1, P5). Only one participant (P3) was unable to find the link.
 * The majority of participants (P2, P3, P4, P5) easily found the handlebar in Concept C and wanted to use it, so incorporating this into the revised design would be a welcome change
 
-#### **SUPPORTING EVIDENCE**
+### **SUPPORTING EVIDENCE**
 **The ability to see the reg text and resources list in a two-column, left-to-right layout, made the relationship between the two more concrete**
 
 Including the section number in the sidebar heading (e.g., § 435.110 Resources) helped reinforce the connection. When viewing Concepts A and B, which both reiterated the section number in the heading, all participants understood they were viewing resources for a specific reg section and were able to name the section.
@@ -230,10 +230,10 @@ ___
 
 <img src="https://user-images.githubusercontent.com/6118778/165538042-450cff11-2f1c-4db3-b2b5-7c8b837cfd59.png" width="700">
 
-#### **SUMMARY**
+### **SUMMARY**
 When viewing and filtering resources on a dedicated resources page, the majority of participants (P1, P2, P5) preferred Concept A’s design, with the search field and filters above the results. The page felt familiar to participants — a couple (P4, P5) mentioned it reminded them of online shopping — and the clear separation between the search field, filters, and resources helped instruct people in how to use the page.
 
-#### **RECOMMENDATIONS**
+### **RECOMMENDATIONS**
 Although we can confidently move forward with Concept A’s layout, a few revisions would improve the experience:
 
 * Enable participants to toggle between a list and grid view
@@ -242,7 +242,7 @@ Although we can confidently move forward with Concept A’s layout, a few revisi
 * Downplay the prominence of the related section links
     * Participants appreciated having easy access to a list of related regs for each resource, but the prominence of this information was distracting to P3. They wanted to focus on the core information for the resource first (title, date, resource type) then drill down a level, if needed. See the Finding #5 for more details.
 
-#### **SUPPORTING EVIDENCE**
+### **SUPPORTING EVIDENCE**
 **Concept A’s top-down content hierarchy helped participants navigate the steps of filtering and getting results**
 
 The layout and clear separation between the search field, filters, and resources helped instruct people in how to use the page. 
@@ -270,7 +270,7 @@ ___
 <img src="https://user-images.githubusercontent.com/6118778/165839580-c7c1fad3-1fec-4284-a895-f6a65972e035.png" width="700">
 
 
-#### **SUMMARY**
+### **SUMMARY**
 **Intended purpose of the View All Resources button and pre-filtered Resources page**
 
 In each prototype, the View All Resources button appears at the bottom of the related resources component (drawer, sidebar, etc.) that displays all resources for the specified section.  The View All Resources button takes the user to the pre-filtered Resources page, which displays all resources for all sections. When users arrive on this page, the list of resources is already filtered down to match the section they were looking under previously. So, the Resources page contains all resources, but the initial view is still filtered down.
@@ -293,11 +293,11 @@ We did not explore button findability in this round of testing, but one particip
 
 We asked people whether the pre-filtered resources page matched their expectations, and whether they understood why certain filters were applied to the page when they landed on it. People largely felt that the page matched their expectations, and nearly every participant correctly identified that the filters were applied because of the previous section they’d navigated from. The confusion all came from prototype C, which was incorrectly implemented (the filters only applied by part, not by section). These insights are invalidated by the prototype error.
 
-#### **RECOMMENDATIONS**
+### **RECOMMENDATIONS**
 * Test iterations on the View All Resources button label
 * Consider testing View All Resources button findability once new layout is finalized
 
-#### **SUPPORTING EVIDENCE**
+### **SUPPORTING EVIDENCE**
 **View All Resources button**
 
 When asked what they thought the View All Resources button would do, people gave a range of responses that differed from the button’s intended purpose.
@@ -327,7 +327,7 @@ ___
 <img src="https://user-images.githubusercontent.com/6118778/165839875-d463293f-9370-4d19-a279-5894c97b5944.png" width="700">
 
 
-#### **BACKGROUND**
+### **BACKGROUND**
 We presented three resource page concepts with filtering options intended to help policy researchers narrow in on supplemental content items:
 
 * Keyword search box (not functional in this test)
@@ -339,7 +339,7 @@ Participants arrived on a resources page pre-filtered to show items relevant to 
 
 We wanted to find out: which interface elements helped participants interpret and use these filters, what they thought of the filters overall, and whether we were missing anything important for helping people find relevant resources.
 
-#### **SUMMARY**
+### **SUMMARY**
 In general, the set of available filtering options made sense to people, and they didn’t have ideas for other types of filters they’d like to see for supplemental content.
 
 Several participants wanted to use search as their first method of filtering, because they expected typing into the search box would be faster than clicking through the filters to apply them. People expected that searching for a citation would show resource items associated with that section.
@@ -352,7 +352,7 @@ Most of the people who tried the results sorting options in concept C were looki
 
 We didn’t get much feedback on the search and filtering options displayed on the regulation page sidebars.
 
-#### **RECOMMENDATIONS**
+### **RECOMMENDATIONS**
 * If a person enters a citation into the keyword box (such as 433.112), display the items associated with that section
 * Try alternative treatments for the “subpart” filter to ensure people know it’s optional - that you can skip it and go directly to selecting a section - or combine with section selection
 * Keep the prominent “clear all” button
@@ -364,7 +364,7 @@ Aspects of filtering that need further study (or at least further experimenting 
 * If a person has entered filters and then enters a search keyword, does it search within the current filters, or does the keyword wipe the filters?
 * When (if at all) should the subpart filter just display resources tagged to the subpart itself? When should it should resources tagged to the subpart and to any section in the subpart?
 
-#### **SUPPORTING EVIDENCE**
+### **SUPPORTING EVIDENCE**
 P1, P4, and P5 wanted to use search to navigate the resources page, including by typing in a citation number to find resources associated with that citation. 
 
 * P1 said they would try typing the citation number into the search field because using the filters requires more work and more clicking to get results
@@ -402,7 +402,7 @@ ___
 
 
 
-#### **SUMMARY**
+### **SUMMARY**
 
 **Testing note**
 
@@ -454,7 +454,7 @@ We also want to improve the following UI elements:
 * Add UI for when we need to display a related subpart (we can tag resources as related to subparts as a whole)
 
 
-#### **RECOMMENDATIONS**
+### **RECOMMENDATIONS**
 
 * Adopt the UI of prototype A/B on the resources page
 * Put the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability
@@ -462,7 +462,7 @@ We also want to improve the following UI elements:
 * Move forward with “related sections” title
 * Design and implement the additional UI elements as listed above
 
-#### **SUPPORTING EVIDENCE**
+### **SUPPORTING EVIDENCE**
 
 **Related Sections (A/B): Understanding the purpose of the component**
 
@@ -504,12 +504,12 @@ ___
 
 ## Participant screen sizes
 
-#### **SUMMARY**
+### **SUMMARY**
 Less content was visible on a couple participant’s screens due to low screen resolution and screen magnification   
 * P2’s screen resolution was low and the bottom of the filter list (when viewing Concepts B and C) was difficult to see without a lot of scrolling 
 * The content on P3’s screen appeared to be magnified, which reduced the amount of content in their viewport 
 
-#### **RECOMMENDATIONS**
+### **RECOMMENDATIONS**
 Test the revised designs on a variety of screen sizes, to ensure they’re easy to navigate regardless of screen size 
 
 ___

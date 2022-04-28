@@ -422,7 +422,7 @@ The functionality of the Related Sections/Relevant Regulations component is the 
 
 We asked people about the purpose of the Related Sections/Relevant Regulations components, with the goal of determining whether they could identify what the information was communicating. We found that in both prototype implementations, the majority of participants correctly assumed that this component listed sections that were related to the resource. 
 
-Deeper dive: Regulation/resource associations
+_Deeper dive: Regulation/resource associations_
 
 The way we think of regulation/resource associations is “relevant to” or “related to”, but not necessarily directly mentioned in the resource text. Sometimes resources directly mention a section whose relevance is insignificant, and sometimes resources don’t directly mention a section but are clearly, obviously related to that section. People had a number of assumptions about the implied relationship between resource and section, and they were mostly incorrect. Assumptions included:
 
@@ -433,7 +433,7 @@ The way we think of regulation/resource associations is “relevant to” or “
 
 Prototype C includes help text saying “This resource is linked to the following sections:” but it did not have any positive impact on user comprehension.
 
-It is tough to figure out how to draw the line between “related enough to include” and “not related enough to warrant including.” Our team wrote an entire [whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) about how we go about making these calls. Still, the relationship is not clear to our participants, so this is an area of further attention and study for us. 
+It is tough to figure out how to draw the line between “related enough to include” and “not related enough to warrant including.” Our team wrote an entire [whitepaper (team Google Drive access required 🔒)](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) about how we go about making these calls. Still, the relationship is not clear to our participants, so this is an area of further attention and study for us. 
 
 **Findings: Clicking on section labels**
 

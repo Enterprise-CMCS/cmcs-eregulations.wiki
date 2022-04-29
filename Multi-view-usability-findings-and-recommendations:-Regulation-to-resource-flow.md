@@ -1,5 +1,5 @@
 **About these findings**
-- Date presented to the eRegs team: 2022-04-21
+- Date presented to the eRegulations team: 2022-04-21
 - Report exported from [Dovetail (CMCS Dovetail account required 🔒)](https://dovetailapp.com/stories/eRegulations-multi-view-usability-findings-flow-1-reg-to-resource-2o0xOl4IJHt6evugEeQMqz) 
 - Note: video snippets not included in this version for privacy reasons
 
@@ -19,7 +19,7 @@ Informed by prior research studies, the eRegulations team has been designing and
 
 ### Concept A ([view prototype](https://d2lqyeb11n476o.cloudfront.net/42/441/drawer)) 
 
-**Reg content page**
+**Regulation content page**
 
 <img src="https://user-images.githubusercontent.com/6118778/165536825-04bf7123-ed19-456a-b000-fb167d9fd217.png" width="700">
 
@@ -30,7 +30,7 @@ Informed by prior research studies, the eRegulations team has been designing and
 
 ### Concept B ([view prototype](https://d2lqyeb11n476o.cloudfront.net/42/441/sidebar)) 
 
-**Reg content page**
+**Regulation content page**
 
 <img src="https://user-images.githubusercontent.com/6118778/165538676-733a5ebb-7c37-4947-8ce8-c4466c11b643.png" width="700">
 
@@ -41,7 +41,7 @@ Informed by prior research studies, the eRegulations team has been designing and
 
 ### Concept C ([view prototype](https://d2lqyeb11n476o.cloudfront.net/PD/42/441)) 
 
-**Reg content page**
+**Regulation content page**
 
 <img src="https://user-images.githubusercontent.com/6118778/165538873-0eb2bdf1-dd72-4f85-bc8e-c14309fbbda1.png" width="700">
 
@@ -56,13 +56,13 @@ Informed by prior research studies, the eRegulations team has been designing and
 ### What worked well
 * Figuring out how to find subregulatory guidance
 * Offering supplemental resources at the section level (as opposed to only at the subpart level)
-* Understanding the connection between the reg text and supplemental resources
-* Understanding the connection between the reg content page and the pre-filtered resources page 
+* Understanding the connection between the regulation text and supplemental resources
+* Understanding the connection between the regulation content page and the pre-filtered resources page 
 * Filtering the resources page
 * Toggling between list and grid views
     
 ### Where people struggled
-* The ‘View Section Resources’ button could be easier to access and more closely connected to its reg section
+* The ‘View Section Resources’ button could be easier to access and more closely connected to its regulation section
 * The sidebar’s ‘View All Resources’ button was confusing 
 * The subpart filter could be adjusted to make it more obvious that it’s optional 
 * The ‘related section’ links were too prominent for some, resulting in information overload 
@@ -77,12 +77,12 @@ Tasks 1–5 were the same across concepts, and tasks 6 and 7 were unique to each
 
 ### All concepts
 
-| **Task 1: Find subreg guidance doc** | **Success** | **Partial** | **Error** |
+| **Task 1: Find subregulatory guidance doc** | **Success** | **Partial** | **Error** |
 | :-- | --- | --- | --- |
 | Concept A | 5/5 | - | - |
 | Concept B | 5/5 | - | - |
 | Concept C | 5/5 | - | - |
-| **Task 2: Understand relationship between reg & resources** | **Success** | **Partial** | **Error** |
+| **Task 2: Understand relationship between regulation & resources** | **Success** | **Partial** | **Error** |
 | Concept A | 5/5 | - | - |
 | Concept B | 3/3 | - | - |
 | Concept C | 2/3 | - | 1/3 |
@@ -100,19 +100,19 @@ Tasks 1–5 were the same across concepts, and tasks 6 and 7 were unique to each
 | Concept C | 2/5 | 3/5 | - |
 
 * **Task 1**: All 5 participants were able to find subregulatory guidance
-* **Task 2**: The majority of participants were able to understand the relationship between the reg and resources 
-    * Across concepts, most participants easily understood they were viewing resources for a specific reg section and were able to name the section
+* **Task 2**: The majority of participants were able to understand the relationship between the regulation and resources 
+    * Across concepts, most participants easily understood they were viewing resources for a specific regulation section and were able to name the section
     * When viewing Concept C, P2 thought the sidebar resources were for the whole part
 * **Task 3**: The majority of participants were able to understand why the resources page was pre-filtered 
-    * Across concepts, most participants easily understood the page was pre-filtered because they navigated to the page from a reg section
-    * When viewing Concept A, P1 was unsure how results on the resources page differed from the resources on the reg content page, but they understood after interacting with the page 
-    * When viewing Concept C, P3 and P5 were unsure if the results were for a specific reg section or the whole part 
+    * Across concepts, most participants easily understood the page was pre-filtered because they navigated to the page from a regulation section
+    * When viewing Concept A, P1 was unsure how results on the resources page differed from the resources on the regulation content page, but they understood after interacting with the page 
+    * When viewing Concept C, P3 and P5 were unsure if the results were for a specific regulation section or the whole part 
 * **Task 4**: All 5 participants were able to successfully apply filters 
     * Across concepts, 3 participants (P1, P4, P5) wanted to use search to filter because searching for a keyword or phrase is faster than applying filters
-* **Task 5**: The majority of participants were able to understand the ‘related section/relevant reg’ links 
+* **Task 5**: The majority of participants were able to understand the ‘related section/relevant regulations’ links 
     * When viewing Concept A (identical to Concept B), the majority of participants assumed the resource impacted the related sections 
-    * When viewing Concept C, the majority of participants assumed the resource mentioned the relevant regs
-    * Across concepts, the majority of participants understood that clicking on a ‘related section/relevant reg’ link would take them to the reg text 
+    * When viewing Concept C, the majority of participants assumed the resource mentioned the relevant regulations
+    * Across concepts, the majority of participants understood that clicking on a ‘related section/relevant regulations’ link would take them to the regulation text 
 
 
 ### Specific to Concept A
@@ -139,10 +139,10 @@ Tasks 1–5 were the same across concepts, and tasks 6 and 7 were unique to each
 
 | **Tasks** | **Success** | **Partial** | **Error** |
 | :-- | --- | --- | --- |
-| Task 6C: Understand numerical count on reg content page | 3/5 | 2/5 | - |
+| Task 6C: Understand numerical count on regulation content page | 3/5 | 2/5 | - |
 | Task 7C: Use handlebar UI | 4/4 | - | - |
 
-* **Task 6C**: The majority of participants were able to interpret the numerical count on the reg content page
+* **Task 6C**: The majority of participants were able to interpret the numerical count on the regulation content page
     * P4 and P5 were initially unsure about what the number represented, but they understood after interacting with it 
 * **Task 7C**: All 4 participants who were asked, were able to easily find and use the handlebar UI
     * P1 was not asked
@@ -157,42 +157,42 @@ ___
 
 ### **SUMMARY**
 
-When viewing resources alongside reg text, the majority of participants preferred Concept B’s design, which presented the reg on the left and the resources on the right, and only displayed the resources they requested for a specific reg section.
+When viewing resources alongside regulation text, the majority of participants preferred Concept B’s design, which presented the regulation on the left and the resources on the right, and only displayed the resources they requested for a specific regulation section.
 
-The ability to see both the reg text and resources list simultaneously, combined with reiterating the reg section number in the sidebar heading (e.g., § 435.110 Resources), made the relationship between the two more concrete. All participants understood they were viewing resources for a specific reg section and were able to name the section.
+The ability to see both the regulation text and resources list simultaneously, combined with reiterating the regulation section number in the sidebar heading (e.g., § 435.110 Resources), made the relationship between the two more concrete. All participants understood they were viewing resources for a specific regulation section and were able to name the section.
 
-Across concepts, participants were able to successfully find subregulatory guidance for a specific reg section, but the experience was more intuitive and efficient in Concept B. Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right. 
+Across concepts, participants were able to successfully find subregulatory guidance for a specific regulation section, but the experience was more intuitive and efficient in Concept B. Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific regulation section, prepared them to expect to see the resources on the right. 
 
 ### **RECOMMENDATIONS**
 Although we can confidently move forward with Concept B, a few revisions would improve the experience: 
 
-* A couple participants (P2, P3) struggled to locate the correct ‘View Section Resources’ button, so it needs to be easier to access and more closely connected to its associated reg
+* A couple participants (P2, P3) struggled to locate the correct ‘View Section Resources’ button, so it needs to be easier to access and more closely connected to its associated regulation
     * This also applies to the ‘View Subpart Resources’ and ‘View Part Resources’ buttons — it should be easy to distinguish between the three
 * The majority of participants (P1, P2, P3) correctly assumed Concept C’s numerical count represented the number of resources associated with a section, so it could be helpful to incorporate this into Concept B
 * The majority of participants (P1, P2, P4, P5) found the 'Expand All' link in Concept B's sidebar and understood what it would do, but a couple missed it at first (P1, P5). Only one participant (P3) was unable to find the link.
 * The majority of participants (P2, P3, P4, P5) easily found the handlebar in Concept C and wanted to use it, so incorporating this into the revised design would be a welcome change
 
 ### **SUPPORTING EVIDENCE**
-**The ability to see the reg text and resources list in a two-column, left-to-right layout, made the relationship between the two more concrete**
+**The ability to see the regulation text and resources list in a two-column, left-to-right layout, made the relationship between the two more concrete**
 
-Including the section number in the sidebar heading (e.g., § 435.110 Resources) helped reinforce the connection. When viewing Concepts A and B, which both reiterated the section number in the heading, all participants understood they were viewing resources for a specific reg section and were able to name the section.
+Including the section number in the sidebar heading (e.g., § 435.110 Resources) helped reinforce the connection. When viewing Concepts A and B, which both reiterated the section number in the heading, all participants understood they were viewing resources for a specific regulation section and were able to name the section.
 
 * P3 said they liked the left-to-right view better than the top-to-bottom layout because they like to see things at the same time. They also tend to move left to right, so that orientation resonated better for them. 
 
-By contrast, although the reg text and resources could be viewed simultaneously in Concept C, the connection between the reg text and resources was unclear to some participants. 
+By contrast, although the regulation text and resources could be viewed simultaneously in Concept C, the connection between the regulation text and resources was unclear to some participants. 
 
-* P5 assumed they would be able to find resources on the right, but they wondered if the resources on the right would update as they scrolled through the reg text on the left, or if the resources would remain at the part level. 
+* P5 assumed they would be able to find resources on the right, but they wondered if the resources on the right would update as they scrolled through the regulation text on the left, or if the resources would remain at the part level. 
 
-A couple participants liked aspects of Concept A’s design, but their preference was more about being able to focus on the resources (P2) or the color contrast between the white cards and gray background (P5), as opposed to the top-down arrange of the reg text and resources. 
+A couple participants liked aspects of Concept A’s design, but their preference was more about being able to focus on the resources (P2) or the color contrast between the white cards and gray background (P5), as opposed to the top-down arrangement of the regulation text and resources. 
 
 * P5 liked the split screen layout of C, but the visual design of A. They liked the separation between the white cards and gray background, which made it feel easier for them to navigate the content. They also mentioned wanting the ability to adjust the height of A's drawer, like they could adjust the column width in C.  
 * P2 liked A's drawer because if they were looking for resources, it made sense to have a screen that was focused only on the resources. 
 
-**Concepts B and C both displayed resources to the right of the reg text, but because Concept B’s sidebar was initially empty and required people to request resources, the experience was more intuitive than Concept C’s, which initially presented numerous resources that people were then required to filter down**
+**Concepts B and C both displayed resources to the right of the regulation text, but because Concept B’s sidebar was initially empty and required people to request resources, the experience was more intuitive than Concept C’s, which initially presented numerous resources that people were then required to filter down**
 
-Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific reg section, prepared them to expect to see the resources on the right.
+Although resources were not displayed by default in Concept B, the resource sidebar’s empty state informed people that resources existed, and after requesting resources for a specific regulation section, prepared them to expect to see the resources on the right.
 
-* P5 said they expected to see resources on the right because when the page loaded, they saw the 'Resources' heading on the right and the empty state message instructed them to select a reg section on the left to view resources. 
+* P5 said they expected to see resources on the right because when the page loaded, they saw the 'Resources' heading on the right and the empty state message instructed them to select a regulation section on the left to view resources. 
 * P1 also said they expected to see resources on the right because of the empty state message. 
 
 By contrast with Concept B’s more curated resources sidebar, Concept C’s resources sidebar had too much information. Because there was more content to explore, it generally took participants longer to find the correct resource.
@@ -200,11 +200,11 @@ By contrast with Concept B’s more curated resources sidebar, Concept C’s res
 * P5 recalled seeing resource content on the right, but after clicking around the page, they were unsure how to get back to the original view of the resources sidebar. 
 * P2 said Concept C's approach felt like too much information at once, and wanted to see the content more condensed by category, so they could see everything that was available before starting to dig in. 
 
-**To help make the research experience more efficient, the View Section Resources button should be easier to access and more closely connected to its associated reg**
+**To help make the research experience more efficient, the View Section Resources button should be easier to access and more closely connected to its associated regulation**
 
 P5 expected to be able to click on the section name to see associated resources, they also expected to see a button closer to the section name.
 
-Due to close proximity, P3 assumed the button for the previous section was associated with the reg section they were reviewing. To help with clicking the correct button, we could explore displaying the section number in the button label (e.g., View § 447.26 Resources) in addition to making the button easier to access. 
+Due to close proximity, P3 assumed the button for the previous section was associated with the regulation section they were reviewing. To help with clicking the correct button, we could explore displaying the section number in the button label (e.g., View § 447.26 Resources) in addition to making the button easier to access. 
 
 It might also be helpful to display the number of available resources for a section or subpart, similar to Concept C. The majority of participants correctly assumed the numerical count represented the number of resources associated with a section, and those who were unsure at first understood after interacting with it. This feature is meant to have a tooltip hover state that would further clarify what it represents. 
 
@@ -238,9 +238,9 @@ Although we can confidently move forward with Concept A’s layout, a few revisi
 
 * Enable participants to toggle between a list and grid view
 * Adjust the subpart filter to make it clear that it’s optional  
-    * The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it. See Finding #4 for more details. 
+    * The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular regulation section. When viewing the resources page, every participant opened the subpart filter, but only one applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it. See Finding #4 for more details. 
 * Downplay the prominence of the related section links
-    * Participants appreciated having easy access to a list of related regs for each resource, but the prominence of this information was distracting to P3. They wanted to focus on the core information for the resource first (title, date, resource type) then drill down a level, if needed. See the Finding #5 for more details.
+    * Participants appreciated having easy access to a list of related regulations for each resource, but the prominence of this information was distracting to P3. They wanted to focus on the core information for the resource first (title, date, resource type) then drill down a level, if needed. See the Finding #5 for more details.
 
 ### **SUPPORTING EVIDENCE**
 **Concept A’s top-down content hierarchy helped participants navigate the steps of filtering and getting results**
@@ -253,7 +253,7 @@ The layout and clear separation between the search field, filters, and resources
 
 **Enabling participants to toggle between a list and grid view would be useful**
 
-When we tested the list/grid toggle in Concept A’s resources drawer (on the reg content page), we learned that participant’s preference for viewing content in a list or grid was split. P1 and P4 preferred scanning from the top down in the list view, P2 and P5 preferred scanning from left to right in the grid view, and P3 said their preference depended on what they were researching.  
+When we tested the list/grid toggle in Concept A’s resources drawer (on the regulation content page), we learned that participant’s preference for viewing content in a list or grid was split. P1 and P4 preferred scanning from the top down in the list view, P2 and P5 preferred scanning from left to right in the grid view, and P3 said their preference depended on what they were researching.  
 
 Concept A’s resources page was designed with a list/grid toggle, but this feature was deprioritized for the testing prototype. Based on the drawer toggle’s feedback, we can conclude that this feature would be a welcome addition to the resources page.
 
@@ -318,7 +318,7 @@ When asked whether the pre-filtered resources page matched their expectations, n
 When asked why certain filters had been applied to the page, nearly all users correctly identified that the filters were applied based on the previous section they’d navigated from.
 
 * P2 said the page was showing results based on where she navigated from
-* P4 and P5 said the page was pre-filtered by the reg they reviewed on the prior page and it carried over
+* P4 and P5 said the page was pre-filtered by the regulation they reviewed on the prior page and it carried over
 
 ___
 
@@ -376,10 +376,10 @@ In particular, P4 was interested in being able to type in “435.110 CIB” to f
 P2 was interested in searching by keyword, but they weren’t sure whether putting in a search would replace the current set of filters or search within the current set.
 
 
-The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular reg section. When viewing the resources page, every participant opened the subpart filter, but only one (P3) applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it.
+The subpart filter was designed to be optional because we knew people wouldn’t always know the subpart associated with a particular regulation section. When viewing the resources page, every participant opened the subpart filter, but only one (P3) applied a subpart filter. This participant seemed to assume filtering by subpart was required, and while the other participants eventually assumed it was optional, they initially interacted with it.
 
 * After P3 filtered the results, they wondered if they could have gotten the same results without designating a subpart
-* P4 opened the subpart filter, but didn't select a subpart because they thought the reg they were asked to find was within the same subpart as the reg the page was pre-filtered by 
+* P4 opened the subpart filter, but didn't select a subpart because they thought the regulation they were asked to find was within the same subpart as the regulation the page was pre-filtered by 
 * P5 said the subpart filter threw them off because they don't usually filter by subpart. They liked that it was optional and thought some people might use it. 
 
 In Concepts A & B, which both had a noticeable 'Clear All' link, the majority of participants (P1, P3, P5) started by clearing the existing filters before applying new filters. This increased the success of getting what they wanted.
@@ -410,13 +410,13 @@ We tested three prototypes with our participants. For the component discussed he
 
 **Intended purpose**
 
-The purpose of the Related Sections/Relevant Regulations component is to reveal the connections between regs and resources. This feature is unique to eRegs and is something we want to emphasize with the multi-view layout, so we want to make sure that the connections are clear and easy to understand.
+The purpose of the Related Sections/Relevant Regulations component is to reveal the connections between regulations and resources. This feature is unique to eRegulations and is something we want to emphasize with the multi-view layout, so we want to make sure that the connections are clear and easy to understand.
 
-We also have an underlying goal from a content governance angle. Because the linkages between reg and resource are all decided and implemented by humans, we want to surface the linkages so that we can increase the possibility of receiving feedback on our decisions.
+We also have an underlying goal from a content governance angle. Because the linkages between regulation and resource are all decided and implemented by humans, we want to surface the linkages so that we can increase the possibility of receiving feedback on our decisions.
 
 **Intended functionality**
 
-The functionality of the Related Sections/Relevant Regulations component is the same across prototypes A/B and C. This UI should enable people to jump directly from search results to sections within the regulation text pages. When people click on the listed section links (e.g. § 441.540), they are taken to the specific section within the subpart view, since this prototype version of eRegs does not currently have a section view.
+The functionality of the Related Sections/Relevant Regulations component is the same across prototypes A/B and C. This UI should enable people to jump directly from search results to sections within the regulation text pages. When people click on the listed section links (e.g. § 441.540), they are taken to the specific section within the subpart view, since this prototype version of eRegulations does not currently have a section view.
 
 **Findings: Understanding the purpose of the component**
 
@@ -427,9 +427,9 @@ _Deeper dive: Regulation/resource associations_
 The way we think of regulation/resource associations is “relevant to” or “related to”, but not necessarily directly mentioned in the resource text. Sometimes resources directly mention a section whose relevance is insignificant, and sometimes resources don’t directly mention a section but are clearly, obviously related to that section. People had a number of assumptions about the implied relationship between resource and section, and they were mostly incorrect. Assumptions included:
 
 * This resource impacts all these related sections
-* This shows any regs associated with the resource
+* This shows any regulations associated with the resource
 * These sections are mentioned in the resource
-* These regs are mentioned explicitly in the resource 
+* These regulations are mentioned explicitly in the resource 
 
 Prototype C includes help text saying “This resource is linked to the following sections:” but it did not have any positive impact on user comprehension.
 
@@ -437,7 +437,7 @@ It is tough to figure out how to draw the line between “related enough to incl
 
 **Findings: Clicking on section labels**
 
-We also asked people what they thought would happen if they clicked on a section label (e.g. § 441.540). In prototype A/B, all participants correctly assumed that clicking on a section label would open that reg section within eRegs. In prototype C, the majority of participants correctly made the same assumption, but the interaction design caused some participants to question how the sections would appear. It’s important to note that we asked participants this question while they were in the “View All Resources” splitscreen layout of prototype C, so their confusion could be resulting from the screen layout, rather than the component in isolation.
+We also asked people what they thought would happen if they clicked on a section label (e.g. § 441.540). In prototype A/B, all participants correctly assumed that clicking on a section label would open that regulation section within eRegulations. In prototype C, the majority of participants correctly made the same assumption, but the interaction design caused some participants to question how the sections would appear. It’s important to note that we asked participants this question while they were in the “View All Resources” splitscreen layout of prototype C, so their confusion could be resulting from the screen layout, rather than the component in isolation.
 
 In prototype C, the Relevant Regulations component also appeared in the right panel within the standard view (i.e. before entering the “View All Resources” splitscreen layout). We did not receive any feedback on the component in this context. Since people didn’t seem to notice or use it, we are inferring that we don’t need the component in the right sidebar on prototype A/B.
 
@@ -458,7 +458,7 @@ We also want to improve the following UI elements:
 
 * Adopt the UI of prototype A/B on the resources page
 * Put the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability
-* Investigate further UI iterations that could clarify the relationship between reg and resource as “related to” but not necessarily “explicitly mentioned in”
+* Investigate further UI iterations that could clarify the relationship between regulation and resource as “related to” but not necessarily “explicitly mentioned in”
 * Move forward with “related sections” title
 * Design and implement the additional UI elements as listed above
 
@@ -466,7 +466,7 @@ We also want to improve the following UI elements:
 
 **Related Sections (A/B): Understanding the purpose of the component**
 
-When asked what the Related Sections is communicating in prototypes A/B, the majority of participants identified that the UI indicates all regs/sections related to the resource. They did not all understand the nuance between “related to” vs “mentioned in,” however, as seen below.
+When asked what the Related Sections is communicating in prototypes A/B, the majority of participants identified that the UI indicates all regulations/sections related to the resource. They did not all understand the nuance between “related to” vs “mentioned in,” however, as seen below.
 
 * P1 assumed each resource would affect all of the related sections
 * P5 thought each resource mentioned all of the related parts and sections
@@ -489,16 +489,16 @@ One participant (P2) presented several options for what might happen; one of the
 
 **Relevant Regulations (C): Understanding the purpose of the component**
 
-When asked what the Related Sections is communicating in prototype C, the majority of participants identified that the UI indicates all regs/sections related to the resource. Again, however, the participants did not identify the nuance of “related to” versus “explicitly mentioned in.”
+When asked what the Related Sections is communicating in prototype C, the majority of participants identified that the UI indicates all regulations/sections related to the resource. Again, however, the participants did not identify the nuance of “related to” versus “explicitly mentioned in.”
 
-* P5 assumed the relevant regs were mentioned directly and explicitly in each resource 
-* P4 assumed the relevant regs were mentioned within each resource 
+* P5 assumed the relevant regulations were mentioned directly and explicitly in each resource 
+* P4 assumed the relevant regulations were mentioned within each resource 
 
 **Relevant Regulations (C): Clicking on section labels**
 
 When asked what they thought would happen after clicking on a section label (e.g. § 441.540), the majority of participants correctly assumed that the section would open.
 
-While the basic functionality was clear, the details of the interaction design caused some participants to question how the sections would appear. One participant (P4) guessed that the reg would open in a new tab, while another (P5) wondered whether they would be taken back to the previous screen, and whether the filters would stay applied or not.
+While the basic functionality was clear, the details of the interaction design caused some participants to question how the sections would appear. One participant (P4) guessed that the regulation would open in a new tab, while another (P5) wondered whether they would be taken back to the previous screen, and whether the filters would stay applied or not.
 
 ___
 
@@ -516,9 +516,9 @@ ___
 
 ## Recap of recommendations
 
-**Reg content page**
-1. Move forward with Concept B’s reg content page 
-1. Explore ways to make the View Section Resources button easier to access and more closely connected to its reg section 
+**Regulation content page**
+1. Move forward with Concept B’s regulation content page 
+1. Explore ways to make the View Section Resources button easier to access and more closely connected to its regulation section 
 1. Explore ways to include a numerical count representing the number of section or subpart resources
 1. Explore ways to adjust the location or visual weight of the sidebar’s ‘Expand all’ link to increase its discoverability
 1. Iterate on the sidebar’s View All Resources button label
@@ -534,14 +534,14 @@ ___
 1. Enable participants to toggle between a list and grid view
 1. Downplay the prominence of the related section links
     * Consider putting the component behind a dropdown to reduce visual clutter, and test the implementation to see whether the dropdown significantly hinders discoverability
-1. Investigate further UI iterations of the related section links that could clarify the relationship between reg and resource as “related to” but not necessarily “explicitly mentioned in”
+1. Investigate further UI iterations of the related section links that could clarify the relationship between regulation and resource as “related to” but not necessarily “explicitly mentioned in”
 
 ___
 
 ## Appendix 
 **Research questions**
-* Are people able to find and recognize the relevant guidance/supplemental content for the piece of reg that they’re interested in?
-* Are people able to understand the relationship between the regs and the resources? 
+* Are people able to find and recognize the relevant guidance/supplemental content for the piece of regulation that they’re interested in?
+* Are people able to understand the relationship between the regulations and the resources? 
 * Do they understand that resources are linked to sections? Can they tell which section a resource is linked to? 
 * Are people aware that resources are available, if they’re not displayed initially? (drawer and sidebar concepts) 
 * Do people understand the handlebar UI and do they think being able to resize the page columns is useful? 
@@ -550,7 +550,7 @@ ___
 * What do people think the ‘View All Resources’ button will do / where will it take them? 
 * When people get to the resources page (from the sidebar) do they understand why the page has been pre-filtered?
 * Are people able to understand the concept of filtering accurately and can they find a specific resource? 
-* Do they understand the difference in scope between the resources alongside the regs and the resource page itself? 
+* Do they understand the difference in scope between the resources alongside the regulations and the resource page itself? 
 * Are existing filter concepts suitable, or is there a need for additional filtering? 
 * Will people want to use the filters? How prominent should they be (hidden/exposed by default)? 
 * Do more people prefer the grid or list view? Are these toggles useful?

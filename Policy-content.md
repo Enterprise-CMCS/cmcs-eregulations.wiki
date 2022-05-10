@@ -2,6 +2,8 @@ This is an outline of core policy content work for this instance of eRegulations
 
 ## Potential parts to add
 
+We want to focus on including parts that are relevant and important to CMCS staff.
+
 For State Officers and other DSS staff:
 * 45 CFR 75 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards
 * 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)
@@ -32,7 +34,7 @@ In priority order for supplemental content:
 * 436 - Eligibility In Guam, Puerto Rico, And The Virgin Islands
 * 456 - Utilization Control
 * 460 - Programs of All-inclusive Care for the Elderly
-* 400 - Introduction; Definitions [Subparts not applicable - only 400.203 is relevant to Medicaid]
+* 400 - Introduction; Definitions [Only 400.203 is relevant to Medicaid]
 
 ## Supplemental content system
 

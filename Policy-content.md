@@ -2,10 +2,15 @@ This is an outline of core policy content work for this instance of eRegulations
 
 ## Potential parts to add
 
-* 42 CFR 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium And Cost Sharing, Allotments, And Reconcilation [Basic Health Program]
+For State Officers and other DSS staff:
 * 45 CFR 75 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards
 * 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs
+
+To support BHP:
+* 42 CFR 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium And Cost Sharing, Allotments, And Reconcilation [Basic Health Program]
 * 45 CFR 144 - Requirements Relating to Health Insurance Coverage [Basic Health Program]
+
+Additional helpful info for CMCS staff:
 * 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
 
 ## Parts in scope

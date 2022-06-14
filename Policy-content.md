@@ -14,6 +14,7 @@ To support Basic Health Program:
 
 Additional helpful info for CMCS staff:
 * 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
+* 45 CFR 205 - General Administration - Public Assistance Programs
 
 ## Parts in scope
 

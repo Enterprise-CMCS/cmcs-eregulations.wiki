@@ -106,6 +106,12 @@ Each item has an item ID and some combination of the following aspects (all are 
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
 * Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
 
+## Synonym list
+
+Here are our guidelines for expanding the synonym list that supports our search feature:
+
+* Capitalize when [tbd]
+
 ## Potential supplemental content for each part
 
 ### Part summary

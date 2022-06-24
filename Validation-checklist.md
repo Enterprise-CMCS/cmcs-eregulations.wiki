@@ -1,4 +1,4 @@
-Suggested things to look at when you're working on an aspect of eRegulations or reviewing a story!
+Suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more.
 
 ### Regulation text
 

@@ -6,6 +6,7 @@ Suggested things to consider when you're working on an aspect of eRegulations or
 * Reserved section - single
 * Reserved sections - range
 * Reserved subpart
+* Subject groups (such as in part 433)
 * Appendix to Subpart F of Part 441
 * Tables
 * Footnotes

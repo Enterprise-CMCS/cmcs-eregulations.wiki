@@ -60,6 +60,7 @@
 * [[Deploying Experimental Branches]]
 * [[Certificate Renewal]]
 * [[Federal Register docket number structure]]
+* [[Validation checklist]]
 
 ### Reference
 * [[Team terminology]]

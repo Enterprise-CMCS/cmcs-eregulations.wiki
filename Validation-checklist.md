@@ -1,5 +1,10 @@
 Suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more.
 
+### Infrastructure
+
+* Storybook
+* API documentation page
+
 ### Regulation text
 
 * Orphan sections

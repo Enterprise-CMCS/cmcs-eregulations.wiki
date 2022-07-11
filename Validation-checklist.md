@@ -7,6 +7,7 @@ Suggested things to consider when you're working on an aspect of eRegulations or
 
 ### Regulation text
 
+* The first section in part 400 is in the second subpart, not the first
 * Orphan sections
 * Reserved section - single
 * Reserved sections - range

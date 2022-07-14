@@ -30,6 +30,7 @@
 * [[Decision: Display of rules and NPRMs in sidebar]]
 * [[Decision: Empty states for supplemental content]]
 * [[Decision: Next steps for improving search]]
+* [[Decision: How to display reserved locations]]
 
 ### User research
 * [[Fundamental needs and preferences]]

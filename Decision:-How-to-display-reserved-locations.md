@@ -12,9 +12,9 @@ How should we display reserved subparts and sections?
 
 ## Core questions
 
-In tables of contents, should we treat reserved subparts and sections the same way as normal ones? In other words, should they be clickable links? Or should they be greyed out and inactive?
+In tables of contents, how should we treat reserved subparts and sections? Should they be normal clickable links? Or should they be greyed out and inactive?
 
-On content pages, should we treat reserved subparts and sections the same way as normal ones? Should we have some kind of text informing readers about what "reserved" means?
+On content pages, how should we treat reserved subparts and sections? Should we display text informing readers about what "reserved" means?
 
 ## What we know
 
@@ -54,5 +54,6 @@ This what we are currently doing on production, and it seems fine, so we're stic
 
 * In a regulation part homepage Table of Contents, reserved subparts are normal clickable links, but reserved sections are greyed-out
 * On a regulation content page, reserved subparts and sections are treated normally; they can have associated resources
+* We are not displaying any special informative text about what "reserved" means, but we can revisit that later
 
 ## Consequences

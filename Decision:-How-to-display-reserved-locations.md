@@ -57,3 +57,5 @@ This what we are currently doing on production, and it seems fine, so we're stic
 * We are not displaying any special informative text about what "reserved" means, but we can revisit that later
 
 ## Consequences
+
+We'll keep the prototype site (for usability testing) approximately matching the production behavior.

@@ -26,7 +26,7 @@ The Government Publishing Office has [an official explanation](https://www.govin
 
 Any portion of regulation (**part**, **subpart**, **section**, **paragraph**, etc.) can be marked reserved, but it's most common to see a reserved **subpart** or **section**.
 
-CMS sometimes removes a subpart or section (via a Final Rule) because it is obsolete. CMS usually marks the deleted subpart or section as "Reserved" instead of completely removing the number from the table of contents, to indicate that it wasn't accidentally dropped.
+CMS sometimes removes a subpart or section (via a Final Rule) because it is obsolete. CMS usually renames the deleted subpart or section to "Reserved" and blanks out the text, instead of completely removing the location, to indicate that it wasn't accidentally dropped.
 
 ### Ramifications for eRegulations
 

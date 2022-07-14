@@ -8,7 +8,7 @@
 
 ## Background/context
 
-How should we display reserved subparts and sections?
+Several of our regulation parts in scope have "reserved" subparts and sections. They say "reserved" in the name/title and are otherwise blank, without any regulation text.
 
 ## Core questions
 

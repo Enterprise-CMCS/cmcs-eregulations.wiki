@@ -58,4 +58,4 @@ This what we are currently doing on production, and it seems fine, so we're stic
 
 ## Consequences
 
-We'll keep the prototype site (for usability testing) approximately matching the production behavior.
+We'll keep the prototype site (for usability testing) as approximately matching the production behavior.

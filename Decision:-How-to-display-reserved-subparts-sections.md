@@ -1,0 +1,58 @@
+| Thing | Info |
+|-|-|
+| Relevant features | Content |
+| Date started | 2022-07-14 |
+| Date finished | |
+| Decision status | Tentative |
+| Summary of outcome |  |
+
+## Background/context
+
+How should we display reserved subparts and sections?
+
+## Core questions
+
+In tables of contents, should we treat reserved subparts and sections the same way as normal ones? In other words, should they be clickable links? Or should they be greyed out and inactive?
+
+On content pages, should we treat reserved subparts and sections the same way as normal ones? Should we have some kind of text informing readers about what "reserved" means?
+
+## What we know
+
+### Subject matter background
+
+The Government Publishing Office has [an official explanation](https://www.govinfo.gov/help/cfr) for what "Reserved" means:
+
+> "[Reserved]" is a term used as a place holder within the Code of Federal Regulations. An agency uses "[Reserved]" to simply indicate that it may insert regulatory information into this location some time in the future. Occasionally "[Reserved]" is used to indicate that a portion of the CFR was intentionally left empty and not accidentally dropped due to a printing or computer error.
+
+Any portion of regulation (**part**, **subpart**, **section**, **paragraph**, etc.) can be marked reserved, but it's most common to see a reserved **subpart** or **section**.
+
+CMS sometimes removes a subpart or section (via a Final Rule) because it is obsolete. CMS usually marks the deleted subpart or section as "Reserved" instead of completely removing the number from the table of contents, to indicate that it wasn't accidentally dropped.
+
+### Ramifications for eRegulations
+
+A reserved subpart or section may have associated resources. For example:
+
+* A proposed or final rule that **updated** the content that used to be in that location
+* A proposed or final rule that **removed** the content (and marked it as "reserved")
+* A piece of guidance related to the content that **used to be** in that location
+
+Potential user stories:
+
+* People may find it helpful to look up a subpart or section mentioned in some older document, find out that it's reserved, and see the related resources for the previous content.
+
+### User experience
+
+* Learners may not understand what "reserved" means.
+* Researchers usually know what "reserved" means.
+* Knowledge Keepers definitely understand what "reserved" means.
+
+(See [[Audiences]] for background.)
+
+## Decision
+
+This what we are currently doing on production, and it seems fine, so we're sticking with it for now:
+
+* In a regulation part homepage Table of Contents, reserved subparts are normal clickable links, but reserved sections are greyed-out
+* On a regulation content page, reserved subparts and sections are treated normally; they can have associated resources
+
+## Consequences

@@ -29,6 +29,8 @@ Suggested things to consider when you're working on an aspect of eRegulations or
 
 ### Website aspects
 
+* Link to a specific section
+* Link to a specific paragraph within a section
 * Print mode
 * History mode
 * Smaller screen size (such as low-resolution laptop screen)

@@ -98,6 +98,7 @@ Cons:
 
 ## Decision
 
-For now, we're trying to figure out if Postgres full text search on AWS RDS would be sufficient, since that would be the most efficient option.
+For now, we're trying to figure out if Postgres full text search on AWS RDS would be sufficient, since that would be the most efficient option.  
+We have fully embraced the built in search functionality  that postgres offers.  The postgres [documentation](https://www.postgresql.org/docs/current/textsearch-controls.html) is surprisingly good at explaining how the text search works.  I would highly recommend reading through it (and even running the queries locally) to understand how search and lexeme parsing works.  When implementing search we did make one kind of unobvious/arbitrary choice to use ts_rank for unquoted queries and ts_rank_cd for quoted queries.  The differences are not super clear, but they are described on the documentation page a linked above. 
 
 ## Consequences

@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Search |
 | Date started | 2022-04-04 |
-| Date finished | |
-| Decision status | In progress |
-| Summary of outcome |  |
+| Date finished | sometime later |
+| Decision status | done |
+| Summary of outcome | We're sticking with Postgres |
 
 ## Background/context
 
@@ -98,7 +98,8 @@ Cons:
 
 ## Decision
 
-For now, we're trying to figure out if Postgres full text search on AWS RDS would be sufficient, since that would be the most efficient option.  
-We have fully embraced the built in search functionality  that postgres offers.  The postgres [documentation](https://www.postgresql.org/docs/current/textsearch-controls.html) is surprisingly good at explaining how the text search works.  I would highly recommend reading through it (and even running the queries locally) to understand how search and lexeme parsing works.  When implementing search we did make one kind of unobvious/arbitrary choice to use ts_rank for unquoted queries and ts_rank_cd for quoted queries.  The differences are not super clear, but they are described on the documentation page linked above. 
+For now, we're trying to figure out if Postgres full text search on AWS RDS would be sufficient, since that would be the most efficient option.
 
-## Consequences
+## Update 2022-08-10
+
+We have fully embraced the built-in search functionality that Postgres offers. The [Postgres documentation](https://www.postgresql.org/docs/current/textsearch-controls.html) is good at explaining how the text search works. I would highly recommend reading through it (and even running the queries locally) to understand how search and lexeme parsing works.  When implementing search we did make one kind of unobvious/arbitrary choice to use ts_rank for unquoted queries and ts_rank_cd for quoted queries. The differences are not super clear, but they are described on the documentation page linked above. 

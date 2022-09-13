@@ -189,3 +189,7 @@ This should be the week after the study.
 * We've shared key findings and recommendations with the team in a document
 * We've reviewed this analysis with the team, so that the team can make product/content/design/development decisions
 * If we made decisions during the review, we recorded them in the analysis document
+
+## Distribute findings [draft]
+
+We want to share a summary of findings with our Product Owner(s) and usability study participants as well. TBD: exact steps

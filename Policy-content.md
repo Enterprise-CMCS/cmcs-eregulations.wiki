@@ -13,6 +13,7 @@ To support Basic Health Program:
 * 45 CFR 144 - Requirements Relating to Health Insurance Coverage
 
 Additional helpful info for CMCS staff:
+* 42 CFR 2 - Confidentiality of Substance Use Disorder Patient Records
 * 45 CFR 16 - Procedures of the Departmental Grant Appeals Board
 * 45 CFR 80 - Nondiscrimination Under Programs Receiving Federal Assistance Through the Department of Health and Human Services Effectuation of 
                    Title VI of the Civil Rights Act of 1964
@@ -22,18 +23,21 @@ Additional helpful info for CMCS staff:
                Financial Assistance and Programs or Activities Administered by the Department of Health and Human Services Under Title I of the Patient 
                Protection and Affordable Care Act or by Entities Established Under Such Title
 * 45 CFR 146 - Requirements for the Group Health Insurance Market
+* 45 CFR 147 - Health Insurance Reform Requirements for the Group and Individual Health Insurance Markets
 * 45 CFR 152 - Pre-Existing Condition Insurance Plan Program
 * 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
 * 45 CFR 156 - Health Insurance Issuer Standards Under the Affordable Care Act, Including Standards Related to Exchanges
 * 45 CFR 158 - Issuer Use of Premium Revenue: Reporting and Rebate Requirements
 * 45 CFR 160 - General Administrative Requirements
-* 45 CFR 162 Administrative Requirements
+* 45 CFR 162 - Administrative Requirements
 * 45 CFR 164 - Security and Privacy
 * 45 CFR 170 - Health Information Technology Standards, Implementation Specifications, and Certification Criteria and Certification Programs for Health 
                Information Technology
 * 45 CFR 171 - Information Blocking
 * 45 CFR 205 - General Administration - Public Assistance Programs
+* 45 CFR 233 - Coverage and Conditions of Eligibility in Financial Assistance Programs
 * 45 CFR 307 - Computerized Support Enforcement Systems
+* 45 CFR 1355 - General
 ## Parts in scope
 
 In priority order for supplemental content:

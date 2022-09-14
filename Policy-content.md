@@ -13,9 +13,26 @@ To support Basic Health Program:
 * 45 CFR 144 - Requirements Relating to Health Insurance Coverage
 
 Additional helpful info for CMCS staff:
+* 45 CFR 80 - Nondiscrimination Under Programs Receiving Federal Assistance Through the Department of Health and Human Services Effectuation of 
+                   Title VI of the Civil Rights Act of 1964
+* 45 CFR 84 - Nondiscrimination on the Basis of Handicap in Programs or Activities Receiving Federal Financial Assistance 
+* 45 CFR 91 - Nondiscrimination on the Basis of Age in Programs or Activities Receiving Federal Financial Assistance from HHS
+* 45 CFR 92 - Nondiscrimination on the Basis of Race, Color, National Origin, Sex, Age, or Disability in Health Programs or Activities Receiving Federal 
+               Financial Assistance and Programs or Activities Administered by the Department of Health and Human Services Under Title I of the Patient 
+               Protection and Affordable Care Act or by Entities Established Under Such Title
+* 45 CFR 146 - Requirements for the Group Health Insurance Market
+* 45 CFR 152 - Pre-Existing Condition Insurance Plan Program
 * 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
+* 45 CFR 156 - Health Insurance Issuer Standards Under the Affordable Care Act, Including Standards Related to Exchanges
+* 45 CFR 158 - Issuer Use of Premium Revenue: Reporting and Rebate Requirements
+* 45 CFR 160 - General Administrative Requirements
+* 45 CFR 162 Administrative Requirements
+* 45 CFR 164 - Security and Privacy
+* 45 CFR 170 - Health Information Technology Standards, Implementation Specifications, and Certification Criteria and Certification Programs for Health 
+               Information Technology
+* 45 CFR 171 - Information Blocking
 * 45 CFR 205 - General Administration - Public Assistance Programs
-
+* 45 CFR 307 - Computerized Support Enforcement Systems
 ## Parts in scope
 
 In priority order for supplemental content:
@@ -36,6 +53,8 @@ In priority order for supplemental content:
 * 456 - Utilization Control
 * 460 - Programs of All-inclusive Care for the Elderly
 * 400 - Introduction; Definitions [Only 400.203 is relevant to Medicaid]
+* 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium and Cost Sharing, 
+        Allotments, and Reconcilation
 
 ## Supplemental content system
 

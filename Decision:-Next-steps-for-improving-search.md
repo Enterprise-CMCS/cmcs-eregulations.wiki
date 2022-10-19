@@ -96,6 +96,8 @@ Cons:
 * We've worked with them on this some, but it's been difficult to get it fully working.
 * It relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public.
 
+[See additional notes here.](https://docs.google.com/document/d/1dMTzw4voZtK_5yBz_GRus0ZKr8bfmO2SL3l8fpsxKyQ/edit#)
+
 ## Decision
 
 For now, we're trying to figure out if Postgres full text search on AWS RDS would be sufficient, since that would be the most efficient option.

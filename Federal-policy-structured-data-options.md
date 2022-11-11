@@ -35,3 +35,7 @@ Documentation:
 ### Codified (CFR)
 
 * [JSON & XML API - Current and past text](https://www.ecfr.gov/reader-aids/ecfr-developer-resources/rest-api-interactive-documentation) - back to ~2017 - eCFR.gov
+
+## Subregulatory guidance
+
+I don't know of any APIs for this, other than ours, at any agency??

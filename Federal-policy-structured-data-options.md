@@ -25,7 +25,7 @@ Documentation:
 
 ### Histories of Federal Register document "families"
 
-* RIN data in XML - RegInfo.gov not sure if documented - example: https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18&operation=OPERATION_EXPORT_XML ([page where that's linked](https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18)). Resources: [XML reports for rules under review](https://www.reginfo.gov/public/do/XMLReportList) + [Unified Agendas](https://www.reginfo.gov/public/do/eAgendaXmlReport).
+* RIN data in XML - RegInfo.gov - not sure if documented - example: https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18&operation=OPERATION_EXPORT_XML ([page where that's linked](https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18)). Resources: [XML reports for rules under review](https://www.reginfo.gov/public/do/XMLReportList) + [Unified Agendas](https://www.reginfo.gov/public/do/eAgendaXmlReport).
 
 ### Comments on documents
 

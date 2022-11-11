@@ -11,11 +11,11 @@ Documentation:
 ### Individual statute
 
 * StatViewer, unique links to public law pages (PDFs embedded in page) - example: https://uscode.house.gov/statviewer.htm?volume=95&page=788 - House of Representatives - not sure if documented
-* Pages at uscode.house.gov have permalinks to individual paragraphs - example: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1320b-7&num=0&edition=prelim#substructure-location_d - not sure if documented
 
 ### Codified (US Code)
 
 * [Bulk XML downloads of public law](https://uscode.house.gov/download/download.shtml) - House of Representatives
+* Pages at uscode.house.gov have permalinks to individual paragraphs - example: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1320b-7&num=0&edition=prelim#substructure-location_d - not sure if documented
 
 
 ## Regulation

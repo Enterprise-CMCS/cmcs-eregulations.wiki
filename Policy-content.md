@@ -64,11 +64,11 @@ _For reference for the team._
 
 We have two kinds of items in our database:
 
-* Federal Register documents
+* **Federal Register documents**
   * Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are marked "unapproved" until a SME checks them and reviews them. 
   * The FR API includes most CMS FR documents from present to 1994. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing locations.
   * We manually enter documents before 1994, including locations.
-* Supplemental content documents
+* **Supplemental content documents**
   * This includes all documents except FR documents: links to related statutes, subregulatory guidance, technical assistance documents, etc.
   * We enter all of this information by hand. SMEs add the locations by hand, based on their professional judgment, using our [criteria whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) as a guide (also linked on the live site for reader review).
 

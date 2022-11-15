@@ -2,6 +2,10 @@ What are all our options for APIs, XML downloads, and structured permalinks for 
 
 Todo: https://www.govinfo.gov/developers
 
+## Bills
+
+* [API for bills, summaries of bills, etc](https://api.congress.gov/) - Congress.gov
+
 ## Statute
 
 Documentation:

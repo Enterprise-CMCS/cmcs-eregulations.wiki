@@ -9,19 +9,15 @@ For State Officers and other DSS staff:
 * 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)
 
 To support Basic Health Program:
-* 42 CFR 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium And Cost Sharing, Allotments, And Reconcilation
 * 45 CFR 144 - Requirements Relating to Health Insurance Coverage
 
 Additional helpful info for CMCS staff:
 * 42 CFR 2 - Confidentiality of Substance Use Disorder Patient Records
 * 45 CFR 16 - Procedures of the Departmental Grant Appeals Board
-* 45 CFR 80 - Nondiscrimination Under Programs Receiving Federal Assistance Through the Department of Health and Human Services Effectuation of 
-                   Title VI of the Civil Rights Act of 1964
+* 45 CFR 80 - Nondiscrimination Under Programs Receiving Federal Assistance Through the Department of Health and Human Services Effectuation of Title VI of the Civil Rights Act of 1964
 * 45 CFR 84 - Nondiscrimination on the Basis of Handicap in Programs or Activities Receiving Federal Financial Assistance 
 * 45 CFR 91 - Nondiscrimination on the Basis of Age in Programs or Activities Receiving Federal Financial Assistance from HHS
-* 45 CFR 92 - Nondiscrimination on the Basis of Race, Color, National Origin, Sex, Age, or Disability in Health Programs or Activities Receiving Federal 
-               Financial Assistance and Programs or Activities Administered by the Department of Health and Human Services Under Title I of the Patient 
-               Protection and Affordable Care Act or by Entities Established Under Such Title
+* 45 CFR 92 - Nondiscrimination on the Basis of Race, Color, National Origin, Sex, Age, or Disability in Health Programs or Activities Receiving Federal Financial Assistance and Programs or Activities Administered by the Department of Health and Human Services Under Title I of the Patient Protection and Affordable Care Act or by Entities Established Under Such Title
 * 45 CFR 146 - Requirements for the Group Health Insurance Market
 * 45 CFR 147 - Health Insurance Reform Requirements for the Group and Individual Health Insurance Markets
 * 45 CFR 152 - Pre-Existing Condition Insurance Plan Program
@@ -31,13 +27,13 @@ Additional helpful info for CMCS staff:
 * 45 CFR 160 - General Administrative Requirements
 * 45 CFR 162 - Administrative Requirements
 * 45 CFR 164 - Security and Privacy
-* 45 CFR 170 - Health Information Technology Standards, Implementation Specifications, and Certification Criteria and Certification Programs for Health 
-               Information Technology
+* 45 CFR 170 - Health Information Technology Standards, Implementation Specifications, and Certification Criteria and Certification Programs for Health Information Technology
 * 45 CFR 171 - Information Blocking
 * 45 CFR 205 - General Administration - Public Assistance Programs
 * 45 CFR 233 - Coverage and Conditions of Eligibility in Financial Assistance Programs
 * 45 CFR 307 - Computerized Support Enforcement Systems
 * 45 CFR 1355 - General
+
 ## Parts in scope
 
 In priority order for supplemental content:
@@ -58,12 +54,23 @@ In priority order for supplemental content:
 * 456 - Utilization Control
 * 460 - Programs of All-inclusive Care for the Elderly
 * 400 - Introduction; Definitions [Only 400.203 is relevant to Medicaid]
-* 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium and Cost Sharing, 
-        Allotments, and Reconcilation
+* 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium and Cost Sharing, Allotments, and Reconcilation
 
-## Supplemental content system
+## Resources linking system
 
 _For reference for the team._
+
+### Federal Register items vs "supplemental content" items
+
+We have two kinds of items in our database:
+
+* Federal Register documents
+  * Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are marked "unapproved" until a SME checks them and reviews them. 
+  * The FR API includes most CMS FR documents from present to 1994. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing locations.
+  * We manually enter documents before 1994, including locations.
+* Supplemental content documents
+  * This includes all documents except FR documents: links to related statutes, subregulatory guidance, technical assistance documents, etc.
+  * We enter all of this information by hand. SMEs add the locations by hand, based on their professional judgment, using our [criteria whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) as a guide (also linked on the live site for reader review).
 
 ### Caching
 
@@ -95,7 +102,7 @@ Subcategories contain items. (We have the option to have sub-sub-categories, but
 The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We are adding and updating categories as we work on the content; the following list is an example.
 
 * Statutes (alphabetical order)
-* Rules with Preambles (most recent first, sorted by final rule)
+* Federal Register Documents (most recent first, sorted by final rule)
 * Related Regulations (numerical order)
 * Subregulatory Guidance (most recent first for items with dates, then items without dates in alphabetical order)
   * State Medicaid Director Letter (SMDL)
@@ -109,6 +116,7 @@ The top-level categories and subregulatory guidance subcategories should be arra
   * Templates
   * Toolkits
   * Waiver Resources
+  * Other Resources
 * Terms (alphabetical order)
 
 ### Creation of subpart and section info
@@ -135,13 +143,3 @@ Each item has an item ID and some combination of the following aspects (all are 
 Here are our guidelines for expanding the synonym list that supports our search feature:
 
 * Capitalize when [tbd]
-
-## Potential supplemental content for each part
-
-### Part summary
-
-A one sentence summary of each part (for reg part homepage). When the part text has a good intro sentence, reuse/adapt that sentence - if it doesn’t, write a new one. Should be plain-ish language (thread the needle between “policy experts would think that’s a decent description” and “informed but inexperienced readers can understand it”).
-
-### Key topics for parts
-
-List of 3-5 key topics for each Part that inexperienced readers are likely looking for in that part, with links to key sections (for reg part homepages). Plain-ish language.

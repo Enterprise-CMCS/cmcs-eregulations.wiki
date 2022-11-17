@@ -94,7 +94,9 @@ Pros:
 Cons:
 
 * We've worked with them on this some, but it's been difficult to get it fully working.
-* It relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public.
+
+Options:
+* It typically relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public. It also has another non-Bing option that we may be able to use.
 
 [See additional notes here.](https://docs.google.com/document/d/1dMTzw4voZtK_5yBz_GRus0ZKr8bfmO2SL3l8fpsxKyQ/edit#)
 

@@ -108,7 +108,7 @@ Cons:
 
 * Complicated to set up
 * Expensive
-* Maybe overpowered for our needs?
+* May be overpowered for our needs
 
 ### Option: Running database off an EC2 instance
 

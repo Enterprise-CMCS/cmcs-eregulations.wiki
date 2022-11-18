@@ -92,7 +92,7 @@ Cons:
 
 Notes:
 
-* Want to figure out how to get additional boolean options. We have AND and phrase search, but our users have also asked for OR, and NOT would be helpful too.
+* Want to figure out how to get additional boolean options. We have AND and phrase search, but our users have also asked for OR, and NOT would be helpful too. The built-in "websearch" option would support this, but it's unclear whether using it would help us overall.
 
 ### Option: Amazon OpenSearch Service
 

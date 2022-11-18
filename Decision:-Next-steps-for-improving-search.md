@@ -87,7 +87,7 @@ Pros:
 
 Cons:
 
-* The [custom dictionary and synonym features](https://www.postgresql.org/docs/current/textsearch-dictionaries.html) would be great for us, but AWS RDS doesn't enable using them.
+* The [custom dictionary and synonym features](https://www.postgresql.org/docs/current/textsearch-dictionaries.html) could help us, but AWS RDS doesn't enable using them.
 * Algorithm is kind of opaque. We have some [relevancy challenges](https://docs.google.com/document/d/1N9E1ufdsipdE8FybBFzZhQ-VMeDUYccG8io_HxRESV8/edit#), including for queries special to our content: citations (`45 CFR 156`; `447.31(b)`; `447 Subpart C`; `1903(a)`, `76 FR 21949`).
 
 Notes:

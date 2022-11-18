@@ -115,12 +115,13 @@ Cons:
 
 Pros:
 
-* Could maybe work around the constraints of AWS RDS
+* Could maybe work around the constraints of AWS RDS, such as not being able to do custom dictionaries
 
 Cons:
 
 * Annoying to maintain
 * More expensive for CMS; when we inquired with our CMS partners about setting this up, they asked if we had investigated search.gov and other less-expensive options
+* Not necessary, since we figured out alternative implementation for synonyms
 
 ### Option: Search.gov
 

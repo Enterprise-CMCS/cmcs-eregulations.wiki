@@ -8,11 +8,13 @@
 
 ## Background/context
 
-Our current regulations search feature is very basic, and our users expect a lot more than that to help with their research.
+We want to provide excellent resources & regulations search for our users. Our current technology, Postgres full text search, has limitations and is a bit fussy.
 
 ## Core questions
 
-How should we support the more sophisticated types of searches that our users need to do?
+How can we better support the sophisticated types of searches that our users need to do?
+
+Can we reduce the amount of work needed to support them?
 
 ## What we know
 

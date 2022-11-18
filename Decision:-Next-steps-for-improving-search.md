@@ -36,7 +36,16 @@ For the team:
 
 * Log search terms so that we can analyze them to improve the system
 
-_Note: as of 2022-11-17, we have most of those things! We just don't have "search by part" yet._
+_Notes as of 2022-11-17_
+
+We now have most of those things! We don't have "search by part" yet. Other things we now want:
+
+* Fuller set of boolean options for users - OR and NOT
+
+Nice-to-haves:
+* Ability to do autocomplete for common terms
+* Ability to "annotate" a resource item with hidden keywords, to mitigate the downsides of only using titles and descriptions in our index for resources
+* Our users would love full-text search for resources, but this would be a big piece of work
 
 ### Related need: thesaurus
 

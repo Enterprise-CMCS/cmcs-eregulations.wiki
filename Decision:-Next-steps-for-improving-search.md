@@ -68,9 +68,11 @@ In August 2022, we said:
 
 Pros:
 
-* Already have it in place!
+* Already have it in place.
+* Commonly-used solution, not rare/unusual/specialized.
 * It supports the "functionality that we need" list above.
 * We can customize the algorithm, such as applying regular expressions to parse out elements of queries, and weighting various aspects in various ways.
+* Not expensive for CMS.
 
 Cons:
 
@@ -117,13 +119,45 @@ Pros:
 
 Cons:
 
-* We've worked with them on this some, but it's been difficult to get it fully working.
+* We talked with the search.gov team in April 2022 and tried it out, but it was difficult to get it fully working.
 
 Notes:
 
-* It typically relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public. It also has another non-Bing option that we may be able to use.
+* It typically relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public. It also has another non-Bing option that we may be able to use. We didn't try that.
 
-[See additional notes here.](https://docs.google.com/document/d/1dMTzw4voZtK_5yBz_GRus0ZKr8bfmO2SL3l8fpsxKyQ/edit#)
+#### Questions we researched in April 2022
+
+*Can it match current functionality?*
+
+* Can it index our regulation text and provide helpful results?
+  * Our results are limited to subpart pages, so we can’t really compare them to the live site, because we need section-level results to have relevant results.
+    * We would need to give it section pages in the site map.
+  * Our HTML page titles only give the part number and subpart letter, not any keywords, which isn’t sufficient context for search results. We’d need to change this if we were sticking with this kind of search.
+    * In our current search results, we provide the part name and section name, which are both very helpful.
+* If you search for a citation, does it return that citation as the top result?
+  * Not with subpart search - section search would probably work better.
+* Can it do keyword search of the titles/names/etc in the supplemental content database (not the content of the documents)?
+  * We tried to get this working - we set up `/sitemap.xml`, which includes URLs like `/supplemental_content/2216/` for individual pieces of supplemental content, so that these items could be indexed.
+  * We couldn't get it working.
+* Can we retain our thesaurus/synonym-matching feature? (Screenshot above)
+  * Sure, assuming we integrated search.gov as a backend for our custom interface.
+
+*Can it fulfill other things we want?*
+
+* Can it index the contents of the documents linked in the supplemental content database?
+  * Not sure
+* Would it allow for filtered searches of supplemental content, such as by category?
+  * Not sure
+* What else does it do that could be helpful for us? (For example: [automated tracking of top search queries](https://search.gov/admin-center/analytics/queries.html), [Federal Register document search](https://search.gov/admin-center/display/federal-register-module.html), ["Best Bets"](https://search.gov/admin-center/content/best-bets.html).)
+  * We already track queries in Google Analytics.
+  * It’s interesting that it automatically returns results from the CMS video channel and the Federal Register, but they aren’t very relevant - I’d rather simply incorporate any relevant videos and rules into our database so that we can make sure that all the results we’re providing via search are relevant.
+  * Our synonym/thesaurus feature is a bit like Best Bets, and we could expand on it without using Best Bets.
+
+If we wanted to look into this further, we'd need to do these things for a second iteration that would enable better testing:
+
+* Index section pages (would mean that we’d have to revive section pages)
+* Get indexing of supplemental content working
+* Turn off video and FR results
 
 ## Decision
 

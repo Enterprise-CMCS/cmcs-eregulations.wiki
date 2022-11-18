@@ -40,7 +40,7 @@ _Notes as of 2022-11-17:_
 
 We now have most of those things! We don't have "search by part" yet. Other things we now want:
 
-* Fuller set of boolean options for users - OR and NOT
+* **More boolean operators**: we currently only have "hospital AND clinic", but our users would benefit from the ability to search for "hospital OR clinic", "hospital -clinic" (NOT), etc.
 
 Nice-to-haves:
 * Ability to do autocomplete for common terms

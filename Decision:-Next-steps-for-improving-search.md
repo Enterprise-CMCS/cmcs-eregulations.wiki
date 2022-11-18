@@ -94,18 +94,21 @@ Notes:
 
 ### Option: Amazon OpenSearch Service
 
-This is derived from Elasticsearch. [Amazon documentation](https://aws.amazon.com/opensearch-service/)
+This is derived from Elasticsearch. Not entirely interoperable with Elasticsearch, but similar. [Amazon documentation](https://aws.amazon.com/opensearch-service/). ["How to use Elasticsearch with Django" article](https://sunscrapers.com/blog/how-to-use-elasticsearch-with-django/) (May 2019).
 
-[January 2022 research spike notes](https://docs.google.com/document/d/1Nsd9EhOogmHjVGReAClOc0DsRymOMGHzHTGu2YpyH0Q/edit#).
+[January 2022 research spike notes](https://docs.google.com/document/d/1Nsd9EhOogmHjVGReAClOc0DsRymOMGHzHTGu2YpyH0Q/edit#). We started trying it out, but it was going to take a fair bit of work to set up. We found a simpler way to do what we were looking for at the time (synonyms).
 
 Pros:
 
+* Managed service
 * Fancy
+* [Interesting ranking options](https://docs.aws.amazon.com/opensearch-service/latest/developerguide/learning-to-rank.html): "If a distinctive keyword appears more frequently in a document, BM-25 assigns a higher relevance score to that document...Learning to Rank is an open-source plugin that lets you use machine learning and behavioral data to tune the relevance of documents."
 
 Cons:
 
 * Complicated to set up
 * Expensive
+* Maybe overpowered for our needs?
 
 ### Option: Running database off an EC2 instance
 

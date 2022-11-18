@@ -168,7 +168,7 @@ Notes:
   * It’s interesting that it automatically returns results from the CMS video channel and the Federal Register, but they aren’t very relevant - I’d rather simply incorporate any relevant videos and rules into our database so that we can make sure that all the results we’re providing via search are relevant.
   * Our synonym/thesaurus feature is a bit like Best Bets, and we could expand on it without using Best Bets.
 
-If we wanted to look into this further, we'd need to do these things for a second iteration that would enable better testing:
+We'd need to do these things for a second iteration that would enable better testing:
 
 * Index section pages (would mean that we’d have to revive section pages)
 * Get indexing of supplemental content working

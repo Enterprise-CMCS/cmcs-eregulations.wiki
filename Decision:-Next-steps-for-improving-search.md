@@ -171,7 +171,7 @@ Notes:
 
 We'd need to do these things for a second iteration that would enable better testing:
 
-* Index section pages (would mean that we’d have to revive section pages)
+* Index section pages (would mean that we’d have to revive section pages or create stub redirect pages)
 * Get indexing of supplemental content working
 * Turn off video and FR results
 

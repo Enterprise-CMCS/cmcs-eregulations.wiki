@@ -79,9 +79,8 @@ In August 2022, we said:
 
 Pros:
 
-* Already have it in place.
+* We already have it in place, and it supports most of the "functionality that we need" list above
 * Commonly-used solution, not rare/unusual/specialized.
-* It supports the "functionality that we need" list above.
 * We can customize the algorithm, such as applying regular expressions to parse out elements of queries, and weighting various aspects in various ways.
 * Not expensive for CMS.
 

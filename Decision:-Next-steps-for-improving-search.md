@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Search |
 | Date started | 2022-04-04 |
-| Date finished | sometime later |
+| Date finished | 2022-08? |
 | Decision status | done |
-| Summary of outcome | We're sticking with Postgres |
+| Summary of outcome | We're sticking with Postgres... but as of 2022-11, we're looking at this again. |
 
 ## Background/context
 

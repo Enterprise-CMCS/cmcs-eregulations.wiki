@@ -4,7 +4,7 @@
 | Date started | 2022-04-04 |
 | Date finished | 2022-08? |
 | Decision status | done |
-| Summary of outcome | We're sticking with Postgres... but as of 2022-11, we're looking at this again. |
+| Summary of outcome | We decided to stick with Postgres... but as of 2022-11, we're looking at this again. |
 
 ## Background/context
 

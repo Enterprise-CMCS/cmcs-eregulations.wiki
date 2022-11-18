@@ -136,6 +136,7 @@ Pros:
 Cons:
 
 * We talked with the search.gov team in April 2022 and tried it out, but it was difficult to get it fully working.
+* We don't know of a way to do search filters for regulations and resources (like: search part 436 for "hospital").
 
 Notes:
 
@@ -172,6 +173,7 @@ Notes:
 We'd need to do these things for a second iteration that would enable better testing:
 
 * Index section pages (would mean that we’d have to revive section pages or create stub redirect pages)
+  * Our users are interested in section-level pages, and we've explored and tested UI options for incorporating them into our site (along with part and subpart view) - we just haven't prioritized that, because it's less important than other things ... like search relevance. :)
 * Get indexing of supplemental content working
 * Turn off video and FR results
 

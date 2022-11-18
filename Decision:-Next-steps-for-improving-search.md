@@ -92,9 +92,11 @@ Notes:
 
 * Want to figure out how to get additional boolean options. We have AND and phrase search, but our users have also asked for OR, and NOT would be helpful too.
 
-### Option: Amazon OpenSearch
+### Option: Amazon OpenSearch Service
 
-We did some research into this. [Documentation](https://aws.amazon.com/opensearch-service/).
+This is derived from Elasticsearch. [Amazon documentation](https://aws.amazon.com/opensearch-service/)
+
+[January 2022 research spike notes](https://docs.google.com/document/d/1Nsd9EhOogmHjVGReAClOc0DsRymOMGHzHTGu2YpyH0Q/edit#).
 
 Pros:
 

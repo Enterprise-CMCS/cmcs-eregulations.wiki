@@ -36,7 +36,7 @@ For the team:
 
 * Log search terms so that we can analyze them to improve the system
 
-_Notes as of 2022-11-17_
+_Notes as of 2022-11-17:_
 
 We now have most of those things! We don't have "search by part" yet. Other things we now want:
 

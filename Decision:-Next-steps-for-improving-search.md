@@ -36,7 +36,7 @@ For the team:
 
 * Log search terms so that we can analyze them to improve the system
 
-_Note: as of 2022-11-17, we have all those things!_
+_Note: as of 2022-11-17, we have most of those things! We just don't have "search by part" yet._
 
 ### Related need: thesaurus
 

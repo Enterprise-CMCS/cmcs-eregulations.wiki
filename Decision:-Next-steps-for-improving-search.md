@@ -26,13 +26,14 @@ Can we reduce the amount of work needed to support them?
 
 ### Functionality that we need
 
+All of this applies to both regulation and resource (supplemental content and Federal Register documents) search. (See also [Supplemental content search stories](https://dovetailapp.com/stories/eRegulations-supplemental-content-search-stories-5KvLPNlGX6G1uNZHwxzJvv))
+
 For users:
 
 * **Quoted phrases** / phrase matching: when I search for a quoted phrase (such as "State Medicaid Manual"), the results feature sections that match that specific phrase.
 * **Plurals** (stemming): when I search for terms that have equivalent meaning to me in singular or plural form (such as "person" and "persons"), search results include sections that have terms in both of those forms.
 * **Verb tenses** (stemming): when I search for terms that have equivalent meaning to me in different forms of the verb (such as "assess" and "assessed"), search results include sections that have terms in all of those forms.
-* **Search by part**: when I search for a term, I want to be able to restrict my search results to a specific part of the regulations.
-* **Search supplemental content** (by keyword and/or citation): I want to be able to search supplemental content by keyword (document name and title) or citation (search for a section number and see the associated content) or both (search for a section number and a keyword, expecting a keyword search that is filtered to items associated with that section). See [Supplemental content search stories](https://dovetailapp.com/stories/eRegulations-supplemental-content-search-stories-5KvLPNlGX6G1uNZHwxzJvv).
+* **Filter results by part, subpart, section**: when I search for a term, I want to be able to restrict my search results to a specific part of the regulations.
 
 For the team:
 
@@ -40,7 +41,7 @@ For the team:
 
 _Notes as of 2022-11-17:_
 
-We now have most of those things! We don't have "search by part" yet. Other things we now want:
+We now have most of those things! We don't have "filter by part, subpart, section" yet. Other things we now want:
 
 * **More boolean operators**: we currently only have "hospital AND clinic", but users have asked for the ability to search for "hospital OR clinic", "hospital -clinic" (NOT), etc.
 

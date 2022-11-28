@@ -33,7 +33,7 @@ For users:
 * **Quoted phrases** / phrase matching: when I search for a quoted phrase (such as "State Medicaid Manual"), the results feature sections that match that specific phrase.
 * **Plurals** (stemming): when I search for terms that have equivalent meaning to me in singular or plural form (such as "person" and "persons"), search results include sections that have terms in both of those forms.
 * **Verb tenses** (stemming): when I search for terms that have equivalent meaning to me in different forms of the verb (such as "assess" and "assessed"), search results include sections that have terms in all of those forms.
-* **Filter results by part, subpart, section**: when I search for a term, I want to be able to restrict my search results to a specific part of the regulations.
+* **Filter results by part, subpart, section**: when I search for a term, I want to be able to restrict my search results to a specific chunk of the content.
 
 For the team:
 

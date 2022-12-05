@@ -127,7 +127,7 @@ Cons:
 
 ### Option: Search.gov
 
-_Updated 2022-11-17_
+_Updated 2022-12-5_
 
 Pros:
 
@@ -139,10 +139,13 @@ Cons:
 
 * We talked with the search.gov team in April 2022 and tried it out, but it was difficult to get it fully working.
 * We don't know of a way to do search filters for regulations and resources (like: search part 436 for "hospital").
+* May not be able to do filtering
 
 Notes:
 
 * It typically relies on the site being indexable by Bing, but we don't want the site to be fully indexable until it's fully public. It also has another non-Bing option that we may be able to use. We didn't try that.
+
+* We learned that the none Bing option is available by either using their API or sending RSS feeds. When we send RSS Feeds we can first send one large feed for indexing, then setup a daily lambda function to generate RSS feeds for any updates or new documents. 
 
 #### Questions we researched in April 2022
 
@@ -178,6 +181,7 @@ We'd need to do these things for a second iteration that would enable better tes
   * Our users are interested in section-level pages, and we've explored and tested UI options for incorporating them into our site (along with part and subpart view) - we just haven't prioritized that, because it's less important than other things ... like search relevance. :)
 * Get indexing of supplemental content working
 * Turn off video and FR results
+
 
 ## Decision
 

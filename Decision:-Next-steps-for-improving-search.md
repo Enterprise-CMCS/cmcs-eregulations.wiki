@@ -154,6 +154,7 @@ Notes:
 * Can it index our regulation text and provide helpful results?
   * Our results are limited to subpart pages, so we can’t really compare them to the live site, because we need section-level results to have relevant results.
     * We would need to give it section pages in the site map.
+    * We would need to give the section pages in the rss feed
   * Our HTML page titles only give the part number and subpart letter, not any keywords, which isn’t sufficient context for search results. We’d need to change this if we were sticking with this kind of search.
     * In our current search results, we provide the part name and section name, which are both very helpful.
 * If you search for a citation, does it return that citation as the top result?

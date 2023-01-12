@@ -78,13 +78,17 @@ We have two kinds of items in our database:
 
 When you view a regulation page on eRegulations, the website "caches" the supplemental content for that page - in other words, it saves a copy of the list in a tiny file on your computer (as part of a hidden browser storage folder). That tiny cache file expires (gets automatically deleted) when it's 8 hours old, so people should see fresh data at least once a day.
 
+How to bypass the cache:
+* You can open an incognito window to see new material: Ctrl-Shift-N (Windows) or Command-Shift-N (mac OS) in Chrome or Edge.
+* You can go to our cache-clearing tool (add /cache/ to the end of our URL, like this: `https://example.com/cache/`), scroll to the end, and choose "delete all cache items".
+
 Pros: 
 
 * If you view a page and then refresh it or load it again in a little while, the supplemental content loads instantly. This is intended to be a good experience for users doing research, especially anyone on a slower internet connection.
 
 Cons:
 
-* When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache. You can open an incognito window to see the new material: Ctrl-Shift-N (Windows) or Command-Shift-N (mac OS) in Chrome or Edge.
+* When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache.
 * A user doing research may not see brand-new links until their next work day.
 
 It is easy for the devs to adjust the length of time for caching, for example to change it from 8 hours to 1 hour or 1 day.
@@ -139,9 +143,3 @@ Each item has an item ID and some combination of the following aspects (all are 
 * Category [such as "State Health Official (SHO) Letter"]
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
 * Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
-
-## Synonym list
-
-Here are our guidelines for expanding the synonym list that supports our search feature:
-
-* Capitalize when [tbd]

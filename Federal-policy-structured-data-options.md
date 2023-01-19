@@ -1,4 +1,4 @@
-What are all our options for APIs, XML downloads, and structured permalinks for US federal policy documents, available from official government websites?
+What are options for APIs, XML downloads, and structured permalinks for US federal policy documents, available from official government websites?
 
 Todo: https://www.govinfo.gov/developers
 
@@ -46,4 +46,4 @@ Documentation:
 
 ## Subregulatory guidance
 
-I don't know of any APIs for this, other than ours, at any agency??
+I don't know of any APIs for this other than ours.

@@ -4,6 +4,10 @@ This is an outline of core policy content work for this instance of eRegulations
 
 We want to focus on including parts that are relevant and important to CMCS staff.
 
+Potential analyses we could do to help us prioritize parts:
+* Which out-of-scope regulation parts are most frequently referenced in the text of our current in-scope regulations?
+* Which out-of-scope regulation parts are most frequently listed as locations for our in-scope resources, especially Federal Register documents?
+
 For State Officers and other DSS staff:
 * 45 CFR 75 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards
 * 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)

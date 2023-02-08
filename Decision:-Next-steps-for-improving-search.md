@@ -183,6 +183,9 @@ We'd need to do these things for a second iteration that would enable better tes
 * Get indexing of supplemental content working
 * Turn off video and FR results
 
+#### Additional info as of February 2023
+
+We researched whether we could use search.gov to index the contents of resources. [Notes.](https://docs.google.com/document/d/1diBAMXINuzq3pFbTOT4gKKpqZCvcP_oIfLTShwz5L1Q/edit#heading=h.ki9dyesrmubv)
 
 ## Decision
 

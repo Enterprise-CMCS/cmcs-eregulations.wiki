@@ -1,5 +1,7 @@
 _Note (August 2021): We were working on this feature concept in February 2021 and decided to postpone it! The pre-existing open source eRegs code that we started with had an automated method for identifying and displaying definitions for key terms, but the more we studied it, the more we realized that this method was not going to be sufficiently accurate for CMCS eRegs. Easy access to definitions was also relatively low on the priority list for most of the CMCS staff we talked to - helpful, but not essential. So we paused on this concept instead of pursuing it during the pilot phase._
 
+_Note (February 2023): We also did an experiment a while back to add terms & definitions as supplemental content in 42 CFR 435. We didn't have a way to keep those items up-to-date, so we've marked them unapproved in our supplemental content database._
+
 # Description
 
 In scope: words defined in the reg itself.

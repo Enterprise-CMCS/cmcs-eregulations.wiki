@@ -7,6 +7,7 @@ See also: https://usgpo.github.io/innovation/resources/
 ## Bills
 
 * [API for bills, summaries of bills, etc](https://api.congress.gov/) - Congress.gov
+* [Statute Compilations](https://www.govinfo.gov/app/collection/comps), [Public and Private Laws](https://www.govinfo.gov/app/collection/plaw), [Statutes at Large](https://www.govinfo.gov/app/collection/statute) - some of which are in the [GovInfo Link Service](https://www.govinfo.gov/link-docs/) - GovInfo
 
 ## Statute
 

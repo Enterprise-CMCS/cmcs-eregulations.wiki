@@ -7,6 +7,8 @@ Suggested things to consider when you're working on an aspect of eRegulations or
 
 ### Regulation text
 
+See also: [special cases in reg parts in scope](https://docs.google.com/document/d/1bofOOrjC46Lai3thcfjakfEF1Hpip1wpiysmBe1rZFk/edit).
+
 * The first section in part 400 is in the second subpart, not the first
 * Orphan sections
 * Reserved section - single

@@ -1,10 +1,5 @@
 Suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more.
 
-### Infrastructure
-
-* Storybook
-* API documentation page
-
 ### Regulation text
 
 See also: [special cases in reg parts in scope](https://docs.google.com/document/d/1bofOOrjC46Lai3thcfjakfEF1Hpip1wpiysmBe1rZFk/edit).
@@ -28,6 +23,10 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Resources associated with sections that no longer exist
 * Resources associated with sections outside of our scope
 * Reserved sections that have resources
+* Resources that don't have:
+  * Date (such as statute)
+  * Name (such as CIBs)
+  * Description
 
 ### Website aspects
 
@@ -39,3 +38,8 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Bigger screen size
 * Accessibility - keyboard navigation
 * Accessibility - screenreader navigation
+
+### Infrastructure
+
+* Storybook
+* API documentation page

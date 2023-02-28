@@ -36,6 +36,8 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Link to a specific paragraph within a section
 * Print mode
 * History mode
+* Search
+  * Highlights in regulation text search results
 * Smaller screen size (such as low-resolution laptop screen)
 * Bigger screen size
 * Accessibility - keyboard navigation

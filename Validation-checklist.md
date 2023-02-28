@@ -20,8 +20,10 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Federal Register items
 * Other supplemental content items
 * Sidebar empty states
-* Resources associated with sections that no longer exist
-* Resources associated with sections outside of our scope
+* Resources associated with:
+  * Sections that no longer exist
+  * Sections outside of our scope
+  * A large number of associated locations, like 43 FR 2413 and 43 FR 45176
 * Reserved sections that have resources
 * Resources that don't have:
   * Date (such as statute)

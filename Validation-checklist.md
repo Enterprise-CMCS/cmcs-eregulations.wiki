@@ -38,7 +38,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * History mode
 * Search
   * Highlights in regulation text search results
-  * Special characters in search queries: `!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~`
+  * Special characters in search queries: ` !"#$%&'()*+,-./:;<=>?@[\]^_{|}~ `
 * Smaller screen size (such as low-resolution laptop screen)
 * Bigger screen size
 * Accessibility - keyboard navigation

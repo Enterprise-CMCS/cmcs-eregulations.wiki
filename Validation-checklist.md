@@ -32,6 +32,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Website aspects
 
+* "Jump to" part and section (should only accept numbers)
 * Link to a specific section
 * Link to a specific paragraph within a section
 * Print mode

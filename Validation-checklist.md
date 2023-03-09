@@ -14,6 +14,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Tables
 * Footnotes
 * Formulas
+* Multi-level indented paragraphs
 
 ### Resources
 

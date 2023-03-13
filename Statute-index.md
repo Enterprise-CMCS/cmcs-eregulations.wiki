@@ -18,4 +18,4 @@ These citation links go to the [U.S. Code website](https://uscode.house.gov/) op
 
 > The online versions of the Code on this website are produced using the same database that is maintained by the Office of the Law Revision Counsel and from which the Government Publishing Office (GPO) prints volumes of the United States Code.
 
-This office also provides [specific details about the currency of this website](https://uscode.house.gov/currency/currency.shtml).
+This office also provides [specific details about the currency of their U.S. Code pages](https://uscode.house.gov/currency/currency.shtml).

@@ -1,4 +1,4 @@
-Just an example.
+## Example table of contents
 
 See also: [up-to-date Social Security Act](https://www.govinfo.gov/app/details/COMPS-8765/)
 
@@ -9,6 +9,8 @@ See also: [up-to-date Social Security Act](https://www.govinfo.gov/app/details/C
 | Section 1902 | [42 U.S.C. 1396a. State plans for medical assistance](https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396a) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2021-title42/USCODE-2021-title42-chap7-subchapXIX-sec1396a) Aug. 14, 1935, ch. 531, title XIX, §1902 | 
 | Section 1903 | [42 U.S.C. 1396b. Payments to States](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1396b&num=0&edition=prelim) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2021-title42/USCODE-2021-title42-chap7-subchapXIX-sec1396b) Aug. 14, 1935, ch. 531, title XIX, §1903 |
 | Section 1905 | [42 U.S.C. 1396d. Definitions](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1396d&num=0&edition=prelim) |  |
+
+## For methodology/about page
 
 ### Statute citation links
 

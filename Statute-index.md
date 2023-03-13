@@ -1,6 +1,6 @@
 Just an example.
 
-See also: https://www.govinfo.gov/app/details/COMPS-8765/
+See also: [up-to-date Social Security Act](https://www.govinfo.gov/app/details/COMPS-8765/)
 
 | Social Security Act | United States Code | GovInfo details |
 |---|---|---|

@@ -1,5 +1,7 @@
 Just an example.
 
+See also: https://www.govinfo.gov/app/details/COMPS-8765/
+
 | Social Security Act | United States Code | GovInfo details |
 |---|---|---|
 | Section 1900 | [42 U.S.C. 1396. Medicaid and CHIP Payment and Access Commission](https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2021-title42/USCODE-2021-title42-chap7-subchapXIX-sec1396/summary) Aug. 14, 1935, ch. 531, title XIX, §1900 |

@@ -33,7 +33,9 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Website aspects
 
-* "Jump to" part and section (should only accept numbers)
+* "Jump to" part and section
+  * Enter weird characters (should only accept numbers)
+  * Enter section that doesn't exist
 * Link to a specific section
 * Link to a specific paragraph within a section
 * Print mode

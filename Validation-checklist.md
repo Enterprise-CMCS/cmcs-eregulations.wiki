@@ -50,5 +50,6 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Infrastructure
 
+* Error pages (404, 500)
 * Storybook
 * API documentation page

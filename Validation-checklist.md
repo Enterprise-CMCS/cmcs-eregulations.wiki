@@ -43,13 +43,14 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Search
   * Highlights in regulation text search results
   * Special characters in search queries: ` ! " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { | } ~ `
+  * Links to regulation sections in search results
 * Smaller screen size (such as low-resolution laptop screen)
 * Bigger screen size
+* Error pages (404, 500)
 * Accessibility - keyboard navigation
 * Accessibility - screenreader navigation
 
 ### Infrastructure
 
-* Error pages (404, 500)
 * Storybook
 * API documentation page

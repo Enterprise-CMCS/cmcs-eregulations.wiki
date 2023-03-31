@@ -18,8 +18,8 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Resources
 
-* Federal Register items
-* Other supplemental content items
+* Federal Register items in sidebars, including groups
+* Other supplemental content items in sidebars
 * Sidebar empty states
 * Resources associated with:
   * Sections that no longer exist

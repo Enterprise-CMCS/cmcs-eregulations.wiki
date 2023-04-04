@@ -117,7 +117,7 @@ By default, content items are sorted by most recent first for all items with dat
 We add and update categories as we work on the content; the following list is an example.
 
 * Statutes
-* Federal Register Documents (groups of documents, sorted by most-recently-updated group)
+* Federal Register Documents (groups of documents, sorted in date order by the most-recently-published document that each group contains)
 * Related Regulations
 * Subregulatory Guidance
   * State Medicaid Director Letter (SMDL)

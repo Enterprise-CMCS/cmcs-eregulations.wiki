@@ -110,25 +110,28 @@ Subcategories contain items. (We have the option to have sub-sub-categories, but
 
 ### Category hierarchy
 
-The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We add and update categories as we work on the content; the following list is an example.
+The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness.
 
-* Statutes (alphabetical order)
+Each category and subcategory may have its own ideal sorting order. By default, items are sorted by most recent first for all items with dates, then items without dates in alphanumeric order (similar to [call numbers in a library](https://lib.arizona.edu/call-number-tutorial)).
+
+We add and update categories as we work on the content; the following list is an example.
+
+* Statutes
 * Federal Register Documents (most recent first, sorted by final rule)
-* Related Regulations (numerical order)
-* Subregulatory Guidance (most recent first for items with dates, then items without dates in alphabetical order)
+* Related Regulations
+* Subregulatory Guidance
   * State Medicaid Director Letter (SMDL)
   * State Health Official Letter (SHO)
   * CMCS Informational Bulletin (CIB)
   * Frequently Asked Questions (FAQs)
   * State Medicaid Manual (SMM)
-* Implementation Resources (most recent first for items with dates, then items without dates in alphabetical order)
+* Implementation Resources
   * State Plan Amendment Resources
   * Technical Assistance for States
   * Templates
   * Toolkits
   * Waiver Resources
   * Other Resources
-* Terms (alphabetical order)
 
 ### Configuration of categories and subcategories
 
@@ -149,7 +152,7 @@ If there are sections or subparts in the admin panel that didn’t exist in the 
 
 #### Configuration of subpart and section info
 
-Under "Parser Configuration", we can add parts and declare whether the parser should do one or more of these things with that part:
+Under "Parser Configuration", we can add parts from any title and declare whether the parser should do one or more of these things with that part:
 
 * Upload the regulation text (so that the part displays in our Table of Contents, people can read it within eRegulations, etc.)
 * Upload "locations" (add the subpart and section info to our admin panel, allowing us to associate documents with those locations)

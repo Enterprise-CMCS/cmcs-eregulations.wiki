@@ -4,6 +4,8 @@ To add in: https://www.govinfo.gov/developers
 
 See also: https://usgpo.github.io/innovation/resources/
 
+And: https://www.law.cornell.edu/rio/citation/67_FR_41094
+
 ## Bills
 
 * [API for bills, summaries of bills, etc](https://api.congress.gov/) - Congress.gov

@@ -112,7 +112,7 @@ Subcategories contain items. (We have the option to have sub-sub-categories, but
 
 The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness.
 
-Each category and subcategory may have its own ideal sorting order. By default, items are sorted by most recent first for all items with dates, then items without dates in alphanumeric order (similar to [call numbers in a library](https://lib.arizona.edu/call-number-tutorial)).
+Each category and subcategory may have its own ideal sorting order. By default, items are sorted by most recent first for all items with dates, then items without dates in alphanumeric order. (For an example of alphanumeric order, see [call numbers in a library](https://lib.arizona.edu/call-number-tutorial).)
 
 We add and update categories as we work on the content; the following list is an example.
 

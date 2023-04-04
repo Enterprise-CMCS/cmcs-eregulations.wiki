@@ -168,3 +168,7 @@ Each item has an item ID and some combination of the following aspects (all are 
 * Category [such as "State Health Official (SHO) Letter"]
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
 * Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
+
+### Index of documents
+
+We have an index of all resources in RSS feed format, including supplemental content and FR rules. To see it, add /latest/feed/ to the end of our URL, like this: `https://example.com/latest/feed/`). This is a machine-readable format that we use in our search system.

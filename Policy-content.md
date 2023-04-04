@@ -69,9 +69,10 @@ _For reference for the team._
 We have two kinds of items in our database:
 
 * **Federal Register documents**
-  * Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are marked "unapproved" until a SME checks them and approves them. 
+  * Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are automatically marked "approved", since the parser does a good job at importing accurate info for new documents.
   * We also use the FR API information to automatically associate new documents with any existing "group" of related documents (such as associating a Final Rule with its NPRM).
     * Our system uses each document's docket number to automatically group related items together, although the RIN could serve this function as well.
+    * Our admin panel allows us to customize the grouping, because sometimes the FR has clerical errors that prevent automatic grouping. Older documents are also less consistent about docket numbers - some have no docket number - so we need to manually group those documents.
   * The FR API includes most CMS FR documents from present to 1994. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing locations. We also corrected a lot of the "groups" by hand.
   * We manually entered all the documents in our database dated before 1994, including locations.
 * **Supplemental content documents**

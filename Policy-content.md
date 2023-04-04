@@ -169,7 +169,7 @@ Each item has an item ID and some combination of the following aspects (all are 
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
 * Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
 
-We currently allow multiple items to have the same URL.
+We currently allow multiple items to have the same URL. We also allow items to be saved without a URL. We may need to enforce that items have unique URLs.
 
 ### Index of documents
 

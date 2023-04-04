@@ -109,7 +109,7 @@ Subcategories contain items. (We have the option to have sub-sub-categories, but
 
 ### Category hierarchy
 
-The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We are adding and updating categories as we work on the content; the following list is an example.
+The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness. Each category and subcategory may have its own ideal sorting order. We add and update categories as we work on the content; the following list is an example.
 
 * Statutes (alphabetical order)
 * Federal Register Documents (most recent first, sorted by final rule)
@@ -120,7 +120,7 @@ The top-level categories and subregulatory guidance subcategories should be arra
   * CMCS Informational Bulletin (CIB)
   * Frequently Asked Questions (FAQs)
   * State Medicaid Manual (SMM)
-* Implementation Resources (alphabetical order)
+* Implementation Resources (most recent first for items with dates, then items without dates in alphabetical order)
   * State Plan Amendment Resources
   * Technical Assistance for States
   * Templates
@@ -128,6 +128,13 @@ The top-level categories and subregulatory guidance subcategories should be arra
   * Waiver Resources
   * Other Resources
 * Terms (alphabetical order)
+
+Our admin panel enables team members to:
+
+* Create, rename, and delete categories and subcategories
+* Associate a subcategory with a parent category
+* Add text descriptions for categories, to be displayed under the category name (subcategories don't display descriptions)
+* Determine the placement of a category or subcategory in the list, by giving it a numerical value for its order (for example, a category with a weight of "1" would show up first in the list, and a category with a weight of "1000" would show up last)
 
 ### Creation of subpart and section info
 

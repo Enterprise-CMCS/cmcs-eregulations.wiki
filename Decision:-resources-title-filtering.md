@@ -32,4 +32,4 @@ What should the filtering behavior be?
 
 For the "related sections" list on each resource item, we have an existing special behavior: hide all subparts & sections that aren't part of our site. For example, an item can be associated with parts in Title 42 and 45 that our site doesn't contain, but we don't want to display those locations in search results, because they're probably less relevant to the reader.
 
-If you filter by Title X, you see results that are associated with any part in Title X, even if those parts are not in our site (so those locations are not displayed).
+If you filter by Title X, you see results that are associated with any part in Title X, even if those parts are not in our site (so those locations are not displayed in the "related sections" list).

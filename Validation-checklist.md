@@ -40,6 +40,8 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Link to a specific paragraph within a section
 * Print mode
 * History mode
+* Resources page
+  * Download CSV
 * Search
   * Highlights in regulation text search results
   * Special characters in search queries: ` ! " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { | } ~ `

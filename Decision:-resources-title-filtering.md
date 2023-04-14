@@ -8,7 +8,7 @@
 
 ## Background/context
 
-We built out the resources page for working with Title 42 parts only. Now that we're adding Title 45 parts, we need to accommodate selecting Title 45 parts. This should work if you're starting from the resources page, and it should work if you click a "search these resources" button on a Title 45 subpart or section.
+We built out the resources page for working with Title 42 parts only. Now that we're adding Title 45 parts, we need to accommodate selecting Title 45 parts. We wanted this to work if you're starting from the resources page, or if you click a "search these resources" button on a Title 45 subpart or section.
 
 ## Core questions
 

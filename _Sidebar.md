@@ -31,6 +31,7 @@
 * [[Decision: Empty states for supplemental content]]
 * [[Decision: Next steps for improving search]]
 * [[Decision: How to display reserved locations]]
+* [[Decision: resources title filtering]]
 
 ### User research
 * [[Fundamental needs and preferences]]

@@ -12,7 +12,7 @@ We built out the resources page for working with Title 42 parts only. Now that w
 
 ## Core questions
 
-What should the behavior be?
+What should the filtering behavior be?
 
 ## Decision
 

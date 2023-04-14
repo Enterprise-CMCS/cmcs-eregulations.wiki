@@ -16,7 +16,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Formulas
 * Multi-level indented paragraphs
 
-### Resources
+### Resource items
 
 * Federal Register items in sidebars, including groups
 * Other supplemental content items in sidebars
@@ -40,12 +40,11 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Link to a specific paragraph within a section
 * Print mode
 * History mode
-* Resources page
-  * Download CSV
 * Search
   * Highlights in regulation text search results
   * Special characters in search queries: ` ! " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { | } ~ `
   * Links to regulation sections in search results
+  * [For searching resources only] Download CSV
 * Smaller screen size (such as low-resolution laptop screen)
 * Bigger screen size
 * Error pages (404, 500)

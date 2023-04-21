@@ -8,7 +8,9 @@
 
 ## Background/context
 
-We have two options for resources search, and each has significant benefits but significant limitations.
+We need to improve our resources search system, because it is currently only meeting some user needs.
+
+We have two technologies we can use for resources search, and each has significant benefits but significant limitations.
 
 ## Core questions
 
@@ -34,8 +36,9 @@ Pros:
 
 Cons:
 
+* **Many organic queries return zero or few results, even when we have documents with contents that contain the query keywords.**
 * Because search is limited to document metadata, not the text of the documents, this search is not comprehensive.
-* This search frequently does not produce the results that our users are looking for. Many organic queries return zero or few results.
+* This search frequently does not produce the results that our users are looking for.
 
 ### Search.gov
 
@@ -48,17 +51,20 @@ Pros:
 
 Cons:
 
+* **Many organic queries return zero or few results, even when we have documents with descriptions and contents that contain the query keywords.**
 * The Search.gov team does not plan to do substantial work on this tool this quarter.
-* It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results.
-* Some search.gov queries produce 0 results, even though we have documents relevant to those keywords and metadata search can return those results. This is not acceptable to our users, because they need comprehensive results.
+* It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a huge problem because our users need comprehensive results.
 * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
 * It indexes navigation areas for the Federal Register and other websites, so it produces a lot of irrelevant results if you 
 
 ## Things we need to decide + options for them
 
+Can we draw on the best of both search systems?
 
-
+Theoretically, if you combine the results from both systems, you can get relevant *and* comprehensive results.
 
 ## Decision
+
+
 
 ## Consequences

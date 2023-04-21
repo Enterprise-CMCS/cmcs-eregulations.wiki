@@ -184,8 +184,9 @@ Manual QA:
 
 * Download as spreadsheet, sort A-Z and Z-A by each of the various columns, see if anything is missing or inconsistent.
 * Are there any "null"s that shouldn't be nulls?
+* Run in through a broken link checker - are there any broken links?
 
-We've removed:
+We've manually removed:
 
 * Duplicate items (multiple items with the same URL)
 * Hidden Unicode control characters
@@ -196,6 +197,6 @@ We may still need to systematically re-process:
 
 * Curly quotes
 * Curly apostrophes `’`
-* Em dashes and en dashes `—`
-* Copyright symbols
+* Em dashes and en dashes `—` (may also need to make sure they have spaces around them, to ensure searchability)
+* Copyright and registered trademark symbols `®`
 * Section symbols

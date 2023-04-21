@@ -8,6 +8,10 @@
 
 ## Background/context
 
+Outside of the regulation text itself, CMCS policy staff need to find and reference policy information in a wide variety of other materials that are hosted on many websites, including rules (federalregister.gov), statute (uscode.house.gov; govinfo.gov; congress.gov), subregulatory guidance and implementation resources (medicaid.gov), and other informational materials (cms.gov; hhs.gov; gao.gov). It can take a lot of experience and time to find what you need. People also sometimes use unreliable websites when they don't have experience with better options.
+
+We're trying to reduce their burden by providing a unified "one stop shop" search experience for relevant materials across official websites. We've already made a curated, annotated, cross-referenced list of about 2600 resources.
+
 We need to improve our resources search system, because it is currently only meeting some user needs.
 
 We have two technologies we can use for resources search, and each has significant benefits but significant limitations.

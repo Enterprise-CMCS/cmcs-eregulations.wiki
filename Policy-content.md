@@ -184,7 +184,7 @@ Manual QA:
 
 * Download as spreadsheet, sort A-Z and Z-A by each of the various columns, see if anything is missing or inconsistent.
 * Are there any "null"s that shouldn't be nulls?
-* Run in through a broken link checker - are there any broken links?
+* Run it through a broken link checker - are there any broken links?
 
 We've manually removed:
 

@@ -32,6 +32,7 @@
 * [[Decision: Next steps for improving search]]
 * [[Decision: How to display reserved locations]]
 * [[Decision: resources title filtering]]
+* [[Decision: How to handle resources search]]
 
 ### User research
 * [[Fundamental needs and preferences]]

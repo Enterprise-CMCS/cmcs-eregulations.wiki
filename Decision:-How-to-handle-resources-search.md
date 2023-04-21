@@ -42,7 +42,7 @@ Pros:
 
 * It produces highly relevant results for many organic searches.
 * It reliably produces results from our complete index of documents.
-* We are able to control the metadata that we're searching. For example, we have many links to extremely long PDFs of old Federal Register documents, which were scanned and may not even be OCRed. We hand-wrote the metadata for those documents, and we index that metadata, so our search consistently returns those results when they match query keywords.
+* We are able to control the metadata that we're searching. For example, we have many links to extremely long PDFs of old Federal Register documents, which were scanned and may not even be OCRed. We hand-copied the descriptions for those documents into our database, and we index that metadata, so our search consistently returns those results when their descriptions match query keywords.
 
 Cons:
 
@@ -63,9 +63,9 @@ Cons:
 
 * Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords.
 * The Search.gov team does not plan to do substantial work on this tool this quarter.
-* It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a huge problem because our users need comprehensive results.
+* It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a big problem because our users need comprehensive results.
 * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
-* It indexes navigation areas for the Federal Register and other websites, so it produces a lot of irrelevant results if you 
+* It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
 
 ## Things we need to decide + options for them
 

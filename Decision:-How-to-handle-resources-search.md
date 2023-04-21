@@ -69,6 +69,8 @@ How do we best meet our user needs?
 
 These systems have complementary strengths and weaknesses. Theoretically, if you combine the results from both systems, you can get relevant and comprehensive results.
 
+Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
+
 ## Decision
 
 

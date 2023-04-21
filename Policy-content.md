@@ -175,3 +175,27 @@ We currently allow multiple items to have the same URL. We also allow items to b
 ### Index of documents
 
 We have an index of all resources in RSS feed format, including supplemental content and FR rules. To see it, add /latest/feed/ to the end of our URL, like this: `https://example.com/latest/feed/`). This is a machine-readable format that we use in our search system.
+
+### Data cleanup
+
+Data is easier to process and search if it's tidy.
+
+Manual QA:
+
+* Download as spreadsheet, sort A-Z and Z-A by each of the various columns, see if anything is missing or inconsistent.
+* Are there any "null"s that shouldn't be nulls?
+
+We've removed:
+
+* Duplicate items (multiple items with the same URL)
+* Hidden Unicode control characters
+* Newlines
+* Double spaces
+
+We may still need to systematically re-process:
+
+* Curly quotes
+* Curly apostrophes `’`
+* Em dashes and en dashes `—`
+* Copyright symbols
+* Section symbols

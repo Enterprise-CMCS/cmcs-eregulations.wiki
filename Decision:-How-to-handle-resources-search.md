@@ -30,8 +30,8 @@ Using Postgres search, we return results from our collection of document names a
 
 Pros:
 
-* This method produces highly relevant results for many queries.
-* We reliably produce results from our complete index of documents.
+* It produces highly relevant results for many organic searches.
+* It reliably produces results from our complete index of documents.
 * We are able to control the metadata that we're searching. For example, we have many links to extremely long PDFs of old Federal Register documents, which were scanned and may not even be OCRed. We hand-wrote the metadata for those documents, and we index that metadata, so our search consistently returns those results when they match query keywords.
 
 Cons:
@@ -46,12 +46,12 @@ Search.gov tries to index the full text of our complete collection of document l
 
 Pros:
 
+* It produces relevant results for many organic searches that produce 0 results with metadata search.
 * The Search.gov team plans to eventually improve this tool.
-* This system produces great results for many organic searches that produce 0 results with metadata search. In many cases, it is more comprehensive
 
 Cons:
 
-* **Many organic queries return zero or few results, even when we have documents with descriptions and contents that contain the query keywords.**
+* Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords.
 * The Search.gov team does not plan to do substantial work on this tool this quarter.
 * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a huge problem because our users need comprehensive results.
 * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
@@ -59,9 +59,9 @@ Cons:
 
 ## Things we need to decide + options for them
 
-Can we draw on the best of both search systems?
+How do we best meet our user needs?
 
-Theoretically, if you combine the results from both systems, you can get relevant *and* comprehensive results.
+These systems have complementary strengths and weaknesses. Theoretically, if you combine the results from both systems, you can get relevant *and* comprehensive results.
 
 ## Decision
 

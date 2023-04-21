@@ -24,7 +24,7 @@ When searching guidance, rules, and other subregulatory or supplemental material
 
 "Relevant" means: When a user enters a query and looks at the top results, those documents should be substantially related to the topic described in the query. Lower results should be moderately related to the query. In other words: if we have anything in our collection that answers their question or provides what they're looking for, it should be in the top results.
 
-"Comprehensive" means: When a user enters a query, our search system returns results from across our entire collection of resources, and the system returns results matching anything in the entire document text. No documents in our collection are omitted from the search.
+"Comprehensive" means: When a user enters a query, our search system returns results from across our entire collection of resources. Within our entire collection, the system looks for the query words in the entire document text. No documents in our collection are omitted from the search.
 
 Reference materials: [supplemental content search stories on Dovetail](https://macbis.dovetailapp.com/insights/eRegulations-supplemental-content-search-stories-5KvLPNlGX6G1uNZHwxzJvv), [some quotes about related needs](https://macbis.dovetailapp.com/tags/5HvSMfBjwHFGiQqYVJQt9B#v=ewAiAHEAIgA6ACIAIgB9AA), [comparison of results for recent searches](https://docs.google.com/spreadsheets/d/1SgJBPHSVCcPY29UCYztyGOOh7cS5T4muSgTvoP6xu68/edit#gid=941199007).
 

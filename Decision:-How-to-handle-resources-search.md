@@ -36,7 +36,7 @@ Pros:
 
 Cons:
 
-* **Many organic queries return zero or few results, even when we have documents with contents that contain the query keywords.**
+* Many organic queries return zero or few results, even when we have documents with contents that contain the query keywords.
 * Because search is limited to document metadata, not the text of the documents, this search is not comprehensive.
 * This search frequently does not produce the results that our users are looking for.
 

@@ -38,7 +38,7 @@ Documentation:
 
 * RIN data in XML - RegInfo.gov - not sure if documented - example: https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18&operation=OPERATION_EXPORT_XML ([page where that's linked](https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18)). Resources: [XML reports for rules under review](https://www.reginfo.gov/public/do/XMLReportList) + [Unified Agendas](https://www.reginfo.gov/public/do/eAgendaXmlReport).
 
-### Federal register issues
+### Federal Register issues
 * [Library of Congress collection of scans back to 1936](https://www.loc.gov/collections/federal-register/) is probably available via [LoC APIs](https://www.loc.gov/apis/).
 
 ### Comments on documents

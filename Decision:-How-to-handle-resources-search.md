@@ -26,6 +26,8 @@ When searching guidance, rules, and other subregulatory or supplemental material
 
 "Comprehensive" means: When a user enters a query, our search system returns results from across our entire collection of resources. Within our entire collection, the system looks for the query words in the entire document text. No documents in our collection are omitted from the search.
 
+We don't have to provide a perfect search system. But if we're going to change our search system, it needs to be better than what we already provide.
+
 Reference materials: [supplemental content search stories on Dovetail](https://macbis.dovetailapp.com/insights/eRegulations-supplemental-content-search-stories-5KvLPNlGX6G1uNZHwxzJvv), [some quotes about related needs](https://macbis.dovetailapp.com/tags/5HvSMfBjwHFGiQqYVJQt9B#v=ewAiAHEAIgA6ACIAIgB9AA), [comparison of results for recent searches](https://docs.google.com/spreadsheets/d/1SgJBPHSVCcPY29UCYztyGOOh7cS5T4muSgTvoP6xu68/edit#gid=941199007).
 
 ### In-house metadata search

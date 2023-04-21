@@ -185,6 +185,7 @@ Manual QA:
 * Download as spreadsheet, sort A-Z and Z-A by each of the various columns, see if anything is missing or inconsistent.
 * Are there any "null"s that shouldn't be nulls?
 * Run it through a broken link checker - are there any broken links?
+* Check for links to non-.gov websites. Is it a legitimate government website or publication? For example, is it an official CMS sites that are run by contractors, such as [PASRR Technical Assistance Center](https://www.pasrrassist.org/) or [ResDAC](https://resdac.org/)?
 
 We've manually removed:
 

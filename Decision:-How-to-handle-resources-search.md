@@ -1,0 +1,64 @@
+| Thing | Info |
+|-|-|
+| Relevant features | Search |
+| Date started | 2024-04-19 |
+| Date finished | |
+| Decision status | Working on it |
+| Summary of outcome |  |
+
+## Background/context
+
+We have two options for resources search, and each has significant benefits but significant limitations.
+
+## Core questions
+
+How do we provide a search experience that meets our user needs?
+
+## What we know
+
+### User needs
+
+When searching guidance, rules, and other subregulatory or supplemental materials, policy researchers need relevant and comprehensive search results.
+
+Reference materials: [supplemental content search stories on Dovetail](https://macbis.dovetailapp.com/insights/eRegulations-supplemental-content-search-stories-5KvLPNlGX6G1uNZHwxzJvv), [some quotes about related needs](https://macbis.dovetailapp.com/tags/5HvSMfBjwHFGiQqYVJQt9B#v=ewAiAHEAIgA6ACIAIgB9AA), [comparison of results for recent searches](https://docs.google.com/spreadsheets/d/1SgJBPHSVCcPY29UCYztyGOOh7cS5T4muSgTvoP6xu68/edit#gid=941199007).
+
+### In-house metadata search
+
+Using Postgres search, we return results from our collection of document names and descriptions.
+
+Pros:
+
+* This method produces highly relevant results for many queries.
+* We reliably produce results from our complete index of documents.
+* We are able to control the metadata that we're searching. For example, we have many links to extremely long PDFs of old Federal Register documents, which were scanned and may not even be OCRed. We hand-wrote the metadata for those documents, and we index that metadata, so our search consistently returns those results when they match query keywords.
+
+Cons:
+
+* Because search is limited to document metadata, not the text of the documents, this search is not comprehensive.
+* This search frequently does not produce the results that our users are looking for. Many organic queries return zero or few results.
+
+### Search.gov
+
+Search.gov tries to index the full text of our complete collection of document links.
+
+Pros:
+
+* The Search.gov team plans to eventually improve this tool.
+* This system produces great results for many organic searches that produce 0 results with metadata search. In many cases, it is more comprehensive
+
+Cons:
+
+* The Search.gov team does not plan to do substantial work on this tool this quarter.
+* It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results.
+* Some search.gov queries produce 0 results, even though we have documents relevant to those keywords and metadata search can return those results. This is not acceptable to our users, because they need comprehensive results.
+* It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
+* It indexes navigation areas for the Federal Register and other websites, so it produces a lot of irrelevant results if you 
+
+## Things we need to decide + options for them
+
+
+
+
+## Decision
+
+## Consequences

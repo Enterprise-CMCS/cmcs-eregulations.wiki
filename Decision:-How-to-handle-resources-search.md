@@ -1,6 +1,6 @@
 | Thing | Info |
 |-|-|
-| Relevant features | Search |
+| Relevant features | [Full-text resources search](https://jiraent.cms.gov/browse/EREGCSC-1768) |
 | Date started | 2024-04-19 |
 | Date finished | |
 | Decision status | Working on it |
@@ -14,7 +14,7 @@ We have two technologies we can use for resources search, and each has significa
 
 ## Core questions
 
-How do we provide a search experience that meets our user needs?
+How do we provide a resources search experience that meets most of our user needs?
 
 ## What we know
 
@@ -40,7 +40,7 @@ Cons:
 * Because search is limited to document metadata, not the text of the documents, this search is not comprehensive.
 * This search frequently does not produce the results that our users are looking for.
 
-### Search.gov
+### Search.gov full-text search
 
 Search.gov tries to index the full text of our complete collection of document links.
 

@@ -61,12 +61,14 @@ Pros:
 
 Cons:
 
-* Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords.
+* Comprehensiveness issues:
+   * Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords.
    * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a big problem because our users need comprehensive results.
-   * **We don't fully understand why this is happening.**
+   * **We don't fully understand why this is happening.** See "What we don't know" below for opportunities to learn more.
+* Relevance issues:
+   * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
+   * It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
 * The Search.gov team does not plan to do substantial work on this tool this quarter.
-* It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
-* It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
 
 ### Organizational context
 

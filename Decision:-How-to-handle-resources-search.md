@@ -62,10 +62,20 @@ Pros:
 Cons:
 
 * Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords.
+   * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a big problem because our users need comprehensive results.
+   * **We don't fully understand why this is happening.**
 * The Search.gov team does not plan to do substantial work on this tool this quarter.
-* It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a big problem because our users need comprehensive results.
 * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
 * It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
+
+### Organizational context
+
+If we wanted to do something in-house with full-text search of resources, we would need to estimate the potential AWS costs of that work and review it with DSG before proceeding. DSG is not likely to approve any significant cost increases.
+
+## What we don't know
+
+* When search.gov indexes Medicaid.gov pages, why does Medicaid.gov often return a 403 error even for pages that work fine otherwise?
+* Why does search.gov not index many of the pages in the RSS feed that we send them?
 
 ## Things we need to decide + options for them
 

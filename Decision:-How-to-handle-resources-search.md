@@ -76,9 +76,14 @@ If we wanted to do something in-house with full-text search of resources, we wou
 
 ## What we don't know
 
+About Search.gov:
 * When search.gov indexes Medicaid.gov pages, why does Medicaid.gov often return a 403 error even for pages that work fine otherwise?
 * Why does search.gov not index many of the pages in the RSS feed that we send them?
+* How long would it take for search.gov to improve this feature that we're using?
+
+Our system:
 * What would be the efforts and costs involved in an alternate option?
+* What would be the maintenance and technical debt implications of a hybrid option?
 
 ## Things we need to decide + options for them
 

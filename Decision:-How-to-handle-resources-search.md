@@ -84,6 +84,8 @@ About Search.gov:
 Our system:
 * What would be the efforts and costs involved in an alternate option?
 * What would be the maintenance and technical debt implications of a hybrid option?
+  * Would this hybrid option make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
+  * If it doesn't end up working well for us, can we rip it out relatively easily and go back to our metadata-only search?
 
 ## Things we need to decide + options for them
 

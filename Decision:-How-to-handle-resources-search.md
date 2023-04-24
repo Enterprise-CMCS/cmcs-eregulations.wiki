@@ -95,16 +95,15 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 ## What we don't know
 
 About Search.gov:
-* When search.gov indexes Medicaid.gov pages, why does Medicaid.gov often return a 403 error even for pages that work fine otherwise?
-  * We're scheduled to learn more about this on Wednesday.
-* Why does search.gov not index many of the pages in the RSS feed that we send them?
-  * We'll try a delete-and-reindex after we learn more about the 403 error issue. We've resolved a lot of issues with our RSS feed since their initial indexing of it!
+* When search.gov tries to index Medicaid.gov documents, why does Medicaid.gov often return a 403 error even for documents available to the public, which prevents indexing of those documents?
+  * We're scheduled to learn more about this on Wednesday. We're hoping we can resolve this.
+* Why does search.gov not index many of the pages in the RSS feed that we send them, especially in the second half of the feed?
+  * We'll try a delete-and-reindex after we learn more about the 403 error issue. We've resolved a lot of issues with our RSS feed since their initial indexing of it, so we're hoping a fresh start will increase the comprehensiveness of their index.
 * How long will it take for search.gov to improve the feature that we're using?
   * Not this quarter, maybe next quarter, but they don't know for sure.
 
 About impacts on our system:
-* What would be the maintenance and technical debt implications of a hybrid option?
-  * We only have a prototype implementation right now; we haven't determined what a production implementation would look like.
+* What would be the maintenance and technical debt implications of a hybrid option? (We only have a prototype implementation right now; we haven't determined what a production implementation would look like.)
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
 * What would be the efforts and costs involved in an alternate option?
@@ -113,7 +112,7 @@ About impacts on our system:
 
 How do we best meet our user needs?
 
-These systems have complementary strengths and weaknesses. Theoretically, if you combine the results from both systems, you can get relevant and comprehensive results.
+The metadata and search.gov systems have complementary strengths and weaknesses. We have an experiment showing that if you combine the results from both systems, you can get relevant and comprehensive results.
 
 Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 
@@ -122,3 +121,4 @@ Could we produce an interim hybrid solution that would hold us over until search
 
 
 ## Consequences
+

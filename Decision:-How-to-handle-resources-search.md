@@ -68,7 +68,7 @@ Cons:
 * Relevance issues:
    * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community.
    * It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
-* The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. It's a less common use case for them.
+* The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website".
 
 ### Organizational context
 

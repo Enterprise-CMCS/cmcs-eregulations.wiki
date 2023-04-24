@@ -24,11 +24,11 @@ How do we provide a resources search experience that meets most of our user need
 
 ### User needs
 
-When searching guidance, rules, and other subregulatory or supplemental materials, policy researchers need relevant and comprehensive search results.
+When searching guidance, rules, and other subregulatory or supplemental materials, policy researchers need **relevant** and **comprehensive** search results.
 
-"Relevant" means: When a user enters a query and looks at the top results, those documents should be substantially related to the topic described in the query. Lower results should be moderately related to the query. In other words: if we have anything in our collection that answers their question or provides what they're looking for, it should be in the top results.
+**Relevant** means: When a user enters a query and looks at the top results, those documents should be substantially related to the topic described in the query. Lower results should be moderately related to the query. In other words: if we have anything in our collection that answers their question or provides what they're looking for, it should be in the top results.
 
-"Comprehensive" means: When a user enters a query, our search system returns results from across our entire collection of resources. Within our entire collection, the system looks for the query words in the entire document text. No documents in our collection are omitted from the search.
+**Comprehensive** means: When a user enters a query, our search system returns results from across our entire collection of resources. Within our entire collection, the system looks for the query words in the entire document text. No documents in our collection are omitted from the search.
 
 We don't have to provide a perfect search system. But before we change our search system, we need to be confident that the change makes it better for most users, most of the time.
 
@@ -40,15 +40,27 @@ Using Postgres search, we return results from our collection of document names a
 
 Pros:
 
-* It produces highly relevant results for many organic searches.
-* It reliably produces results from our complete index of documents.
-* We are able to control the metadata that we're searching. For example, we have many links to extremely long PDFs of old Federal Register documents, which were scanned and may not even be OCRed. We hand-copied the descriptions for those documents into our database, and we index that metadata, so our search consistently returns those results when their descriptions match query keywords.
+* Relevance:
+   * It produces highly relevant results for many organic searches, because if a keyword is in a document name or description, that's a very strong signal that the document is relevant to that keyword.
+   * We control the metadata that we're searching (by editing items in our admin panel), which enables us to improve relevance. Examples:
+      * Some documents, such as older SMDLs, don't have titles in the document, so we write brief descriptions in our admin panel.
+      * If a document title only uses an abbreviation for a term, we can write a modified description that spells out the term and includes the abbreviation as well.
+      * We have many links to extremely long PDFs of old Federal Register documents, which were scanned and may not even be OCRed. We hand-wrote the descriptions for those documents into our database, and we index that metadata, so our search consistently returns those results when their descriptions match query keywords.
+* Comprehensiveness:
+   * It reliably produces results from our complete index of documents.
+* Cost:
+   * This is our existing low-cost solution.
 
 Cons:
 
-* Many organic queries return zero or few results, even when we have documents with contents that contain the query keywords.
-* Because search is limited to document metadata, not the text of the documents, this search is not comprehensive.
-* This search frequently does not produce the results that our users are looking for.
+* Relevance:
+   * None
+
+* Comprehensiveness:
+   * Because search is limited to document metadata, not the text of the documents, this search is not sufficiently comprehensive. Many organic queries return zero or few results, even when we have documents with contents that contain the query keywords, because the keywords are not in the document name or description. This challenge means that this search frequently does not produce the results that our users are looking for.
+
+* Cost:
+   * None
 
 ### Search.gov full-text search
 
@@ -56,38 +68,52 @@ Search.gov tries to index the full text of our complete collection of document l
 
 Pros:
 
-* It produces relevant results for many organic searches that produce 0 results with metadata search.
-* The Search.gov team plans to eventually improve this tool.
+* Relevance:
+   * It produces relevant results for many organic searches that produce 0 results with metadata search.
+
+* Comprehensiveness:
+   * It indexes the complete text of HTML pages, PDFs, Word docs, Excel sheets, and more.
+
+* Cost:
+   * This service is completely free to us, including crawling, document storage, and indexing.
+   * The Search.gov team plans to improve this tool. They have their own engineering team with specialized skill in search engines.
 
 Cons:
 
-* Comprehensiveness issues:
-   * Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords.
-   * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. This is a big problem because our users need comprehensive results.
-   * **We don't fully understand why this is happening.** See "What we don't know" below for opportunities to learn more.
-* Relevance issues:
-   * It has a naive form of stemming that creates some irrelevant matches, such as "communications" for "community".
+* Relevance:
+   * For some queries, such as "postpartum" or "dental", the results have a confusing ranking order -- the top result seems less relevant than the last result (estimated by counting the number of times the term appears in the document compared to its number of pages).
+   * For multi-word queries, the initial results can be mostly irrelevant, even though a quoted search for that phrase generates relevant results.
+   * It has a naive form of stemming that creates irrelevant matches. Example: search for "community first choice" (without quotes) and get results with the term "communications".
    * It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
-* The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website".
 
-### Organizational context
+* Comprehensiveness:
+   * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords. **We don't fully understand why this is happening.** See "What we don't know" below for opportunities to learn more.
+   * It cannot index certain items hosted on sites that block its crawler, mainly MACPro training videos hosted on YouTube and Streamlined Modular Certification Word/Excel documents hosted on GitHub.
+* The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website", so it's a lower priority, but they do plan to improve its relevance calculations (such as by not indexing navigation menus).
 
-If we wanted to do something in-house with full-text search of resources, we would need to estimate the potential AWS costs of that work and review it with DSG before proceeding. DSG is not likely to approve any significant cost increases.
+* Cost:
+  * None
+
+### Hypothetically developing our own custom full-text resources search system
+
+If we wanted to crawl and index documents ourselves, we would need to estimate the potential AWS costs of that work and review it with DSG before proceeding. DSG is not likely to approve any significant AWS cost increases.
 
 ## What we don't know
 
 About Search.gov:
 * When search.gov indexes Medicaid.gov pages, why does Medicaid.gov often return a 403 error even for pages that work fine otherwise?
-  * We're learning more about this on Wednesday.
+  * We're scheduled to learn more about this on Wednesday.
 * Why does search.gov not index many of the pages in the RSS feed that we send them?
-  * We'll try a delete-and-reindex after we learn more about the 403 error issue.
-* How long would it take for search.gov to improve the feature that we're using?
+  * We'll try a delete-and-reindex after we learn more about the 403 error issue. We've resolved a lot of issues with our RSS feed since their initial indexing of it!
+* How long will it take for search.gov to improve the feature that we're using?
+  * Not this quarter, maybe next quarter, but they don't know for sure.
 
-Our system:
-* What would be the efforts and costs involved in an alternate option?
+About impacts on our system:
 * What would be the maintenance and technical debt implications of a hybrid option?
-  * Would this hybrid option make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
-  * If it doesn't end up working well for us, can we rip it out relatively easily and go back to our metadata-only search?
+  * We only have a prototype implementation right now; we haven't determined what a production implementation would look like.
+  * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
+  * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
+* What would be the efforts and costs involved in an alternate option?
 
 ## Things we need to decide + options for them
 

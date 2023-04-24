@@ -90,7 +90,7 @@ Cons:
 
 ### Hypothetically developing our own custom full-text resources search system
 
-If we wanted to crawl and index documents ourselves, we would need to estimate the potential AWS costs of that work and review it with DSG before proceeding. DSG is not likely to approve any significant AWS cost increases.
+If we wanted to crawl and index documents ourselves, we would need to estimate the potential AWS costs of that work and review it before proceeding. We are not likely to get approved for any non-trivial AWS cost increases.
 
 ## What we don't know
 

@@ -67,11 +67,11 @@ Search.gov tries to index the full text of our complete collection of document l
 Pros:
 
 * Relevance:
-   * It produces relevant results for many organic searches that produce 0 results with metadata search.
+   * Due to its comprehensiveness, it produces relevant results for many organic searches that produce zero or few results with metadata search.
 * Comprehensiveness:
-   * It indexes the complete text of HTML pages, PDFs, Word docs, Excel sheets, and more.
+   * It indexes the complete text of HTML pages, PDFs, Word docs, Excel sheets, and more. This comprehensiveness is super valuable for our users.
 * Cost:
-   * This service is completely free to us, including crawling, document storage, and indexing.
+   * This service is free to us, including crawling, document storage, and indexing.
 * The Search.gov team plans to improve this tool. They have their own engineering team with specialized skill in search engines.
 
 Cons:

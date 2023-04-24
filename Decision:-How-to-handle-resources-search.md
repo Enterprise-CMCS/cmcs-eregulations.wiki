@@ -72,7 +72,7 @@ Pros:
    * It indexes the complete text of HTML pages, PDFs, Word docs, Excel sheets, and more.
 * Cost:
    * This service is completely free to us, including crawling, document storage, and indexing.
-   * The Search.gov team plans to improve this tool. They have their own engineering team with specialized skill in search engines.
+* The Search.gov team plans to improve this tool. They have their own engineering team with specialized skill in search engines.
 
 Cons:
 
@@ -84,9 +84,9 @@ Cons:
 * Comprehensiveness:
    * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords. **We don't fully understand why this is happening.** See "What we don't know" below for opportunities to learn more.
    * It cannot index certain items hosted on sites that block its crawler, mainly MACPro training videos hosted on YouTube and Streamlined Modular Certification Word/Excel documents hosted on GitHub.
-* The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website", so it's a lower priority, but they do plan to improve its relevance calculations (such as by not indexing navigation menus).
 * Cost:
   * None
+* The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website", so it's a lower priority, but they do plan to improve its relevance calculations (such as by not indexing navigation menus).
 
 ### Hypothetically developing our own custom full-text resources search system
 

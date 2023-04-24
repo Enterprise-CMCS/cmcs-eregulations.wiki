@@ -55,10 +55,8 @@ Cons:
 
 * Relevance:
    * None
-
 * Comprehensiveness:
    * Because search is limited to document metadata, not the text of the documents, this search is not sufficiently comprehensive. Many organic queries return zero or few results, even when we have documents with contents that contain the query keywords, because the keywords are not in the document name or description. This challenge means that this search frequently does not produce the results that our users are looking for.
-
 * Cost:
    * None
 
@@ -70,10 +68,8 @@ Pros:
 
 * Relevance:
    * It produces relevant results for many organic searches that produce 0 results with metadata search.
-
 * Comprehensiveness:
    * It indexes the complete text of HTML pages, PDFs, Word docs, Excel sheets, and more.
-
 * Cost:
    * This service is completely free to us, including crawling, document storage, and indexing.
    * The Search.gov team plans to improve this tool. They have their own engineering team with specialized skill in search engines.
@@ -85,12 +81,10 @@ Cons:
    * For multi-word queries, the initial results can be mostly irrelevant, even though a quoted search for that phrase generates relevant results.
    * It has a naive form of stemming that creates irrelevant matches. Example: search for "community first choice" (without quotes) and get results with the term "communications".
    * It indexes navigation menus for the Federal Register and other websites, so it produces a lot of irrelevant results if your query word happens to be in the navigation menu.
-
 * Comprehensiveness:
    * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords. **We don't fully understand why this is happening.** See "What we don't know" below for opportunities to learn more.
    * It cannot index certain items hosted on sites that block its crawler, mainly MACPro training videos hosted on YouTube and Streamlined Modular Certification Word/Excel documents hosted on GitHub.
 * The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website", so it's a lower priority, but they do plan to improve its relevance calculations (such as by not indexing navigation menus).
-
 * Cost:
   * None
 

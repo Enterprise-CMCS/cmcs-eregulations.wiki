@@ -107,7 +107,8 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 
 ## What we don't know
 
-About Search.gov:
+### About Search.gov
+
 * When search.gov tries to index Medicaid.gov documents, why does Medicaid.gov often return a 403 error even for documents available to the public, which prevents indexing of those documents?
   * We're scheduled to learn more about this on Wednesday. We're hoping we can resolve this.
 * Why does search.gov not index many of the pages in the RSS feed that we send them, especially in the second half of the feed?
@@ -117,7 +118,8 @@ About Search.gov:
 * How long will it take for search.gov to improve relevancy in the feature that we're using?
   * Not this quarter, maybe next quarter, but they don't know for sure.
 
-About impacts on our system:
+### About impacts on our system
+
 * What would be the maintenance and technical debt implications of a hybrid option? (We only have a prototype implementation right now; we haven't determined what a production implementation would look like.)
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?

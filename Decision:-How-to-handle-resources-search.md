@@ -99,7 +99,7 @@ Pros:
 * Always delivers results that are *at least* as relevant and comprehensive as our current results, while meeting user needs for increased comprehensiveness.
 
 Cons:
-* Not best practice from an engineering perspective (see "what we don't know" below).
+* Not best practice from an engineering perspective, could be fragile and tricky to maintain (see "what we don't know" below).
 
 ### Hypothetical development of our own custom full-text resources search system
 
@@ -121,6 +121,7 @@ About impacts on our system:
 * What would be the maintenance and technical debt implications of a hybrid option? (We only have a prototype implementation right now; we haven't determined what a production implementation would look like.)
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
+  * Are there things we could we do to mitigate technical downsides?
 * What would be the efforts and costs involved in an alternate option?
 
 ## Things we need to decide + options for them

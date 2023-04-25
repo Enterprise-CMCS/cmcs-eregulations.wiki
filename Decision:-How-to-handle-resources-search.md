@@ -99,7 +99,9 @@ About Search.gov:
   * We're scheduled to learn more about this on Wednesday. We're hoping we can resolve this.
 * Why does search.gov not index many of the pages in the RSS feed that we send them, especially in the second half of the feed?
   * We'll try a delete-and-reindex after we learn more about the 403 error issue. We've resolved a lot of issues with our RSS feed since their initial indexing of it, so we're hoping a fresh start will increase the comprehensiveness of their index.
-* How long will it take for search.gov to improve the feature that we're using?
+* If we get the comprehensiveness issues fixed, would the Search.gov method become sufficient?
+  * We'll have to try this and see, but it'll probably still have relevancy downsides when compared to our metadata search.
+* How long will it take for search.gov to improve relevancy in the feature that we're using?
   * Not this quarter, maybe next quarter, but they don't know for sure.
 
 About impacts on our system:

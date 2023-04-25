@@ -135,9 +135,9 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 ### About an alternate method
 
 * What would be the efforts, time, costs, and opportunity costs involved in an alternate option?
-  * We have a hypothesis that we could crawl, store, and use Postgres full-text search on the URLs (PDFs, HTML, etc), in a relatively low-cost way.
-  * There are other open source search solutions that we could run, such as Elasticsearch / Haystack for Django.
-  * There are managed services for Elasticsearch available.
+  * We have a hypothesis that we could crawl our 2600+ URLs, scrape the text (from HTML, PDFs, Word docs, Excel sheets, etc), store the text, and use Postgres full-text search on the text, in a relatively low-cost way.
+  * There are other open source search solutions that we could run, such as Elasticsearch, with Haystack for Django.
+  * AWS has a managed service derived from Elasticsearch.
 * What would be the ongoing maintenance implications for an alternate method?
   * Would it create more MACPRO ATO tickets for us?
   * Would it require specialized expertise or onboarding for future new developers?

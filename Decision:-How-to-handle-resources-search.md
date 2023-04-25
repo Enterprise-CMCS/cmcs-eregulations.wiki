@@ -121,14 +121,19 @@ About impacts on our system:
 * What would be the maintenance and technical debt implications of a hybrid option? (We only have a prototype implementation right now; we haven't determined what a production implementation would look like.)
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
+  * Would the complexity make it buggy and hard to debug?
+  * Would the complexity make the system hard to learn for new developers?
+  * Would the relevancy combination be confusing for users?
+  * Could we create clear requirements and architectural design for this feature, and maintain our coding standards?
   * Are there things we could we do to mitigate technical downsides?
-* What would be the efforts and costs involved in an alternate option?
+* Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
+* What would be the efforts, time, costs, and opportunity costs involved in an alternate option?
+  * We have a hypothesis that we could crawl, store, and use Postgres full-text search on the URLs (PDFs, HTML, etc), in a relatively low-cost way.
+  * There are open source search solutions that we could run, such as Elasticsearch (Haystack for Django).
 
 ## Things we need to decide + options for them
 
 How do we best meet our user needs?
-
-Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 
 ## Decision
 

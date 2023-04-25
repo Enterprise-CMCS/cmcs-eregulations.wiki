@@ -118,7 +118,7 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 * How long will it take for search.gov to improve relevancy in the feature that we're using?
   * Not this quarter, maybe next quarter, but they don't know for sure.
 
-### About impacts on our system
+### About ramifications of a hybrid method
 
 * What would be the maintenance and technical debt implications of a hybrid option? (We only have a prototype implementation right now; we haven't determined what a production implementation would look like.)
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
@@ -131,6 +131,9 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
   * Are there other things we could we do to mitigate technical downsides?
 * _Would the relevancy combination be confusing for users? (More of a UX question than an architectural question.)_
 * Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
+
+### About an alternate method
+
 * What would be the efforts, time, costs, and opportunity costs involved in an alternate option?
   * We have a hypothesis that we could crawl, store, and use Postgres full-text search on the URLs (PDFs, HTML, etc), in a relatively low-cost way.
   * There are open source search solutions that we could run, such as Elasticsearch (Haystack for Django).

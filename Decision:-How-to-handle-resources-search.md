@@ -1,7 +1,7 @@
 | Thing | Info |
 |-|-|
 | Relevant features | [Full-text resources search](https://jiraent.cms.gov/browse/EREGCSC-1768) |
-| Date started | 2024-04-11 |
+| Date started | 2023-04-11 |
 | Date finished | |
 | Decision status | Working on it |
 | Summary of outcome |  |

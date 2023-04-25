@@ -120,16 +120,16 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 
 ### About ramifications of a hybrid method
 
-* What would be the maintenance and technical debt implications of a hybrid option? (We only have a prototype implementation right now; we haven't determined what a production implementation would look like.)
+We only have a prototype implementation right now; we haven't determined what a production implementation would look like.
+
+* Could we create clear requirements and architectural design for this feature?
+  * Could we create a simple design that minimizes confusing edge cases, including in pagination of results?
+  * Could we maintain our coding quality standards?
+* What would be the maintenance and technical debt implications of a hybrid option?
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
-  * Would the complexity make it buggy and hard to debug?
-  * Would the complexity make the system hard to learn for new developers?
-  * Could we create clear requirements and architectural design for this feature?
-     * Could we create a simple design that minimizes confusing edge cases, including in pagination of results?
-     * Could we maintain our coding quality standards?
-  * Are there other things we could we do to mitigate technical downsides?
-* _Would the relevancy combination be confusing for users? (More of a UX question than an architectural question.)_
+  * Would it be buggy and hard to debug?
+  * Would it be hard to learn for new developers?
 * Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 
 ### About an alternate method

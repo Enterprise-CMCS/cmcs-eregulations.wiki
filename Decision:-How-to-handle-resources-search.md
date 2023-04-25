@@ -125,9 +125,9 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
   * Would the complexity make it buggy and hard to debug?
   * Would the complexity make the system hard to learn for new developers?
-  * _Would the relevancy combination be confusing for users? (More of a UX question than an architectural question.)_
   * Could we create clear requirements and architectural design for this feature, and maintain our coding standards?
   * Are there things we could we do to mitigate technical downsides?
+* _Would the relevancy combination be confusing for users? (More of a UX question than an architectural question.)_
 * Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 * What would be the efforts, time, costs, and opportunity costs involved in an alternate option?
   * We have a hypothesis that we could crawl, store, and use Postgres full-text search on the URLs (PDFs, HTML, etc), in a relatively low-cost way.

@@ -125,7 +125,7 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
   * Would the complexity make it buggy and hard to debug?
   * Would the complexity make the system hard to learn for new developers?
-  * Would the relevancy combination be confusing for users?
+  * _Would the relevancy combination be confusing for users? (More of a UX question than an architectural question.)_
   * Could we create clear requirements and architectural design for this feature, and maintain our coding standards?
   * Are there things we could we do to mitigate technical downsides?
 * Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?

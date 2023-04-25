@@ -88,7 +88,20 @@ Cons:
   * None
 * The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website", so it's a lower priority, but they do plan to improve its relevance calculations (such as by not indexing navigation menus).
 
-### Hypothetically developing our own custom full-text resources search system
+### Hypothetical hybrid search
+
+We have an experiment showing that if you combine the results from both systems, you can get relevant and comprehensive results. The concept:
+
+* Our metadata results show up as the top items, because they always have the strongest relevance.
+* After that, we display the search.gov results, because they give comprehensiveness to the results. (We remove any items that already appeared in the metadata results, to avoid duplicates.)
+
+Pros:
+* Always delivers results that are *at least* as relevant and comprehensive as our current results, while meeting user needs for increased comprehensiveness.
+
+Cons:
+* Not best practice from an engineering perspective (see "what we don't know" below).
+
+### Hypothetical development of our own custom full-text resources search system
 
 If we wanted to crawl and index documents ourselves, we would need to estimate the potential AWS costs of that work and review it before proceeding. We are not likely to get approved for any non-trivial AWS cost increases.
 
@@ -113,8 +126,6 @@ About impacts on our system:
 ## Things we need to decide + options for them
 
 How do we best meet our user needs?
-
-The metadata and search.gov systems have complementary strengths and weaknesses. We have an experiment showing that if you combine the results from both systems, you can get relevant and comprehensive results.
 
 Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 

@@ -128,7 +128,7 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
   * Could we create clear requirements and architectural design for this feature?
      * Could we create a simple design that minimizes confusing edge cases, including in pagination of results?
      * Could we maintain our coding quality standards?
-  * Are there things we could we do to mitigate technical downsides?
+  * Are there other things we could we do to mitigate technical downsides?
 * _Would the relevancy combination be confusing for users? (More of a UX question than an architectural question.)_
 * Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 * What would be the efforts, time, costs, and opportunity costs involved in an alternate option?

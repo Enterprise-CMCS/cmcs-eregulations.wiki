@@ -128,7 +128,7 @@ The goal of a hybrid solution would be to help eRegs meet most user needs for th
 * What would be the maintenance and technical debt implications of a hybrid option?
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
   * If a hybrid implementation didn't end up working well for us, how feasible would it be to remove the search.gov method and revert back to our metadata search?
-  * If search.gov improves itself sufficiently, how feasible would it be to remove the metadata method while leaving in place the search.gov method?
+  * If search.gov improves its relevance sufficiently, how feasible would it be to remove the metadata method while leaving in place the search.gov method?
   * Would it be buggy and hard to debug?
   * Would it be hard to learn for new developers?
 

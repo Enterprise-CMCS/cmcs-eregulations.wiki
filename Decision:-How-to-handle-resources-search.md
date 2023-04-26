@@ -127,7 +127,8 @@ The goal of a hybrid solution would be to help eRegs meet most user needs for th
   * Could we maintain our coding quality standards?
 * What would be the maintenance and technical debt implications of a hybrid option?
   * Would a hybrid implementation make it harder for us to apply routine updates to Postgres, Django, Vue, or any of our other components?
-  * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
+  * If a hybrid implementation didn't end up working well for us, how feasible would it be to remove the search.gov method and revert back to our metadata search?
+  * If search.gov improves itself sufficiently, how feasible would it be to remove the metadata method while leaving in place the search.gov method?
   * Would it be buggy and hard to debug?
   * Would it be hard to learn for new developers?
 
@@ -141,6 +142,7 @@ The goal of a hybrid solution would be to help eRegs meet most user needs for th
   * What kinds of complexity would it add to our system and our technical work?
   * Would it require specialized expertise or onboarding for future new developers?
   * Could it result in more MACPRO ATO tickets for us?
+* If search.gov improves its relevance and delivers better results, how feasible would it be to remove this component and use search.gov instead?
 
 ## Things we need to decide + options for them
 

@@ -120,7 +120,7 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 
 ### About ramifications of a hybrid method
 
-We only have a prototype implementation right now; we haven't determined what a production implementation would look like.
+The goal of a hybrid solution would be to help eRegs meet most user needs for the next few months, until search.gov improves its relevance. We only have a prototype implementation right now; we haven't determined what a production implementation would look like.
 
 * Could we create clear requirements and architectural design for this feature?
   * Could we create a simple design that minimizes confusing edge cases, including in pagination of results?
@@ -130,7 +130,6 @@ We only have a prototype implementation right now; we haven't determined what a 
   * If a hybrid implementation didn't end up working well for us, could we remove it relatively easily and revert back to our metadata-only search?
   * Would it be buggy and hard to debug?
   * Would it be hard to learn for new developers?
-* Could we produce an interim hybrid solution that would hold us over until search.gov modernizes its system?
 
 ### About an alternate method
 
@@ -139,8 +138,9 @@ We only have a prototype implementation right now; we haven't determined what a 
   * There are other open source search solutions that we could run, such as Elasticsearch, with Haystack for Django.
   * AWS has a managed service derived from Elasticsearch.
 * What would be the ongoing maintenance implications for an alternate method?
-  * Would it create more MACPRO ATO tickets for us?
+  * What kinds of complexity would it add?
   * Would it require specialized expertise or onboarding for future new developers?
+  * Could it result in more MACPRO ATO tickets for us?
 
 ## Things we need to decide + options for them
 

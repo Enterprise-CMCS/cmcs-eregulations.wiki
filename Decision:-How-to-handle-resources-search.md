@@ -137,8 +137,8 @@ The goal of a hybrid solution would be to help eRegs meet most user needs for th
   * We have a hypothesis that we could crawl our 2600+ URLs, scrape the text (from HTML, PDFs, Word docs, Excel sheets, etc), store the text, and use Postgres full-text search on the text, in a relatively low-cost way.
   * There are other open source search solutions that we could run, such as Elasticsearch, with Haystack for Django.
   * AWS has a managed service derived from Elasticsearch.
-* What would be the ongoing maintenance implications for an alternate method?
-  * What kinds of complexity would it add?
+* What would be the maintenance and technical debt implications of an alternate method?
+  * What kinds of complexity would it add to our system and our technical work?
   * Would it require specialized expertise or onboarding for future new developers?
   * Could it result in more MACPRO ATO tickets for us?
 

@@ -144,7 +144,7 @@ The goal of a hybrid solution would be to help eRegs meet most user needs for th
   * Could it result in more MACPRO ATO tickets for us?
 * If search.gov improves its relevance and delivers better results, how feasible would it be to remove this component and use search.gov instead?
 
-## Things we need to decide + options for them
+## Things we need to decide
 
 How do we best meet our user needs?
 

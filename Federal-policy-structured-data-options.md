@@ -1,7 +1,5 @@
 What are options for APIs, XML downloads, and structured permalinks for US federal policy documents, available from official government websites?
 
-To add in: https://www.govinfo.gov/developers
-
 See also: https://usgpo.github.io/innovation/resources/
 
 ## Citation tools
@@ -15,6 +13,8 @@ Citation extractor: https://github.com/unitedstates/citation
 ## Bills
 
 * [API for bills, summaries of bills, etc](https://api.congress.gov/) - Congress.gov
+* Bulk data sets for bill text, status, summaries - https://www.govinfo.gov/developers
+* GovInfo Link Service for bills - https://www.govinfo.gov/link-docs
 
 ## Statute
 
@@ -25,38 +25,42 @@ Documentation:
 ### Individual statute
 
 * StatViewer, unique links to public law pages (PDFs embedded in page) - example: https://uscode.house.gov/statviewer.htm?volume=95&page=788 - House of Representatives - not sure if documented
-* [Statute Compilations](https://www.govinfo.gov/app/collection/comps) - in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
-* [Public and Private Laws](https://www.govinfo.gov/app/collection/plaw) - in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
-* [Statutes at Large](https://www.govinfo.gov/app/collection/statute) - in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
+* GovInfo [Statute Compilations](https://www.govinfo.gov/app/collection/comps) API - also in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
+* GovInfo [Public and Private Laws](https://www.govinfo.gov/app/collection/plaw) API - also in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
+* GovInfo [Statutes at Large](https://www.govinfo.gov/app/collection/statute) API - also in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
 
 ### Codified (US Code)
 
 * [Bulk XML downloads of public law](https://uscode.house.gov/download/download.shtml) - House of Representatives
 * Pages at uscode.house.gov have permalinks to individual paragraphs - example: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1320b-7&num=0&edition=prelim#substructure-location_d - documented on FAQ page
+* US Code titles and sections - [GovInfo API](https://www.govinfo.gov/developers) & [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
 
+## Regulations
 
-## Regulation
+### Codified (CFR)
+
+* [JSON & XML API - Current and past text](https://www.ecfr.gov/reader-aids/ecfr-developer-resources/rest-api-interactive-documentation) - back to ~2017 - eCFR.gov
+* GovInfo API and Link Service - https://www.govinfo.gov/link-docs/
+
+## Rules
 
 ### Individual Federal Register documents
 
 * [JSON API - Documents, metadata, search](https://www.federalregister.gov/reader-aids/developer-resources/rest-api) - back to ~1994 - FederalRegister.gov
 * Unique links (not sure if documented) - https://www.federalregister.gov/citation/##-FR-##### - FederalRegister.gov - partial info for documents, some back before 1994
 
+### Federal Register issues
+* [Library of Congress collection of scans back to 1936](https://www.loc.gov/collections/federal-register/) is probably available via [LoC APIs](https://www.loc.gov/apis/).
+* GovInfo Link Service - https://www.govinfo.gov/link-docs/
+
 ### Histories of Federal Register document "families"
 
 * RIN data in XML - RegInfo.gov - not sure if documented - example: https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18&operation=OPERATION_EXPORT_XML ([page where that's linked](https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18)). Resources: [XML reports for rules under review](https://www.reginfo.gov/public/do/XMLReportList) + [Unified Agendas](https://www.reginfo.gov/public/do/eAgendaXmlReport).
-
-### Federal Register issues
-* [Library of Congress collection of scans back to 1936](https://www.loc.gov/collections/federal-register/) is probably available via [LoC APIs](https://www.loc.gov/apis/).
 
 ### Comments on documents
 
 * [Individual document API](https://open.gsa.gov/api/regulationsgov/) - Regulations.gov
 * [Bulk data download](https://www.regulations.gov/bulkdownload) - Regulations.gov
-
-### Codified (CFR)
-
-* [JSON & XML API - Current and past text](https://www.ecfr.gov/reader-aids/ecfr-developer-resources/rest-api-interactive-documentation) - back to ~2017 - eCFR.gov
 
 ## Subregulatory guidance
 

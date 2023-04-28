@@ -50,7 +50,7 @@ Documentation:
 * Unique links (not sure if documented) - https://www.federalregister.gov/citation/##-FR-##### - FederalRegister.gov - partial info for documents, some back before 1994
 
 ### Federal Register issues
-* [Library of Congress collection of scans back to 1936](https://www.loc.gov/collections/federal-register/) is probably available via [LoC APIs](https://www.loc.gov/apis/).
+* [Library of Congress collection of scans from 1936 to 1993](https://www.loc.gov/collections/federal-register/) is probably available via [LoC APIs](https://www.loc.gov/apis/).
 * GovInfo Link Service - https://www.govinfo.gov/link-docs/
 
 ### Histories of Federal Register document "families"

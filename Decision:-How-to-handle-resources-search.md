@@ -70,6 +70,7 @@ Pros:
    * Due to its comprehensiveness, it produces relevant results for many organic searches that produce zero or few results with metadata search.
 * Comprehensiveness:
    * It indexes the complete text of HTML pages, PDFs, Word docs, Excel sheets, and more. This comprehensiveness is super valuable for our users.
+   * It serves as an automated link-checker for us, because it tells us when it can't access a URL. It's helped us find broken URLs that we needed to update.
 * Cost:
    * This service is free to us, including crawling, document storage, and indexing.
 * The Search.gov team plans to improve this tool. They have their own engineering team with specialized skill in search engines.
@@ -84,6 +85,7 @@ Cons:
 * Comprehensiveness:
    * It is not able to consistently index our entire collection of documents. About half of our documents seem to be missing from its results. Many organic queries return incomplete results, missing many documents with descriptions and contents that contain the query keywords. **We don't fully understand why this is happening.** See "What we don't know" below for opportunities to learn more.
    * It cannot index certain items hosted on sites that block its crawler, mainly MACPro training videos hosted on YouTube and Streamlined Modular Certification Word/Excel documents hosted on GitHub.
+   * It cannot index documents larger than 50 MB (for example, extremely long PDF scans of old Federal Register documents).
 * Cost:
   * None
 * The Search.gov team does not plan to do substantial work on this cherry-picked index tool this quarter. This cherry-picked list of URLs (across many websites) is a less-common use case for them than "search all of the pages within this one website", so it's a lower priority, but they do plan to improve its relevance calculations (such as by not indexing navigation menus).
@@ -110,9 +112,9 @@ If we wanted to crawl and index documents ourselves, we would need to estimate t
 ### About Search.gov
 
 * When search.gov tries to index Medicaid.gov documents, why does Medicaid.gov often return a 403 error even for documents available to the public, which prevents indexing of those documents?
-  * We're scheduled to learn more about this on Wednesday. We're hoping we can resolve this.
+  * We talked to the Medicaid.gov team to ensure they didn't have any issues with this experiment, and we tried a delete-and-reindex. This was apparently a temporary error and has not reappeared.
 * Why does search.gov not index many of the pages in the RSS feed that we send them, especially in the second half of the feed?
-  * We'll try a delete-and-reindex after we learn more about the 403 error issue. We've resolved a lot of issues with our RSS feed since their initial indexing of it, so we're hoping a fresh start will increase the comprehensiveness of their index.
+  * It turned out they had a built-in limit of 1000 items. They increased our limit to 3000.
 * If we get the comprehensiveness issues fixed, would the Search.gov method become sufficient?
   * We'll have to try this and see, but it'll probably still have relevancy downsides when compared to our metadata search.
 * How long will it take for search.gov to improve relevancy in the feature that we're using?

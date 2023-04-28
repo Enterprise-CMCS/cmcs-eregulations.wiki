@@ -4,12 +4,17 @@ To add in: https://www.govinfo.gov/developers
 
 See also: https://usgpo.github.io/innovation/resources/
 
-And: https://www.law.cornell.edu/rio/citation/67_FR_41094
+## Citation tools
+
+Put in a citation, get out a set of links: https://www.law.cornell.edu/rio/
+
+Put in a citation, get out a set of links: https://github.com/unitedstates/uslaw.link - https://uslaw.link/
+
+Citation extractor: https://github.com/unitedstates/citation
 
 ## Bills
 
 * [API for bills, summaries of bills, etc](https://api.congress.gov/) - Congress.gov
-* [Statute Compilations](https://www.govinfo.gov/app/collection/comps), [Public and Private Laws](https://www.govinfo.gov/app/collection/plaw), [Statutes at Large](https://www.govinfo.gov/app/collection/statute) - some of which are in the [GovInfo Link Service](https://www.govinfo.gov/link-docs/) - GovInfo
 
 ## Statute
 
@@ -20,6 +25,9 @@ Documentation:
 ### Individual statute
 
 * StatViewer, unique links to public law pages (PDFs embedded in page) - example: https://uscode.house.gov/statviewer.htm?volume=95&page=788 - House of Representatives - not sure if documented
+* [Statute Compilations](https://www.govinfo.gov/app/collection/comps) - in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
+* [Public and Private Laws](https://www.govinfo.gov/app/collection/plaw) - in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
+* [Statutes at Large](https://www.govinfo.gov/app/collection/statute) - in [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
 
 ### Codified (US Code)
 

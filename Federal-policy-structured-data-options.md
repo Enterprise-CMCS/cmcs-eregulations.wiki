@@ -35,9 +35,7 @@ Documentation:
 * Pages at uscode.house.gov have permalinks to individual paragraphs - example: https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1320b-7&num=0&edition=prelim#substructure-location_d - documented on FAQ page
 * US Code titles and sections - [GovInfo API](https://www.govinfo.gov/developers) & [GovInfo Link Service](https://www.govinfo.gov/link-docs/)
 
-## Regulations
-
-### Codified (CFR)
+## Regulations (CFR)
 
 * [JSON & XML API - Current and past text](https://www.ecfr.gov/reader-aids/ecfr-developer-resources/rest-api-interactive-documentation) - individual changes back to ~2017 - eCFR.gov
 * GovInfo API and Link Service - https://www.govinfo.gov/link-docs/ - [Annual editions](https://www.govinfo.gov/app/collection/cfr) back to 1996

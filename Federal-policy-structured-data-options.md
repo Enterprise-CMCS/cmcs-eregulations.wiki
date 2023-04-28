@@ -39,8 +39,8 @@ Documentation:
 
 ### Codified (CFR)
 
-* [JSON & XML API - Current and past text](https://www.ecfr.gov/reader-aids/ecfr-developer-resources/rest-api-interactive-documentation) - back to ~2017 - eCFR.gov
-* GovInfo API and Link Service - https://www.govinfo.gov/link-docs/
+* [JSON & XML API - Current and past text](https://www.ecfr.gov/reader-aids/ecfr-developer-resources/rest-api-interactive-documentation) - individual changes back to ~2017 - eCFR.gov
+* GovInfo API and Link Service - https://www.govinfo.gov/link-docs/ - [Annual editions](https://www.govinfo.gov/app/collection/cfr) back to 1996
 
 ## Rules
 

@@ -6,9 +6,9 @@ See also: https://usgpo.github.io/innovation/resources/
 
 ## Citation tools
 
-Put in a citation, get out a set of links: https://www.law.cornell.edu/rio/
+Put in a citation, get a set of links: https://www.law.cornell.edu/rio/
 
-Put in a citation, get out a set of links: https://github.com/unitedstates/uslaw.link - https://uslaw.link/
+Put in a citation, get a set of links: https://github.com/unitedstates/uslaw.link - https://uslaw.link/
 
 Citation extractor: https://github.com/unitedstates/citation
 

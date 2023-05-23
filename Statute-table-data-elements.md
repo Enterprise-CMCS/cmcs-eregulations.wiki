@@ -15,12 +15,12 @@ The values in this section exist for each cell in the table. Each individual val
 
 ### URLs
 
-Values in this section exist as the hyperlink for each cell in the table. The same rules apply as above. Additionally, we'll need rules to generate the URLs and handle the errors if there are broken links. We may need further discussion about the broken links part.
+Values in this section exist as the hyperlink for each cell in the table. The same rules apply as above. Additionally, we'll need rules to generate the URLs.
 
-- House.gov web URL
-- Statute compilation PDF URL
-- US Code Annual PDF URL
-- SSA.gov web URL
+- **House.gov web URL** There's no evidence that any of these links will break and we think the parser is robust enough.
+- **Statute compilation PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
+- **US Code Annual PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
+- **SSA.gov web URL** This may need some further testing, but we think the URLs are predictable.
 
 ### Table headings
 

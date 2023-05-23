@@ -1,3 +1,5 @@
+See the [statute table element description](https://jiraent.cms.gov/browse/EREGCSC-1887) ticket.
+
 ## Data elements
 
 This section describes the data elements we need to gather for the statute table.

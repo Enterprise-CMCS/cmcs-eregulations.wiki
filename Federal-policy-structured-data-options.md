@@ -63,3 +63,7 @@ Documentation:
 ## Subregulatory guidance
 
 I don't know of any APIs for this other than ours.
+
+## CRS reports
+
+* Search results can be downloaded as CSV: https://crsreports.congress.gov/search/#/?termsToSearch=&orderBy=Date

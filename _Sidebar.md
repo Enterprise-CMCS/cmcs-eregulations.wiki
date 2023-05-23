@@ -66,6 +66,7 @@
 * [[Federal Register docket number structure]]
 * [[Federal policy structured data options]]
 * [[Validation checklist]]
+* [[Statute table data elements]]
 
 ### Reference
 * [[Team terminology]]

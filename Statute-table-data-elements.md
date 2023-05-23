@@ -38,3 +38,15 @@ Values in this section will only exist once in the table, in the top row. It's p
 - Last updated date for each data column
 - External link icon for web links
 - PDF icon for PDF links
+
+## Data sources
+
+The XML files we're parsing for this would be the same ones we're parsing for the statute link converters – for example:
+
+- ACA
+- SSA 11
+- SSA 18
+- SSA 19
+- SSA 21
+
+We can have a 1:1 relationship between XML files in the Statute Link Conversion feature and XML files used for the table view.

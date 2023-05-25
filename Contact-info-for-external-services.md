@@ -1,0 +1,13 @@
+We use a number of public government websites and APIs to help build eRegulations. We can get in touch with their teams if their product is behaving in an unexpected way (not in accordance with their documentation), or if we have a question we can't figure out from their documentation.
+
+## eCFR and Federal Register
+
+The same team works on both of these sites, and they are very responsive to technical questions. On [eCFR.gov](https://www.ecfr.gov/) or [FederalRegister.gov](https://www.federalregister.gov/), click the "Site Feedback" button (at lower right) and fill out the form.
+
+## GovInfo
+
+Most GovInfo developer products have public GitHub repositories where you can file an issue, [linked from their Developer Hub page](https://www.govinfo.gov/developers). For example, for the GovInfo Link Service, you can [file an issue here](https://github.com/usgpo/link-service/issues).
+
+## House US Code
+
+The office that works on this site has [contact information posted here](https://uscode.house.gov/about_office.xhtml), including an email address. The email address only accepts messages under 84kb, so set Gmail to plain text mode and avoid including attachments. They are very responsive to technical questions. Include your phone number, because they may call you to ask for clarification about your inquiry.

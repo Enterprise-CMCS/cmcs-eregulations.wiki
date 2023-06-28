@@ -24,8 +24,8 @@ URL examples are all for SSA Section 1900 ([view section data in admin panel](ht
    - Pieces to replace: `42` (USC Title) and `1396` (USC Section)
 - **Statute compilation PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
    - URL example: `https://www.govinfo.gov/content/pkg/COMPS-8765/pdf/COMPS-8765.pdf`
-   - Pieces to replace: two instances of ``8765``. This is the same number that appears in the Source URL (
-`https://www.govinfo.gov/content/pkg/COMPS-8765/uslm/COMPS-8765.xml`)
+   - Pieces to replace: two instances of ``8765``. This is the same number that appears in the Source URL:
+`https://www.govinfo.gov/content/pkg/COMPS-8765/uslm/COMPS-8765.xml`
 - **US Code Annual PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
   - URL example: `https://www.govinfo.gov/link/uscode/42/1396`
   - Pieces to replace: `42` (USC Title) and `1396` (USC Section)

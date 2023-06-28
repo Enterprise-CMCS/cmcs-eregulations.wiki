@@ -17,10 +17,21 @@ The values in this section exist for each cell in the table. Each individual val
 
 Values in this section exist as the hyperlink for each cell in the table. The same rules apply as above. Additionally, we'll need rules to generate the URLs.
 
+URL examples are all for SSA Section 1900 ([view section data in admin panel](https://regulations-pilot.cms.gov/admin/regulations/statutelinkconverter/1038/change/)).
+
 - **House.gov web URL** There's no evidence that any of these links will break and we think the parser is robust enough.
+   - URL example: `https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396`
+   - Pieces to replace: `42` (USC Title) and `1396` (USC Section)
 - **Statute compilation PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
+   - URL example: `https://www.govinfo.gov/content/pkg/COMPS-8765/pdf/COMPS-8765.pdf`
+   - Pieces to replace: two instances of ``8765``. This is the same number that appears in the Source URL (
+`https://www.govinfo.gov/content/pkg/COMPS-8765/uslm/COMPS-8765.xml`)
 - **US Code Annual PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
+  - URL example: `https://www.govinfo.gov/link/uscode/42/1396`
+  - Pieces to replace: `42` (USC Title) and `1396` (USC Section)
 - **SSA.gov web URL** This may need some further testing, but we think the URLs are predictable.
+  - URL example: `https://www.ssa.gov/OP_Home/ssact/title19/1900.htm`
+  - Pieces to replace: `19` (Statute Title) and `1900` (Act Section)
 
 ### Table headings
 

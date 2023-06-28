@@ -11,7 +11,7 @@ The values in this section exist for each cell in the table. Each individual val
 - **SSA section number** (ex SSA Section 1900, SSA Section 1901, SSA Section 1902) - this is 
 - **US Code section number** (ex 42 U.S.C. 1396, 42 U.S.C. 1396-1, 42 U.S.C. 1396a, 42 U.S.C. 1396b)
 - **Name of the section** (ex Medicaid and CHIP Payment and Access Commission, Appropriations, State plans for medical assistance, Payments to States)
-- **Name of the Title** as it is used in the Statute Compilation (ex Title XIX)
+- **Name of the Title** as it is used in the Statute Compilation (ex Title XIX or Title 19)
 
 ### URLs
 

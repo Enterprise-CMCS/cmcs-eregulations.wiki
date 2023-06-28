@@ -45,25 +45,25 @@ Values in this section will only exist once in the table, in the top row, and it
 
 ### Meta elements
 
-Values in this section will only exist once in the table, in the top row. It's probably okay for most of them to be hardcoded, although the "updated" column should be a singleton that gets configured in the Django admin panel.
+Values in this section will only exist once in the table, in the top row. It's probably okay for most of them to be hardcoded, although the date column should be a singleton that gets configured in the Django admin panel.
 
 - Content type of each column's destination (Web page or PDF, currently)
-- Last updated date for each data column
+- Date for each data column
 - External link icon for web links
 - PDF icon for PDF links
 
-#### Notes about "updated" dates
+#### Notes about dates
 
-The US Code site and GovInfo annual editions provide "laws in effect as of" dates, while the GovInfo compilations and SSA site provide "amended through" dates. To provide a concise label in our table, we collapse these two concepts into "updated" dates.
+The US Code site and GovInfo annual editions provide "laws in effect as of" dates, while the GovInfo compilations and SSA site provide "amended through" dates.
 
-We could theoretically automate the "updated" dates for the two GovInfo sources, because GovInfo has a robust API with structured ways to retrieve that info (looks like maybe the "packages" endpoint described in [their API docs](https://api.govinfo.gov/docs/)). Examples:
+We could theoretically automate the dates for the two GovInfo sources, because GovInfo has a robust API with structured ways to retrieve that info (looks like maybe the "packages" endpoint described in [their API docs](https://api.govinfo.gov/docs/)). Examples:
 
-- [Details page for SSA Title 19 Compilation](https://www.govinfo.gov/app/details/COMPS-8765/) - see "Amended Through". Example: `Public Law 117-328, Enacted December 29, 2022` (updated **Dec 2022**)
-- [Details page for 42 USC 1396 annual edition](https://www.govinfo.gov/app/details/USCODE-2021-title42/USCODE-2021-title42-chap7-subchapXIX-sec1396/summary) - see "Laws In Effect As Of Date". Example: `January 3, 2022` (updated **Jan 2022**)
+- [Details page for SSA Title 19 Compilation](https://www.govinfo.gov/app/details/COMPS-8765/) - see "Amended Through". Example: `Public Law 117-328, Enacted December 29, 2022` (**Amended Dec 2022**)
+- [Details page for 42 USC 1396 annual edition](https://www.govinfo.gov/app/details/USCODE-2021-title42/USCODE-2021-title42-chap7-subchapXIX-sec1396/summary) - see "Laws In Effect As Of Date". Example: `January 3, 2022` (**Effective Jan 2022**)
 
-We don't know of a structured way to retrieve the "last updated" date info from the US Code site (other than scraping their HTML, since the date is stated at the top of each page). As of June 28, 2023, they say "Text contains those laws in effect on June 27, 2023" (updated **Jun 2023**). They have [downloadable bulk data](https://uscode.house.gov/download/download.shtml) but not an API.
+We don't know of a structured way to retrieve date info from the US Code site (other than scraping their HTML, since the date is stated at the top of each page). As of June 28, 2023, they say "Text contains those laws in effect on June 27, 2023" (**Effective Jun 2023**). They have [downloadable bulk data](https://uscode.house.gov/download/download.shtml) but not an API.
 
-The SSA site only provides "last updated" information in an obscure way - we have to use the [Laws Amending the Social Security Act](https://www.ssa.gov/OP_Home/comp2/G-APP-G.html) appendix and check the last item in the list. As of June 28, 2023, the last item is from 12–20–19 (updated **Dec 2019**).
+The SSA site only provides "last updated" information in an obscure way - we have to use the [Laws Amending the Social Security Act](https://www.ssa.gov/OP_Home/comp2/G-APP-G.html) appendix and check the last item in the list. As of June 28, 2023, the last item is from 12–20–19 (**Amended Dec 2019**).
 
 ## Data sources
 

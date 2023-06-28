@@ -54,6 +54,8 @@ Values in this section will only exist once in the table, in the top row. It's p
 
 #### Notes about "updated" dates
 
+The US Code site and GovInfo annual editions provide "laws in effect as of" dates, while the GovInfo compilations and SSA site provide "amended through" dates. To provide a concise label in our table, we collapse these two concepts into "updated" dates.
+
 We could theoretically automate the "updated" dates for the two GovInfo sources, because GovInfo has a robust API with structured ways to retrieve that info (looks like maybe the "packages" endpoint described in [their API docs](https://api.govinfo.gov/docs/)). Examples:
 
 - [Details page for SSA Title 19 Compilation](https://www.govinfo.gov/app/details/COMPS-8765/) - see "Amended Through". Example: `Public Law 117-328, Enacted December 29, 2022` (updated **Dec 2022**)

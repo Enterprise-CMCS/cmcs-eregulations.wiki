@@ -52,6 +52,8 @@ Values in this section will only exist once in the table, in the top row. It's p
 - External link icon for web links
 - PDF icon for PDF links
 
+### Notes about "last updated" dates
+
 We could theoretically automate the "last updated" dates for the two GovInfo sources, because GovInfo has a robust API with structured ways to retrieve that info (looks like maybe the "packages" endpoint described in [their API docs](https://api.govinfo.gov/docs/)). GovInfo structured data examples, in case helpful someday:
 
 - [Details page for SSA Title 19 Compilation](https://www.govinfo.gov/app/details/COMPS-8765/) - see "Amended Through". Example: `Public Law 117-328, Enacted December 29, 2022`

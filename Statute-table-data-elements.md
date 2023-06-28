@@ -52,6 +52,11 @@ Values in this section will only exist once in the table, in the top row. It's p
 - External link icon for web links
 - PDF icon for PDF links
 
+We could theoretically automate the "last updated" dates for the two GovInfo sources, because GovInfo has a robust API with structured ways to retrieve that info. We don't know of a structured way to retrieve that info from the US Code site or the SSA site. GovInfo structured data examples, in case helpful someday:
+
+- [Details page for SSA Title 19 Compilation](https://www.govinfo.gov/app/details/COMPS-8765/) - see "Amended Through". Example: `Public Law 117-328, Enacted December 29, 2022`
+- [Details page for 42 USC 1396 annual edition](https://www.govinfo.gov/app/details/USCODE-2021-title42/USCODE-2021-title42-chap7-subchapXIX-sec1396/summary) - see "Laws In Effect As Of Date". Example: `January 3, 2022`
+
 ## Data sources
 
 The XML files we're parsing for this would be the same ones we're parsing for the statute link converters – for example:

@@ -29,9 +29,10 @@ URL examples are all for SSA Section 1900 ([view section data in admin panel](ht
 - **US Code Annual PDF URL** This is a GovInfo.gov destination; the link service seems reliable enough.
   - URL example: `https://www.govinfo.gov/link/uscode/42/1396`
   - Pieces to replace: `42` (USC Title) and `1396` (USC Section)
-- **SSA.gov web URL** This may need some further testing, but we think the URLs are predictable.
+- **SSA.gov web URL** The URLs are mostly predictable.
   - URL example: `https://www.ssa.gov/OP_Home/ssact/title19/1900.htm`
   - Pieces to replace: `19` (Statute Title) and `1900` (Act Section)
+  - Special case for Title 16: need to put `16b` into the URL instead of `16`, like this: `https://www.ssa.gov/OP_Home/ssact/title16b/1631.htm`
 
 ### Table headings
 
@@ -71,6 +72,7 @@ The XML files we're parsing for this would be the same ones we're parsing for th
 
 - ACA
 - SSA 11
+- SSA 16
 - SSA 18
 - SSA 19
 - SSA 21

@@ -8,6 +8,8 @@ The same team works on both of these sites. On [eCFR.gov](https://www.ecfr.gov/)
 
 Most GovInfo developer products have public GitHub repositories where you can file an issue, [linked from their Developer Hub page](https://www.govinfo.gov/developers). For example, for the GovInfo Link Service, you can [file an issue here](https://github.com/usgpo/link-service/issues).
 
+If you find an error in a statute compilation file, the [Statute Compilations help page](https://www.govinfo.gov/help/comps) suggests an email address to contact.
+
 ## House US Code
 
 The office that works on this site has [contact information posted here](https://uscode.house.gov/about_office.xhtml), including an email address. The email address only accepts messages under 84kb, so set Gmail to plain text mode and avoid including attachments. Include your phone number, because they may call you to ask for clarification about your inquiry.

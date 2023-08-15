@@ -1,6 +1,6 @@
 In the regulation text in our scope, this is how we've seen citations formatted.
 
-More information in team documents: [statute research](https://docs.google.com/document/d/1TA9dqI-9edHMb07uSMi1LL9tZwBZc2MBEVw7ds1Da7o/edit), [regulation cross-ref links](https://docs.google.com/document/d/1nB4vCdXiTFejpbXW12CidOTE_RB8qVrTXsOhzIuU7FA/edit).
+More examples in team documents: [statute research](https://docs.google.com/document/d/1TA9dqI-9edHMb07uSMi1LL9tZwBZc2MBEVw7ds1Da7o/edit), [regulation cross-ref links](https://docs.google.com/document/d/1nB4vCdXiTFejpbXW12CidOTE_RB8qVrTXsOhzIuU7FA/edit).
 
 ## Regulation
 

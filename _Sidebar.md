@@ -63,10 +63,13 @@
 * [[000 django lambda]]
 * [[Deploying Experimental Branches]]
 * [[Certificate Renewal]]
+* [[Validation checklist]]
+
+### Data
 * [[Federal Register docket number structure]]
 * [[Federal policy structured data options]]
-* [[Validation checklist]]
 * [[Statute table data elements]]
+* [[Citation formats]]
 * [[Contact info for external services]]
 
 ### Reference

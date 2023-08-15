@@ -1,4 +1,4 @@
-In the regulation text in our scope, this is how we've seen citations formatted.
+In the regulation text in our scope, here are examples of citation syntax.
 
 More examples in team documents: [statute research](https://docs.google.com/document/d/1TA9dqI-9edHMb07uSMi1LL9tZwBZc2MBEVw7ds1Da7o/edit), [regulation cross-ref links](https://docs.google.com/document/d/1nB4vCdXiTFejpbXW12CidOTE_RB8qVrTXsOhzIuU7FA/edit).
 
@@ -21,6 +21,7 @@ Parts:
 
 * Part 440 of this subchapter
 * 45 CFR part 1397
+* 31 CFR parts 223, 224, and 225
 
 ## Statute
 
@@ -28,7 +29,7 @@ Parts:
 
 * 8 U.S.C. 1101(a)(22)
 * 42 U.S.C. 1302, 1396a(a)(37)
-* 31 U.S.C. 9304 to 9308 and 31 CFR parts 223, 224, and 225
+* 31 U.S.C. 9304 to 9308
 
 ### Social Security Act
 

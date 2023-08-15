@@ -1,6 +1,6 @@
 In the regulation text in our scope, this is how we've seen citations formatted.
 
-More information in team documents: [2023 Statute Research](https://docs.google.com/document/d/1TA9dqI-9edHMb07uSMi1LL9tZwBZc2MBEVw7ds1Da7o/edit)
+More information in team documents: [statute research](https://docs.google.com/document/d/1TA9dqI-9edHMb07uSMi1LL9tZwBZc2MBEVw7ds1Da7o/edit), [regulation cross-ref links](https://docs.google.com/document/d/1nB4vCdXiTFejpbXW12CidOTE_RB8qVrTXsOhzIuU7FA/edit).
 
 ## Regulation
 
@@ -13,11 +13,13 @@ Sections:
 * §§ 431.17 and 431.18
 * § 440.70 of this subchapter
 * § 441.303(c)
-* Section 489.100
+* Sections 431.810 through 431.822
+* Section 422.206(a) of this chapter
+* Section 431.610 of this subchapter
 
 Parts: 
 
-* part 440 of this subchapter
+* Part 440 of this subchapter
 * 45 CFR part 1397
 
 ## Statute
@@ -48,10 +50,10 @@ Titles:
 
 ### Other laws
 
-* section 5000A(f)(1) of the Internal Revenue Code
-* section 340B(a)(4)(L) of the PHSA
-* section 351 of the Public Health Service Act (PHSA)
-* section 6008(b)(3) of the Families First Coronavirus Response Act (FFCRA)
+* Section 5000A(f)(1) of the Internal Revenue Code
+* Section 340B(a)(4)(L) of the PHSA
+* Section 351 of the Public Health Service Act (PHSA)
+* Section 6008(b)(3) of the Families First Coronavirus Response Act (FFCRA)
 
 ### Public Law
 

@@ -11,7 +11,7 @@ Internal content:
    1. I want to upload a zip file that contains multiple documents. _[Ideally we would not need to allow this, just noting that a person may want to do it.]_
    1. I have a URL for an internal content item (on Sharepoint or similar).
 1. I want to add internal documents and let somebody else add the metadata.
-1. I want to edit metadata for an existing internal document (change regulation sections, date, title, etc.).
+1. I want to edit metadata for an existing internal document (regulation sections, date, title, etc.).
 1. I want to make sure an internal document is findable, but I don't know whether it's already in eRegs, so I'm not sure whether I should upload it.
 
 Metadata for internal content:
@@ -23,8 +23,8 @@ Metadata for internal content:
 Public content:
 
 1. I want to add or update subjects for an existing public document (a piece of supplemental content or Federal Register document with a URL).
-1. I want to add a public document and add subjects and other metadata to it (change regulation sections, date, title, etc.). Possibilities:
+1. I want to add a public document and add subjects and other metadata to it (regulation sections, date, title, etc.). Possibilities:
    1. I have a URL for a supplemental content item.
    1. I have a URL for a Federal Register item.
    1. I have a file and I'm not sure whether it's an internal document or public document. I don't know where to find the URL for it.
-1. I want to update non-subject metadata for a public document (change regulation sections, date, title, etc.).
+1. I want to update non-subject metadata for a public document (regulation sections, date, title, etc.).

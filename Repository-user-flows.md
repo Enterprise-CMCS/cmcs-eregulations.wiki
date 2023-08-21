@@ -8,6 +8,7 @@ Internal content:
    1. I want to upload one document.
    1. I want to upload 10 documents that have different subjects.
    1. I want to upload 10 documents that all have the same subjects.
+   1. I want to upload a zip file that contains multiple documents.
    1. I have a URL for an internal content item (on Sharepoint or similar).
 1. I want to add internal documents and let somebody else add the metadata.
 1. I want to edit metadata for an existing internal document (change regulation sections, date, title, etc.).

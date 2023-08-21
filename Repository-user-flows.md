@@ -23,4 +23,5 @@ Public content:
    1. I have a URL for a supplemental content item.
    1. I have a URL for a Federal Register item.
    1. I have a file and I'm not sure whether it's an internal document or public document. I don't know where to find the URL for it.
+   1. I have a URL for an internal content item (on Sharepoint or similar).
 1. I want to update non-subject metadata for a public document (change regulation sections, date, title, etc.).

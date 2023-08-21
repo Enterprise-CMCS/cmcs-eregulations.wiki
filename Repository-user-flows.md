@@ -1,9 +1,9 @@
 Internal content editor:
 
 1. I want to upload internal documents and add metadata to them
-   a. I want to upload one document
-   b. I want to upload 10 documents
-2. I want to edit metadata for an existing internal document
+   1. I want to upload one document
+   1. I want to upload 10 documents
+1. I want to edit metadata for an existing internal document
 
 Metadata editor:
 

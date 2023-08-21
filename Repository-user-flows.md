@@ -1,4 +1,4 @@
-_Purpose: Help the team imagine how things could work in the content editing system. Not all of these things may be feasible or may need to be supported._
+_Purpose: Help the team imagine how people could use the content editing system. Not all of these things may be feasible or may need to be supported._
 
 These stories may apply to both eRegs team members and CMCS staff members who would be helping build the repository.
 

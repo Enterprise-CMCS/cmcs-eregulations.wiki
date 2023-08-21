@@ -9,6 +9,7 @@ Internal content:
    1. I want to upload 10 documents that have different subjects.
    1. I want to upload 10 documents that all have the same subjects.
 1. I want to edit metadata for an existing internal document (change regulation sections, date, title, etc.).
+1. I want to make sure an internal document is findable, but I don't know whether it's already in eRegs, so I'm not sure whether I should upload it.
 
 Metadata for internal content:
 

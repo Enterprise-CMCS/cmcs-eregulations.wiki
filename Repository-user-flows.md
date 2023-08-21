@@ -10,7 +10,7 @@ Internal content:
    1. I want to upload 10 documents that all have the same subjects.
    1. I want to upload a zip file that contains multiple documents. _[Ideally we would not need to allow this, just noting that a person may want to do it.]_
    1. I have a URL for an internal content item (on Sharepoint or similar).
-1. I want to add internal documents (with just a file name), and I'll let somebody else add the metadata.
+1. I want to add internal documents with just a file name, and I'll leave it to somebody else to add the metadata.
 1. I want to edit metadata for an existing internal document (regulation sections, date, title, etc.).
 1. I want to make sure an internal document is findable, but I don't know whether it's already in eRegs, so I'm not sure whether I should upload it.
 

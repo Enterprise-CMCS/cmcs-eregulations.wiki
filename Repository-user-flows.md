@@ -1,6 +1,6 @@
 _Purpose: Help the team imagine how people could use the content editing system. Not all of these things may be feasible or may need to be supported._
 
-Reasons why people might care:
+People might care about adding content because of these results:
 
 * Easier to find what you're looking for because an item can be tagged with multiple subjects
 * Filter items by date, state, etc. to find relevant items

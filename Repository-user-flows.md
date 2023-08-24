@@ -1,5 +1,11 @@
 _Purpose: Help the team imagine how people could use the content editing system. Not all of these things may be feasible or may need to be supported._
 
+Reasons why people might care:
+
+* Easier to find what you're looking for because an item can be tagged with multiple subjects
+* Filter items by date, state, etc. to find relevant items
+* Full-text keyword search that doesn't take forever
+
 These stories may apply to both eRegs team members and CMCS staff members who would be helping build the repository.
 
 Internal content:

@@ -8,6 +8,8 @@
   * [[Pilot stage]]
   * [[Potential capabilities]]
   * [[What's new?]]
+* Repository:
+  * [[Repository user flows]]
 
 ### Feature briefs
 * [[Feature: site homepage]]

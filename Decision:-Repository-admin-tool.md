@@ -34,7 +34,7 @@ We made [a lot of notes on scratch paper here](https://docs.google.com/document/
 
 We were told this project can't use Box for file storage or content management. Otherwise we would want to use the Box API to fetch document information and display it on authenticated eRegs pages, because Box is already ATOed and available to all staff.
 
-### Wagtail
+### [Wagtail](https://wagtail.org/)
 
 Pros:
 
@@ -47,7 +47,7 @@ Cons:
 * Editing interface is not flexible or customizable enough for our specific needs
 * Big, resource-intensive, hard to deploy on a Lambda
 
-### django-filer
+### [Django-filer](https://django-filer.readthedocs.io/)
 
 Pros:
 * Good documentation, actively maintained

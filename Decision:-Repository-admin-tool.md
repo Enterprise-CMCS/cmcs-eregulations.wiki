@@ -78,8 +78,8 @@ We need to focus our efforts. What should we use?
 
 ## Decision
 
-We decided on "none of the above" - to build on our existing Django Admin panel without adding pre-made plugins. We did our best to avoid reinventing the wheel - to save time and resources - but it turns out we have a pretty good set of custom wheels already, and we can build on them.
+We decided on "none of the above" - to build on our existing Django Admin panel without adding pre-made plugins. We did our best to avoid reinventing the wheel - to save time and resources - but it turns out we have a pretty good set of custom wheels already. We can add another one reasonably efficiently.
 
 ## Consequences
 
-We're building it.
+We learned a lot about our file management needs in the process of doing this research, which benefits our current work to build this functionality.

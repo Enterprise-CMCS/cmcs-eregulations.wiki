@@ -4,7 +4,7 @@
 | Date started | 2023-08-03 |
 | Date finished | 2023-08-26 |
 | Decision status | Done |
-| Summary of outcome | We're sticking with Django Admin |
+| Summary of outcome | Sticking with Django Admin |
 
 ## Background/context
 

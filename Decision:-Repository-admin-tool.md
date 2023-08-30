@@ -8,7 +8,7 @@
 
 ## Background/context
 
-We needed to enable team members and staff to upload and manage internal files, with metadata, that show up on eRegs for authenticated users. We wanted to figure out the best, shortest path to getting something up and running.
+We need to enable team members and staff to upload and manage internal files, with metadata, that show up on eRegs for authenticated users. We wanted to figure out the best, shortest path to getting something up and running.
 
 ## Core questions
 
@@ -20,7 +20,7 @@ If there is no option to integrate with anything other than AWS, what’s our be
 
 We made [a lot of notes on scratch paper here](https://docs.google.com/document/d/1IZNW0k0FQ0MgYsp41T0W_n8zAPmZLICYW9giGxgfdUM/edit#heading=h.5x0d5h95i329). The following is a summary.
 
-### Known needs
+### Needs
 
 * You need to be authenticated to use this tool. Everyone with authentication will have access to all internal documents.
 * Most files are between 1-10 MB. We could set a max of 100 MB.
@@ -77,7 +77,7 @@ We need to focus our efforts. What should we use?
 
 ## Decision
 
-We decided on the "none of the above" option. We did our best to avoid reinventing the wheel - to save time and resources - but it turns out we have a pretty good set of custom wheels already, and we can build on them.
+We decided on "none of the above" - to build on our existing Django Admin panel without adding pre-made plugins. We did our best to avoid reinventing the wheel - to save time and resources - but it turns out we have a pretty good set of custom wheels already, and we can build on them.
 
 ## Consequences
 

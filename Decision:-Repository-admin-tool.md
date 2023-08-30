@@ -82,4 +82,4 @@ We decided on "none of the above" - to build on our existing Django Admin panel 
 
 ## Consequences
 
-We learned a lot about our file management needs in the process of doing this research, which benefits our current work to build this functionality.
+We learned a lot about our file management needs in the process of doing this research.

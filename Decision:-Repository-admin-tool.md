@@ -10,6 +10,8 @@
 
 We need to enable team members and staff to upload and manage internal files, with metadata, that show up on eRegs for authenticated users. We wanted to figure out the best, shortest path to getting something up and running.
 
+To support this decision, we made [a lot of notes on scratch paper here](https://docs.google.com/document/d/1IZNW0k0FQ0MgYsp41T0W_n8zAPmZLICYW9giGxgfdUM/edit#heading=h.5x0d5h95i329). We reviewed most of the options on [this Django Packages File Managers list](https://djangopackages.org/grids/g/file-managers/) and investigated the two most promising options.
+
 ## Core questions
 
 Are there any existing services, plugins, or components – compatible with Django – that we could run on AWS to provide an in-house file management system for our users?
@@ -17,8 +19,6 @@ Are there any existing services, plugins, or components – compatible with Djan
 If there is no option to integrate with anything other than AWS, what’s our best path to production?
 
 ## What we know
-
-We made [a lot of notes on scratch paper here](https://docs.google.com/document/d/1IZNW0k0FQ0MgYsp41T0W_n8zAPmZLICYW9giGxgfdUM/edit#heading=h.5x0d5h95i329). The following is a summary.
 
 ### Needs
 
@@ -51,6 +51,7 @@ Cons:
 
 Pros:
 * Good documentation, actively maintained
+* Sounded like it had some helpful features
 
 Cons:
 * We don't want a folder structure for these files

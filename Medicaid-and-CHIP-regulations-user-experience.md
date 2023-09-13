@@ -2,7 +2,7 @@ To inform and prioritize what CMCS eRegulations should provide, we've learned fr
 
 Our focus for this pilot year is making eRegulations available to CMCS employees. We also talked with some CMCS contractors and people who used to work at CMCS to gain a broad perspective. Eventually, the goal is to have eRegulations available to State agencies, so interviewing State staff will happen at a future stage of this project.
 
-## Usability testing sessions (January 2021 - present)
+## Usability testing sessions (January 2021 - June 2021)
 
 We have conducted usability testing sessions with many CMCS staff members in a range of roles. During these sessions, our primary goal is to gather specific feedback to improve the eRegulations tool, but people also share useful background information about their work, interests, and needs. Here are a few highlights from these sessions.
 

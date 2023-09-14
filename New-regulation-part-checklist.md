@@ -25,7 +25,7 @@ Let's say you just checked all three checkboxes. These things should happen over
 * Within the regulation text, any citations to existing SSA sections in our database will become clickable links. For a quick way to check which SSA sections are in our database, look at our Statutes page.
    * If you want to import a new SSA section, see [these instructions](https://docs.google.com/document/d/14se_BSANJ2Q7Y8OjOLpMLSAye5MpIEkOBhA9-_1RpJY/edit#heading=h.mv84b7bh3hjm). In short, you go to the "Statute Link Converter" panel and click "Import Conversions". 
 * Within the regulation text, any citations in the format "XX U.S.C. YYY" or "XX CFR YYY" also become clickable links.
-   * We also need to automatically convert other types of regulation citations into clickable links, but it's not the highest priority right now.
+   * We also want to automatically convert other types of regulation citations into clickable links, but it's not the highest priority right now.
 
 ## Quality assurance
 

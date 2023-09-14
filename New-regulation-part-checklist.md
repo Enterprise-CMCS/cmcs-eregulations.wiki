@@ -26,7 +26,7 @@ Let's say you just checked all three checkboxes. These things should happen over
    * If you want to import a new section, go to the "Statute Link Converter" panel and click "Import Conversions". 
 * Within the regulation text, any citations in the format "XX U.S.C. YYY" or "XX CFR YYY" also become clickable links.
 
-## Quality assurance steps
+## Quality assurance
 
 * Click through all the new subparts. Do they seem to work normally? Great! If you get an unexpected error, tell the team.
 * Check the new auto-imported Federal Register rules. You can find them as the newest items on our FR Documents page in the admin panel.
@@ -34,3 +34,7 @@ Let's say you just checked all three checkboxes. These things should happen over
    * Correct any data entry errors. Sometimes older docs have incomplete data in the FR database.
    * Check the automated grouping. Does it need adjustment to become part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
 * Check the automated citation links within the regulation text. If the text contains a citation that is outdated or contains a clerical error, clicking the link will give the user an error message. We can prevent those citations from becoming links by using the "Change Statute Link Configuration" panel and adding new exceptions.
+
+## Next steps
+
+From here, it's up to us and our understanding of user needs. If we need to add new items, new categories, etc., go ahead!

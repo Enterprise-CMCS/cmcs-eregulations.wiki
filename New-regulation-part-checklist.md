@@ -1,0 +1,35 @@
+## Prep for the import
+
+Best to consult the team before adding new parts, in case we think there might be issues with importing that part. For example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable eRegs to display the part table of contents properly.
+
+In our existing database of supplemental content items, ensure that items relevant to the new part are tagged with the right regulation sections or subparts in the new part. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars.
+
+## Configure the import
+
+To import a new part, use the parser configuration page in the admin panel. It has three checkboxes, and you can choose which one you want at this time (or all three):
+
+* **Upload reg text.** This means import the text of the regulation and make it show up to readers as a new part.
+* **Upload locations.** This means import the full list of sections and subparts in that part, so that we can tag items to the locations in that part. No visible user impact.
+* **Upload FR docs.** This means import the Federal Register rules that changed (or proposed to change) sections in that part. This FR database has rules back to approximately the early 2000s, with limited information between 1996 and 2000.
+
+eRegs checks for new content overnight, so you can expect to see the new information in eRegs the next day.
+
+## Automated content
+
+Let's say you just checked all three checkboxes. These things should happen overnight:
+
+* The text of the part becomes visible and searchable. You can access it from the homepage Table of Contents and the "jump to".
+* All subparts and sections in that part become available as regulation locations in the admin panel (if they weren't already in there).
+* Any existing Federal Register rules and supplemental content items already tagged to sections in that part will show up in the part sidebars.
+   * We automatically import any other Federal Register rules that changed (or proposed to change) sections in that part.
+* Within the regulation text, any citations to existing SSA sections in our database will become clickable links. For a quick way to check which SSA sections are in our database, look at our Statutes page.
+   * In the admin panel, see the "Statute Link Converter" page if you want to import a new section (click "Import Conversions").
+* Within the regulation text, any citations in the format "XX U.S.C. YYY" or "XX CFR YYY" also become clickable links.
+
+Manual steps we need to do to ensure quality and comprehensiveness:
+
+* Check any new auto-imported Federal Register rules. You can find them as the newest items on our FR Documents page in the admin panel.
+   * For any corrections or withdrawals, go into that item and check the relevant checkboxes - this marking doesn't happen automatically.
+   * Correct any data entry errors. Sometimes older docs have incomplete data in the FR database.
+   * Check the automated grouping. Does it need adjustment to become part of a group of related documents?
+* Check the 

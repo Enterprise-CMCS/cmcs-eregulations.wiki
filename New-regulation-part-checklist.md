@@ -1,6 +1,6 @@
 ## Prep for the import
 
-* Consult the team before adding new parts, in case we think there might be issues with importing that part. For example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable eRegs to display that part's table of contents.
+* Consult the team before adding new parts, in case we think there might be issues with importing that part. For example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable the website to display that part's table of contents.
 
 * In our existing database of supplemental content items, ensure that items relevant to the new part are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the locations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
 
@@ -14,14 +14,14 @@ To import a new part, use the parser configuration page in the admin panel. It h
 * **Upload locations.** This means import the full list of sections and subparts in that part, so that we can tag items to the locations in that part. No visible user impact.
 * **Upload FR docs.** This means import the Federal Register rules that changed (or proposed to change) sections in that part. This FR database has rules back to approximately the early 2000s, with limited information between 1996 and 2000.
 
-eRegs checks for new content overnight, so you can expect to see the new information in eRegs the next day.
+Our system checks for new content overnight, so you can expect to see the new information the next day.
 
 ## Automated content
 
 Let's say you just checked all three checkboxes. These things should happen overnight:
 
 * The text of the part becomes visible and searchable. You can access it from the homepage Table of Contents and the "jump to".
-   * Like all existing parts, from now on, every night eRegs will check for updates to the regulation text and automatically import them.
+   * Like all existing parts, from now on, every night our system will check for updates to the regulation text and automatically import them.
 * All subparts and sections in that part become available as regulation locations in the admin panel (if they weren't already in there).
 * Any items in our database (such as supplemental content items and FR docs) that are already tagged to sections in that part will show up in the part sidebars.
    * We automatically import any other Federal Register rules that changed (or proposed to change) sections in that part.

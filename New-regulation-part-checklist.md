@@ -22,6 +22,7 @@ Let's say you just checked all three checkboxes. These things should happen over
 * All subparts and sections in that part become available as regulation locations in the admin panel (if they weren't already in there).
 * Any items in our database (such as supplemental content items and FR docs) that are already tagged to sections in that part will show up in the part sidebars.
    * We automatically import any other Federal Register rules that changed (or proposed to change) sections in that part.
+   * When you add (or import) a new FR doc or supplemental content item, search.gov automatically adds the new URL to its list of pages to index. Usually they re-index overnight, so after a day or so, that item should show up in full-text resources search results.
 * Within the regulation text, any citations to existing SSA sections in our database will become clickable links. For a quick way to check which SSA sections are in our database, look at our Statutes page.
    * If you want to import a new SSA section, see [these instructions](https://docs.google.com/document/d/14se_BSANJ2Q7Y8OjOLpMLSAye5MpIEkOBhA9-_1RpJY/edit#heading=h.mv84b7bh3hjm). In short, you go to the "Statute Link Converter" panel and click "Import Conversions". 
 * Within the regulation text, any citations in the format "XX U.S.C. YYY" or "XX CFR YYY" also become clickable links.

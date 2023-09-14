@@ -4,6 +4,7 @@
 
 * In our existing database of supplemental content items, ensure that items relevant to the new part are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the locations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
 
+* Refer to our [criteria doc](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit). To fulfill our goals, you may need to find more supplemental content items to add in. How to do this is very much up to the SME.
 ## Configure the import
 
 To import a new part, use the parser configuration page in the admin panel. It has three checkboxes, and you can choose which one you want at this time (or all three):
@@ -19,6 +20,7 @@ eRegs checks for new content overnight, so you can expect to see the new informa
 Let's say you just checked all three checkboxes. These things should happen overnight:
 
 * The text of the part becomes visible and searchable. You can access it from the homepage Table of Contents and the "jump to".
+   * Like all existing parts, from now on, every night eRegs will check for updates to the regulation text and automatically import them.
 * All subparts and sections in that part become available as regulation locations in the admin panel (if they weren't already in there).
 * Any items in our database (such as supplemental content items and FR docs) that are already tagged to sections in that part will show up in the part sidebars.
    * We automatically import any other Federal Register rules that changed (or proposed to change) sections in that part.

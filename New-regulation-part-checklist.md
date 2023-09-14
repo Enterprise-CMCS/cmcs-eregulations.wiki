@@ -1,8 +1,8 @@
 ## Prep for the import
 
-Best to consult the team before adding new parts, in case we think there might be issues with importing that part. For example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable eRegs to display the part table of contents properly.
+* Consult the team before adding new parts, in case we think there might be issues with importing that part. For example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable eRegs to display that part's table of contents.
 
-In our existing database of supplemental content items, ensure that items relevant to the new part are tagged with the right regulation sections or subparts in the new part. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars.
+* In our existing database of supplemental content items, ensure that items relevant to the new part are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the locations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
 
 ## Configure the import
 
@@ -20,16 +20,17 @@ Let's say you just checked all three checkboxes. These things should happen over
 
 * The text of the part becomes visible and searchable. You can access it from the homepage Table of Contents and the "jump to".
 * All subparts and sections in that part become available as regulation locations in the admin panel (if they weren't already in there).
-* Any existing Federal Register rules and supplemental content items already tagged to sections in that part will show up in the part sidebars.
+* Any items in our database (such as supplemental content items and FR docs) that are already tagged to sections in that part will show up in the part sidebars.
    * We automatically import any other Federal Register rules that changed (or proposed to change) sections in that part.
 * Within the regulation text, any citations to existing SSA sections in our database will become clickable links. For a quick way to check which SSA sections are in our database, look at our Statutes page.
-   * In the admin panel, see the "Statute Link Converter" page if you want to import a new section (click "Import Conversions").
+   * If you want to import a new section, go to the "Statute Link Converter" panel and click "Import Conversions". 
 * Within the regulation text, any citations in the format "XX U.S.C. YYY" or "XX CFR YYY" also become clickable links.
 
-Manual steps we need to do to ensure quality and comprehensiveness:
+## Quality assurance steps
 
-* Check any new auto-imported Federal Register rules. You can find them as the newest items on our FR Documents page in the admin panel.
+* Click through all the new subparts. Do they seem to work normally? Great! If you get an unexpected error, tell the team.
+* Check the new auto-imported Federal Register rules. You can find them as the newest items on our FR Documents page in the admin panel.
    * For any corrections or withdrawals, go into that item and check the relevant checkboxes - this marking doesn't happen automatically.
    * Correct any data entry errors. Sometimes older docs have incomplete data in the FR database.
-   * Check the automated grouping. Does it need adjustment to become part of a group of related documents?
-* Check the 
+   * Check the automated grouping. Does it need adjustment to become part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
+* Check the automated citation links within the regulation text. If the text contains a citation that is outdated or contains a clerical error, clicking the link will give the user an error message. We can prevent those citations from becoming links by using the "Change Statute Link Configuration" panel and adding new exceptions.

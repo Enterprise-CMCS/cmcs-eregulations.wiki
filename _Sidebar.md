@@ -4,6 +4,7 @@
 * [[Audiences]]
 * [[Functionality]]
 * [[Policy content]]
+  * [[New regulation part checklist]]
 * Pilot:
   * [[Pilot stage]]
   * [[Potential capabilities]]

@@ -33,6 +33,9 @@ Let's say you just checked all three checkboxes. These things should happen over
    * For any corrections or withdrawals, go into that item and check the relevant checkboxes - this marking doesn't happen automatically.
    * Correct any data entry errors. Sometimes older docs have incomplete data in the FR database.
    * Check the automated grouping. Does it need adjustment to become part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
+* Is this regulation part older than approximately 2000? If yes, somebody needs to research and add in all relevant older FR rules and NPRMs.
+   * You can partially address this by clicking the section footer links to Final Rules and ensuring that we have those docs in our sidebars, along with their NPRMs.
+   * Not all sections have those links though. You just gotta use your subject matter expertise to find any additional rules that are worth having in our sidebars.
 * Check the automated citation links within the regulation text. If the text contains a citation that is outdated or contains a clerical error, clicking the link will give the user an error message. We can prevent those citations from becoming links by using the "Change Statute Link Configuration" panel and adding new exceptions.
 
 ## Next steps

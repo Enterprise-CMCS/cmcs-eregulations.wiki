@@ -30,6 +30,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
   * Date (such as statute)
   * Name (such as CIBs)
   * Description
+* Download as CSV
 
 ### Website aspects
 
@@ -51,7 +52,10 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Accessibility - keyboard navigation
 * Accessibility - screenreader navigation
 
+### Repository
+* Upload item and download it
+
 ### Infrastructure
 
-* Storybook
+* RSS feed page
 * API documentation page

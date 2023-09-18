@@ -54,8 +54,8 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Repository
 
-* Upload item
-* Download item
+* Upload and download new item
+* Download existing item
 * Remove subject
 
 ### Infrastructure

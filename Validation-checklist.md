@@ -53,7 +53,10 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Accessibility - screenreader navigation
 
 ### Repository
-* Upload item and download it
+
+* Upload item
+* Download item
+* Remove subject
 
 ### Infrastructure
 

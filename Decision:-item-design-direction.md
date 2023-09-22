@@ -37,7 +37,7 @@ We have an existing design history of resources. Its most current iteration is u
 - Resources page version:
     - ![image](https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/435342/d3209b16-60de-4a16-9c80-037f680e8905)
 
-We also have a proposal designed specifically for the fields associated with internal policy repository documents. This design was made with the assumption that it would only apply to internal documents, and that we'd learn through further research how to prioritize the possible fields for each document.
+We also have a proposal designed specifically for the fields associated with internal policy repository documents. This design was made with the assumption that it would only apply to internal documents, and that we'd learn through further research how to prioritize the possible fields for each document. Here's the Figma to show [this design in context](https://www.figma.com/proto/KiWw729Nct6tY9gzmvEkVO/Subject-filter-only?page-id=3%3A19&type=design&node-id=3-20&viewport=1001%2C1869%2C1.06&t=4AsCElHlvTARwVg2-1&scaling=min-zoom&starting-point-node-id=112%3A4972&mode=design).
 
 - Version that shows the most fields:
     - <img width="1016" alt="image" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/435342/0473165b-5181-4c24-a814-12d43a860fd0">

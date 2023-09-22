@@ -37,6 +37,7 @@
 * [[Decision: Resources title filtering]]
 * [[Decision: How to handle resources search]]
 * [[Decision: Repository admin tool]]
+* [[Decision: Item design direction]]
 
 ### User research
 * [[Fundamental needs and preferences]]

@@ -46,17 +46,29 @@ We also have a proposal designed specifically for the fields associated with int
 
 Main differences the new version introduces:
 - Font sizes used (uses different sizes for things, and a generally higher size, although all the sizes are used elsewhere on the site)
-- Doesn't have all of the other design variants defined, which are likely important
+- Doesn't have all of the other design variants defined, which are likely important. Mainly this means there's no sidebar version, and no homepage version.
 - Which fields are currently displayed
-- Emphasis/order of the fields
-- View document button
-- Designed with subjects
-- Designed to support multiple dates for a document, if relevant
-- Designed to connect dates with groups/owners/individuals
-- Designed with possibility of states
-- Designed without multiple levels of document type
-- Designed without summary/teaser
-- Designed to expand/collapse regulation and statute citations separately
+- Emphasis/order of the fields.
+- View document button. This could be helpful in reducing the amount of time someone has to look for what to click, especially with a lot of fields where it's not necessarily clear what to click on.
+- Designed with subjects. This is a new component.
+- Designed to support multiple dates for a document, if relevant. We could collapse/expand them, if we determine that it's relevant to include upload dates, modified dates, etc.
+- Designed to connect dates with groups/owners/individuals. This is intended to allow dates and people to go together, like they often do on a news article.
+- Designed with possibility of states. We aren't sure yet whether this is necessary. If it is, it's designed to go next to the document type.
+- Designed without multiple levels of document type. Some documents in the existing version have a document type and a document subtype, although many do not.
+- Designed without summary/teaser. This is minor for now, but important if/when we incorporate full text search. The Figma file does have a setting for that, but there isn't really any example data to show yet. It's a relatively solved design issue, but it's not currently used very much in the design.
+- Designed to expand/collapse regulation and statute citations separately. Right now, it uses REGULATIONS in all caps; in all likelihood I think we might want to stop doing that if we use this design. Similarly to how Publish Date is not capitalized.
+
+### How the Figma works
+
+In the Figma file ([edit mode](https://www.figma.com/file/KiWw729Nct6tY9gzmvEkVO/Subject-filter-only?type=design&node-id=3%3A20&mode=design&t=FpIIeqc6EzbmNFWF-1)), there is a result item with two main variants: "Search Page" (because it's derived from the search results page) and "New".
+
+<img width="706" alt="image" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/435342/06d6e1ea-f54e-49b8-924a-e169574cb229">
+
+When using the component, you can switch between the variants and configure which fields will show up:
+
+<img width="237" alt="image" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/435342/f112a4b0-c9c6-404f-ab19-f4973e233c10">
+
+Both versions are at what I would call a relatively early stage. They need some refinement and some decisions (hence this document), and once a decision is made, there'll be some additional design work to do.
 
 ## What we don't know
 

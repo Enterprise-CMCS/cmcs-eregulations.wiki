@@ -83,6 +83,7 @@ Main differences the new version introduces:
     - Make sure the subject design works well
     - If we like the separate "view document" link, we could add it
     - We should investigate how much work it is to incorporate that component into the new page design (I'm guessing it's not much extra, but is that accurate?)
+    - We do still have a lot of design inconsistency and it may be difficult to get to it if we don't introduce new elements when we have the space. This is not bad, but worth noting.
 - If we decide to only use the new version, we'd have some significant work:
     - Make a version of public documents that can go alongside the internal ones
     - Make a version of the new design that can go in all the other places

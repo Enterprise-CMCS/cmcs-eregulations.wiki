@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Policy repository item design; potentially other item designs as well |
 | Date started | 2023-09-22 |
-| Date finished | |
-| Decision status | first draft |
-| Summary of outcome |  |
+| Date finished | 2023-10-03 |
+| Decision status | Done |
+| Summary of outcome | Stick with existing item styles deployed on the combined search page, with the addition of clickable subjects. We want to work on evolving toward incorporating patterns from this new design, but will need to do it across the site. |
 
 ## Background/context
 

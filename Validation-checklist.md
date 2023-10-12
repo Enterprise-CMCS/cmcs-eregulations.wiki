@@ -55,6 +55,9 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 ### Repository
 
 * Upload and download new item
+  * File with long filename
+  * Large file (more than 5 mb)
+  * File with tricky characters in filename, such as `\ /`
 * Download existing item
 * Delete item
 * Add item with very long description and title, including Unicode characters

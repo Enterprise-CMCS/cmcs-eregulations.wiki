@@ -56,7 +56,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 * Upload and download new item
   * File with long filename
-  * Large file (more than 5 mb)
+  * Large file (more than 5 mb) [not currently supported]
   * File with tricky characters in filename, such as `\ /`
 * Download existing item
 * Delete item

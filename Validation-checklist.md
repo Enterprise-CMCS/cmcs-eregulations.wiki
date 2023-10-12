@@ -56,6 +56,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 * Upload and download new item
 * Download existing item
+* Delete item
 * Add, rename, remove subjects
 * Add item with very long description and title, including Unicode characters
 * Add lots of citations to an item, including citations that are out of scope for eRegs and shouldn't visibly display (like 42 CFR 3.404)

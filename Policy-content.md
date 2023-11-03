@@ -10,14 +10,9 @@ Potential analyses we could do to help us prioritize parts:
 
 For State Officers and other DSS staff:
 * 45 CFR 75 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards
-* 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)
 
 To support FMG folks:
 * 42 CFR 483 - Requirements for States and Long Term Care Facilities
-
-ACA-related requirements impact Medicaid as well:
-* 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
-* 45 CFR 156 - Health Insurance Issuer Standards Under the Affordable Care Act, Including Standards Related to Exchanges
 
 To support Basic Health Program:
 * 45 CFR 144 - Requirements Relating to Health Insurance Coverage
@@ -47,6 +42,8 @@ Additional helpful info for CMCS staff:
 
 In priority order for supplemental content:
 
+42:
+
 * 433 - State Fiscal Administration
 * 440 - Services: General Provisions
 * 435 - Eligibility In The States, District Of Columbia, The Northern Mariana Islands, And American Samoa
@@ -63,7 +60,14 @@ In priority order for supplemental content:
 * 456 - Utilization Control
 * 460 - Programs of All-inclusive Care for the Elderly
 * 400 - Introduction; Definitions [Only 400.203 is relevant to Medicaid]
-* 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium and Cost Sharing, Allotments, and Reconcilation
+* 600 - Administration, Eligibility, Essential Health Benefits, Performance Standards, Service Delivery Requirements, Premium and Cost Sharing, Allotments, and Reconciliation
+
+45:
+
+* 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)
+* 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
+* 45 CFR 156 - Health Insurance Issuer Standards Under the Affordable Care Act, Including Standards Related to Exchanges
+
 
 ## Resources linking system
 

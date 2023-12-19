@@ -14,9 +14,9 @@ If the desired keyword(s) exist only in the document metadata (FR doc **name** o
 * Supplemental content: **name** (grey metadata) and **description** (blue link).
 * Uploaded files: **name** (blue link) and **summary** (black text).
 
-If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata if available + blue link) AND:
+If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata and blue link) AND:
 
-* For all types of documents, show the relevant headline (excerpt) from the full-text content in black text. (For uploaded files, this headline replaces the summary.)
+* For all types of documents, show the relevant headline (excerpt) from the full-text content, in black text. (For uploaded files, this headline replaces the summary.)
 
 ## Search result ranking 
 

@@ -14,7 +14,7 @@ If the desired keyword(s) exist only in the document metadata (FR doc **name** o
 
 If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata if available + blue link) AND:
 
-* Show the headline from the full-text content in black text. (For uploaded files, this headline replaces the summary.)
+* For all types of documents, show the relevant headline (excerpt) from the full-text content in black text. (For uploaded files, this headline replaces the summary.)
 
 We also always show the document category/type, date, subjects, and related citations if available.
 

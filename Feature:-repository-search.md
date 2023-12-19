@@ -6,7 +6,9 @@ For context, our fields for FR docs, supplemental content, and uploaded files ar
 
 ## Search result display
 
-If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**) show:
+In search results, we always show the document category/type, date, subjects, and related citations if available.
+
+If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show the document metadata. This means:
 
 * FR doc: **name** (grey metadata) and **description** (blue link).
 * Supplemental content: **name** (grey metadata) and **description** (blue link).
@@ -15,8 +17,6 @@ If the desired keyword(s) exist only in the document metadata (FR doc **name** o
 If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata if available + blue link) AND:
 
 * For all types of documents, show the relevant headline (excerpt) from the full-text content in black text. (For uploaded files, this headline replaces the summary.)
-
-We also always show the document category/type, date, subjects, and related citations if available.
 
 ## Search result ranking 
 

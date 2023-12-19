@@ -18,6 +18,7 @@
   * [[Admin panel structure]]
 * [[Feature: timeline]]
 * [[Feature: definitions]]
+* [[Feature: repository search]]
 
 ### Decisions
 * [[Decision: Reg content sources]]

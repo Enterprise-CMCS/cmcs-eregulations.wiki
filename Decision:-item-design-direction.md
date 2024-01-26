@@ -83,7 +83,6 @@ Both versions are at what I would call a relatively early stage. They need some 
     - There's a rough version of that in the Figma:
     - <img width="748" alt="image" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/435342/8a7de97b-e3f2-45c3-915f-8abf1f1aef8b">
 - If only the new version exists, there are several things that might be on those documents that would need to be integrated
-- 
 
 ## Consequences
 

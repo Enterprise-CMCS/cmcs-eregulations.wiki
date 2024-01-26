@@ -22,7 +22,7 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 See [this doc for context](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
 
-Rank filter should be 0.05 in all environements.
+Rank filter should be 0.05 in all environements, for both plain (no quotes) and phrase (quoted) search queries.
 
 Weights:
 

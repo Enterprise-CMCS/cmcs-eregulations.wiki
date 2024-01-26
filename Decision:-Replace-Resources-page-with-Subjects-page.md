@@ -27,7 +27,7 @@ We want to remove this Resources page and replace it with our "Find Policy Docum
 
 ### What we know
 
-According to our analytics, our users rarely search using this page. Instead, they use our "combined search" page (available from the top-right search box). But this lack of use may be partly because the page has a vague name.
+According to our analytics, our users rarely search using the resources page. Instead, they use our "combined search" page (available from the top-right search box). This lack of use may be partly because the resources page has a vague name.
 
 We believe that offering a way to navigate by subject ("Find Policy Documents" page) and a better search experience (in the existing "combined search" page) will be more helpful than continuing to offer this page.
 

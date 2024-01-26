@@ -6,7 +6,7 @@
 | Decision status | In progress |
 | Summary of outcome |  |
 
-## Background/context
+## Context
 
 We have a page at /resources/ with the following features for policy research in public resources (supplemental content and Federal Register documents):
 
@@ -19,13 +19,13 @@ We have a page at /resources/ with the following features for policy research in
 * Sort by newest or oldest (or relevance for keyword searches)
 * Apply multiple filters, such as searching by keyword within a category
 
-[Summary of research about the Resources page from June 2023](https://macbis.dovetail.com/insights/Research-findings-on-the-Resources-Page-2702dl8ygcZuGdGO5LAmhm) (requires login).
+[Summary of user research about the Resources page from June 2023](https://macbis.dovetail.com/insights/Research-findings-on-the-Resources-Page-2702dl8ygcZuGdGO5LAmhm) (requires login).
 
-### Core questions
+## Core questions
 
 We want to remove this Resources page and replace it with our "Find Policy Documents" page (aka our subjects page), while providing improved relevance and filters in our site-wide search ("combined search"). What do we need to do before we can remove the Resources page?
 
-### What we know
+## What we know
 
 According to our analytics, our users rarely search using the resources page. Instead, they use our "combined search" page (available from the top-right search box). This lack of use may be partly because the resources page has a vague name.
 
@@ -33,47 +33,47 @@ We believe that offering a way to navigate by subject ("Find Policy Documents" p
 
 We know we need to offer a "Find Policy Documents" page that does not require logging in, and we need to link it from the navigation header.
 
-#### Value of specific features and whether we're replacing them
+### Value of features and whether we're replacing them
 
-##### Text that explains what we mean by "resources"
+#### Text that explains what we mean by "resources"
 
 We may want to offer a context statement on the "Find Policy Documents" page.
 
-##### View all public items
+#### View all public items
 
 This is probably not important. When we did some [user research about our homepage](https://macbis.dovetail.com/insights/People-preferred-the-new-homepage-design-over-the-current-design-5hkD9UwIBG0oH3DISEiFmc), people tended to not find the "recent" sections very helpful (although they didn't mind them).
 
-##### Keyword search (metadata only)
+#### Keyword search (metadata only)
 
 We will offer much better keyword search via the revised "combined search" page.
 
-##### Filter by related title, part, subpart, or section
+#### Filter by related title, part, subpart, or section
 
 This is not as useful as we expected it to be. We'd like to offer a way to filter by title and part in our revised "combined search" page, although lower priority than other filters.
 
-Rebecca said: "Every once in a while I use the part filter because for example something like 'application' could span a lot of areas, and I was looking for it specifically for eligibility, so I wanted to narrow it down. I rarely use subpart or section."
+Rebecca said: "Every once in a while I use the part filter because, for example, something like 'application' could span a lot of areas, and I was looking for it specifically for eligibility, so I wanted to narrow it down. I rarely use subpart or section."
 
 The "search these resources" button (on regulation subpart sidebars) relies on this feature (including the subpart and section filters), but we're removing that button.
 
-##### Filter by category or subcategory
+#### Filter by category or subcategory
+
+We are planning to offer filter by category on the revised "combined search" page. We can include filter by subcategory if needed.
+
+#### Download CSV of results (all items or filtered results)
+
+Britta uses it (see [[Export data in JSON, RSS, CSV]]) but is okay with rebuilding it later.
+
+#### Sort by newest or oldest (or relevance for keyword searches)
 
 We are planning to offer this on the revised "combined search" page.
 
-##### Download CSV of results (all items or filtered results)
-
-Britta uses it but is okay with rebuilding it later.
-
-##### Sort by newest or oldest (or relevance for keyword searches)
-
-We are planning to offer this on the revised "combined search" page.
-
-##### Apply multiple filters, such as searching by keyword within a category
+#### Apply multiple filters, such as searching by keyword within a category
 
 We are planning to offer this on the revised "combined search" page.
 
 ### What we don't know
 
-We haven't asked our users (for example, using our CMS Slack channel) if any of them use this page for a particular reason.
+We haven't asked our users (for example, using our CMS Slack channel) if any of them use the resources page for a particular reason.
 
 We don't have an analytics report that could easily tell us whether people use the filters without searching, although we might be able to make one.
 

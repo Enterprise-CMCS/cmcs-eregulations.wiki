@@ -96,7 +96,7 @@ We expect removing the resources page to:
 * Ease the path to upgrading from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
 * Make it easier to refactor our resource models, after we get LocalStack in place - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
 
-**To build our desired "combined search" experience, we need these steps (some can be done in parallel with each other):**
+**To build a basic "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
 1. Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
 1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [TBD]

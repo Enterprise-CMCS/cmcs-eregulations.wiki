@@ -81,7 +81,7 @@ We don't have an analytics report that could easily tell us whether people use t
 
 *Draft for review with team*
 
-To remove the resources page, the minimum steps are:
+**To remove the resources page, the minimum steps are:**
 
 1. Make the "Find Policy Documents" page available while logged out - [EREGCSC-2499](https://jiraent.cms.gov/browse/EREGCSC-2499)
 1. Update the navigation header to link to the "Find Policy Documents" page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
@@ -93,7 +93,7 @@ To remove the resources page, the minimum steps are:
 
 We expect removing the resources page to also ease the path to upgrading from Vue 2 to Vue 3.
 
-To build our desired "combined search" experience that would be better than the resources page, we need the following steps (some can be done in parallel with each other):
+**To build our desired "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
 1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446) is part of this
 1. On "Find Policy Documents" pages, build the filter-by-category option that includes both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
@@ -108,7 +108,7 @@ To build our desired "combined search" experience that would be better than the 
 1. Add filter by category to "combined search" page [TBD]
 1. Update "Find Policy Documents" pages to lead to "combined search" experience for search results [TBD]
 
-To replace useful functionality from the resources page, we should also:
+**To replace useful functionality from the resources page, we should also:**
 
 1. Enable pagination for results [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
 1. Consider adding explanatory text to the "Find Policy Documents" page [TBD]

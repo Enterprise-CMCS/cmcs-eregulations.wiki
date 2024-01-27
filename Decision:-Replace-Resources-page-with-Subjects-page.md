@@ -110,7 +110,7 @@ We expect removing the resources page to also ease the path to upgrading from Vu
 
 **To replace useful functionality from the resources page, we should also:**
 
-1. Enable pagination for results [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
+1. Enable pagination for results in the "Find Policy Documents" page [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
 1. Consider adding explanatory text to the "Find Policy Documents" page [TBD]
 1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) [TBD]
 1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?) [TBD]

@@ -87,42 +87,42 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Update the navigation header to link to the "Find Policy Documents" page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
 1. Remove "Search These Resources" button - [EREGCSC-2506](https://jiraent.cms.gov/browse/EREGCSC-2506)
 1. Remove the "View More Changes" buttons on the homepage (under the "Recent Subregulatory Guidance" and "Recent Rules" tabs) - [EREGCSC-2519](https://jiraent.cms.gov/browse/EREGCSC-2519)
-1. If needed, update the path for the "Find Policy Documents" page [TBD]
+1. If needed, update the path for the "Find Policy Documents" page - [TBD]
 1. Redirect the resources page path (/resources/) to the new path - [TBD]
 1. Remove the resources page code - [TBD]
 
 We expect removing the resources page to:
 
-* Ease the path to upgrading from Vue 2 to Vue 3 [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
-* Make it easier to refactor our resource models, after we get LocalStack in place [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
+* Ease the path to upgrading from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
+* Make it easier to refactor our resource models, after we get LocalStack in place - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
 
 **To build our desired "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
-1. Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
-1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) [TBD]
-1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in [TBD]
-1. On the current two-column "combined search" page, enable showing subject tags on items in results (after we make the "Find Policy Documents" page available while logged out) [TBD]
+1. Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
+1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [TBD]
+1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in - [TBD]
+1. On the current two-column "combined search" page, enable showing subject tags on items in results (after we make the "Find Policy Documents" page available while logged out) - [TBD]
 1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446) is part of this
-1. Add filter by subject to "combined search" page [TBD]
-1. Update "Find Policy Documents" pages to lead to "combined search" experience for search results [TBD]
+1. Add filter by subject to "combined search" page - [TBD]
+1. Update "Find Policy Documents" pages to lead to "combined search" experience for search results - [TBD]
 
 **Can be delayed, but will be needed for sustainability:**
 
-1. Auto-index new public items
-1. Auto-index new internal items [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
+1. Auto-index new public items - [TBD]
+1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
 
 **To replace useful functionality from the resources page, we should:**
 
 1. On "Find Policy Documents" pages, build filter-by-category for both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
-1. Add filter by category to "combined search" page [TBD]
-1. Enable pagination for results in "Find Policy Documents" pages [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
-1. Consider adding explanatory text to the "Find Policy Documents" homepage [TBD]
-1. Add "sort by" newest/oldest/relevance in "combined search" page [TBD]
+1. Add filter by category to "combined search" page - [TBD]
+1. Enable pagination for results in "Find Policy Documents" pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
+1. Consider adding explanatory text to the "Find Policy Documents" homepage - [TBD]
+1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
 
 **Nice to have:**
 
-1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) [TBD]
-1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?) [TBD]
+1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) - [TBD]
+1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?) - [TBD]
 
 ## Consequences
 

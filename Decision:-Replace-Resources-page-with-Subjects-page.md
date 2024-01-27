@@ -91,7 +91,10 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Redirect the resources page path (/resources/) to the new path - [TBD]
 1. Remove the resources page code - [TBD]
 
-We expect removing the resources page to also ease the path to upgrading from Vue 2 to Vue 3.
+We expect removing the resources page to:
+
+* Ease the path to upgrading from Vue 2 to Vue 3 [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
+* Make it easier to refactor our resource models, after we get LocalStack in place [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
 
 **To build our desired "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
@@ -112,8 +115,8 @@ We expect removing the resources page to also ease the path to upgrading from Vu
 
 1. On "Find Policy Documents" pages, build filter-by-category for both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. Add filter by category to "combined search" page [TBD]
-1. Enable pagination for results in the "Find Policy Documents" page [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
-1. Consider adding explanatory text to the "Find Policy Documents" page [TBD]
+1. Enable pagination for results in "Find Policy Documents" pages [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
+1. Consider adding explanatory text to the "Find Policy Documents" homepage [TBD]
 1. Add "sort by" newest/oldest/relevance in "combined search" page [TBD]
 
 **Nice to have:**

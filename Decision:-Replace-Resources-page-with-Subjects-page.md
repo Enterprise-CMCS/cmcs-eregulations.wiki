@@ -103,6 +103,7 @@ We expect removing the resources page to:
 1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [TBD]
 1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in - [TBD]
    * Before we do this, there may be benefit in doing our refactor of resource models (or at least making decisions on what refactor we want to do)
+1. On the current two-column "combined search" page, condense display of citations [LINK TO JIRA]
 1. On the current two-column "combined search" page, enable showing subject tags on items in results (after we make the "Find Policy Documents" page available while logged out) - [TBD]
 1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446) is part of this
 1. Add filter by subject to "combined search" page - [TBD]
@@ -122,6 +123,10 @@ We expect removing the resources page to:
 1. Consider adding explanatory text to the "Find Policy Documents" homepage - [TBD]
 1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
 
+**Probably important:**
+1. Filter by group/division on subject pages [FIND JIRA TICKET]
+1. Filter by group/division on combined search results
+
 **Nice to have:**
 
 1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) - [TBD]
@@ -129,3 +134,4 @@ We expect removing the resources page to:
 
 ## Consequences
 
+We don't currently have a design for providing a list of all items in X category (or all items sorted by newest), etc. We would need to design that if we wanted it. We feel confident we can set something up for that if we need to.

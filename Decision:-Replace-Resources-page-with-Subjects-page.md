@@ -3,7 +3,7 @@
 | Relevant features | Resources page, internal documents, combined search |
 | Date started | 2024-01-26 |
 | Date finished |   |
-| Decision status | In progress |
+| Decision status | In review |
 | Summary of outcome |  |
 
 ## Context
@@ -78,8 +78,6 @@ We haven't asked our users (for example, using our CMS Slack channel) if any of 
 We don't have an analytics report that could easily tell us whether people use the filters without searching, although we might be able to make one.
 
 ## Decision
-
-*Draft for review with team*
 
 **To remove the resources page, the minimum steps are:**
 

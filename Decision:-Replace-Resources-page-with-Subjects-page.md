@@ -99,12 +99,15 @@ We expect removing the resources page to:
 **To build a basic "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
 1. Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
+1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [underlying decision required about how to structure public resources vs internal resources]
 1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [TBD]
 1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in - [TBD]
+   * Before we do this, there may be benefit in doing our refactor of resource models (or at least making decisions on what refactor we want to do)
 1. On the current two-column "combined search" page, enable showing subject tags on items in results (after we make the "Find Policy Documents" page available while logged out) - [TBD]
 1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446) is part of this
 1. Add filter by subject to "combined search" page - [TBD]
 1. Update "Find Policy Documents" pages to lead to "combined search" experience for search results - [TBD]
+1. Retire search.gov integration code and parameters
 
 **Can be delayed, but will be needed for sustainability:**
 

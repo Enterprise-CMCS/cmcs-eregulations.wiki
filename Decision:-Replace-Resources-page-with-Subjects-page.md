@@ -118,6 +118,7 @@ We expect removing the resources page to:
 
 **To replace useful functionality from the resources page, we should:**
 
+1. Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. On "Find Policy Documents" pages, build filter-by-category for both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. Add filter by category to "combined search" page - [TBD]
 1. Enable pagination for results in "Find Policy Documents" pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)

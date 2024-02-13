@@ -85,7 +85,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Remove the "View More Changes" buttons on the homepage (under the "Recent Subregulatory Guidance" and "Recent Rules" tabs) - [EREGCSC-2519](https://jiraent.cms.gov/browse/EREGCSC-2519)
 1. Make the "Find Policy Documents" page available while logged out - [EREGCSC-2499](https://jiraent.cms.gov/browse/EREGCSC-2499)
 1. Update the navigation header to link to the "Find Policy Documents" page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
-1. If needed, update the path for the "Find Policy Documents" page - [TBD]
+1. If needed, update the path for the "Find Policy Documents" page - [EREGCSC-2536](https://jiraent.cms.gov/browse/EREGCSC-2536)
 1. Redirect the resources page path (/resources/) to the new path - [TBD]
 1. Remove the resources page code - [TBD]
 
@@ -98,15 +98,18 @@ We expect removing the resources page to:
 
 1. Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
 1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [underlying decision required about how to structure public resources vs internal resources]
-1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [TBD]
+1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
+1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [EREGCSC-2538](https://jiraent.cms.gov/browse/EREGCSC-2538)
 1. Refactor our resource models (or at least make decisions about what we want to do) - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
-1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in - [TBD]
 1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
+1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in - [TBD]
+1. Convert existing two-column "combined search" page to one column [TBD]
 1. On the current two-column "combined search" page, enable showing subject tags on items in results (after we make the "Find Policy Documents" page available while logged out) - [TBD]
-1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446) is part of this
 1. Add filter by subject to "combined search" page - [TBD]
 1. Update "Find Policy Documents" pages to lead to "combined search" experience for search results - [TBD]
-1. Retire search.gov integration code and parameters
+    * Remove search from sidebar
+    * Add search to subject pages
+1. Retire search.gov integration code and parameters [TBD]
 
 **Can be delayed, but will be needed for sustainability:**
 

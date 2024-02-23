@@ -1,4 +1,4 @@
-This page is mainly intended for team members, although it could also be of interest to anyone reusing the codebase for a new project.
+This page is mainly intended for team members who need to understand how our system is designed to work, although it could also be of interest to anyone reusing the codebase for a new project.
 
 ## Authentication
 

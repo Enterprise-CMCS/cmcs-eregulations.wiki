@@ -1,3 +1,5 @@
+This page is mainly intended for team members, although it could also be of interest to anyone reusing the codebase for a new project.
+
 ## Authentication
 
 We use two authentication methods:
@@ -8,7 +10,7 @@ We use two authentication methods:
 Users in our production environment use CMS IDM. Team members use Django user authentication for development purposes.
 
 Dev info:
-* [Working with CMS Single-Sign-On](../../blob/main/README.md#working-with-cms-single-sign-on) in our readme.
+* [Working with CMS Single-Sign-On](../../blob/main/README.md#working-with-cms-single-sign-on) in our readme
 * [Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit)
 
 ## How to log in
@@ -22,16 +24,14 @@ We have four roles: reader, editor, manager, admin.
 
 Django includes a "groups" feature for managing permissions. We have one group for each role.
 
-CMS IDM is connected to a "job code" system that manages authorization: individual users request a specific job code appropriate to their role for each CMS application they use. We have four job codes per IDM environment, one for each role. Each job code is connected to a Django group.
+CMS IDM is connected to a "job code" system that manages authorization: individual users request a specific job code appropriate to their role for each CMS application they use. We have four job codes per IDM environment, one for each role. Each job code is connected to a Django group. [Details about job codes and roles (requires login)](https://confluenceent.cms.gov/display/CED/Job+codes).
 
-So the expected process for an IDM user is:
+The expected process for an IDM user is:
 1. Have an IDM account
 1. Request an eRegs job code within the CMS system
 1. Job code is approved
 1. Log into eRegs
 1. eRegs automatically creates the user with the appropriate group according to their job code
-
-[More documentation of job codes and roles (requires login)](https://confluenceent.cms.gov/display/CED/Job+codes).
 
 For Django user authentication for team members, we create users, manage permissions, and deactivate users by hand.
 

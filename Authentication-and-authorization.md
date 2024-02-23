@@ -7,7 +7,14 @@ We use two authentication systems:
 
 Users in our production environment use CMS IDM. Team members use Django login for development purposes.
 
-[Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit).
+Dev info:
+* [Working with CMS Single-Sign-On](../../blob/main/README.md#working-with-cms-single-sign-on) in our readme.
+* [Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit)
+
+## How to log in
+
+1. CMS IDM: `/login/`
+2. Django authentication: `/admin/`
 
 ## Authorization
 
@@ -27,11 +34,6 @@ So the expected process for an IDM user is:
 [More documentation of job codes and roles (requires login)](https://confluenceent.cms.gov/display/CED/Job+codes).
 
 For Django username-and-password authentication for team members, we create users, manage permissions, and deactivate users by hand.
-
-## How to log in
-
-1. CMS IDM: `/login/`
-2. Django authentication: `/admin/`
 
 ## Environments
 

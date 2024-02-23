@@ -1,11 +1,11 @@
 ## Authentication
 
-We use two authentication systems:
+We use two authentication methods:
 
 1. [CMS Identity Management (IDM)](https://www.cms.gov/data-research/cms-information-technology/cms-identity-management), which we tend to call "EUA" informally. This is a single-sign-on system built on Okta, and it includes multi-factor authentication.
 2. [Django user authentication](https://docs.djangoproject.com/en/5.0/topics/auth/), which is a simple username-and-password system.
 
-Users in our production environment use CMS IDM. Team members use Django login for development purposes.
+Users in our production environment use CMS IDM. Team members use Django user authentication for development purposes.
 
 Dev info:
 * [Working with CMS Single-Sign-On](../../blob/main/README.md#working-with-cms-single-sign-on) in our readme.
@@ -33,23 +33,23 @@ So the expected process for an IDM user is:
 
 [More documentation of job codes and roles (requires login)](https://confluenceent.cms.gov/display/CED/Job+codes).
 
-For Django username-and-password authentication for team members, we create users, manage permissions, and deactivate users by hand.
+For Django user authentication for team members, we create users, manage permissions, and deactivate users by hand.
 
 ## Environments
 
-Options supported in each environment:
+Methods supported:
 
 * Dev local
-  * Django login
+  * Django auth
 * Experimental branches
-  * Django login
+  * Django auth
   * One branch is configured to enable Test IDM
 * Dev environment
-  * Django login
+  * Django auth
   * Test IDM
 * Val environment
-  * Django login
+  * Django auth
   * Val IDM
 * Prod environment
-  * Django login
+  * Django auth
   * Prod IDM

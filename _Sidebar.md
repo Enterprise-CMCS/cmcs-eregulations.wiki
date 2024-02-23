@@ -70,6 +70,7 @@
 * [[Deploying Experimental Branches]]
 * [[Certificate Renewal]]
 * [[Validation checklist]]
+* [[Authentication and authorization]]
 
 ### Data
 * [[Export data in JSON, RSS, CSV]]

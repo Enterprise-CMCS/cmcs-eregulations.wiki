@@ -53,7 +53,7 @@ Methods supported:
   * Test IDM
 * Val environment
   * Django auth
-  * Val IDM
+  * Val (Impl) IDM
 * Prod environment
   * Django auth
   * Prod IDM

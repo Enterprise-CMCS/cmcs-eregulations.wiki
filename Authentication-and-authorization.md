@@ -10,7 +10,7 @@ We use two authentication methods:
 Users in our production environment use CMS IDM. Team members use Django user authentication for development purposes.
 
 Dev info:
-* [Working with CMS Single-Sign-On](../../blob/main/README.md#working-with-cms-single-sign-on) in our readme
+* [Working with CMS Single-Sign-On](https://github.com/Enterprise-CMCS/cmcs-eregulations?tab=readme-ov-file#working-with-cms-single-sign-on) in our readme
 * [Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit)
 
 ## How to log in

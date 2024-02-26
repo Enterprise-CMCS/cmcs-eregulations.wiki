@@ -39,6 +39,8 @@ For Django user authentication for team members, we create users, manage permiss
 
 See [Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit) for all URLs registered in Okta.
 
+Configuration for each environment is controlled by the [DJANGO_SETTINGS_MODULE](https://docs.djangoproject.com/en/5.0/topics/settings/#designating-the-settings) environment variable. Local is `cmcs_regulations.settings.local`, and everything else is `cmcs_regulations.settings.deploy`.
+
 Methods supported:
 
 * Dev local

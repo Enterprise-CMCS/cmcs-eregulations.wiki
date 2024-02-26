@@ -43,7 +43,7 @@ Methods supported:
   * Django auth
 * Experimental branches
   * Django auth
-  * [One branch is configured to enable Test IDM](https://github.com/Enterprise-CMCS/cmcs-eregulations/tree/EREGCSC-2449-enable-eua-login-by-default)
+  * One branch is configured to enable Test IDM
 * Dev environment
   * Django auth
   * Test IDM

@@ -37,6 +37,8 @@ For Django user authentication for team members, we create users, manage permiss
 
 ## Environments
 
+See [Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit) for all URLs registered in Okta.
+
 Methods supported:
 
 * Dev local

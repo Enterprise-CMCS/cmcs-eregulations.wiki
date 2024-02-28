@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | [Full-text resources search](https://jiraent.cms.gov/browse/EREGCSC-1768) |
 | Date started | 2023-04-11 |
-| Date finished | |
-| Decision status | Working on it |
-| Summary of outcome |  |
+| Date finished | 2023-04-28 |
+| Decision status | Done |
+| Summary of outcome | We decided to use search.gov. |
 
 ## Background/context
 

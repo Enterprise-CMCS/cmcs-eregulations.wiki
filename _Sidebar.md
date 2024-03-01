@@ -39,6 +39,7 @@
 * [[Decision: How to handle resources search]]
 * [[Decision: Repository admin tool]]
 * [[Decision: Item design direction]]
+* [[Decision: Replace Resources page with Subjects page]]
 
 ### User research
 * [[Fundamental needs and preferences]]

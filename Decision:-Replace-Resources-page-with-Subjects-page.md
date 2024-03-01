@@ -113,9 +113,9 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **To replace useful functionality from the resources page, we should:**
 
-1. Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
-1. On subject pages, build filter-by-category for both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
+1. [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. Add filter by category to "combined search" page - [TBD]
+1. Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
 1. Consider adding explanatory text to the subject homepage - [TBD]
 1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]

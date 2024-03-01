@@ -21,6 +21,8 @@ We have a page at /resources/ with the following features for policy research in
 
 [Summary of user research about the Resources page from June 2023](https://macbis.dovetail.com/insights/Research-findings-on-the-Resources-Page-2702dl8ygcZuGdGO5LAmhm) (requires login).
 
+<img width="800" alt="Screenshot 2024-03-01 at 10 57 40 AM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/f7a38a7b-86bb-4fcc-84ba-fff8882bdd8b">
+
 ## Core questions
 
 We want to remove this Resources page and replace it with our "Find Policy Documents" page (aka our subjects page), while providing improved relevance and filters in our site-wide search ("combined search"). What do we need to do before we can remove the Resources page?
@@ -81,53 +83,42 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **To remove the resources page, the minimum steps are:**
 
-1. Remove "Search These Resources" button - [EREGCSC-2506](https://jiraent.cms.gov/browse/EREGCSC-2506)
-1. Remove the "View More Changes" buttons on the homepage (under the "Recent Subregulatory Guidance" and "Recent Rules" tabs) - [EREGCSC-2519](https://jiraent.cms.gov/browse/EREGCSC-2519)
-1. Make the "Find Policy Documents" page available while logged out - [EREGCSC-2499](https://jiraent.cms.gov/browse/EREGCSC-2499)
-1. Update the navigation header to link to the "Find Policy Documents" page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
-1. If needed, update the path for the "Find Policy Documents" page - [EREGCSC-2536](https://jiraent.cms.gov/browse/EREGCSC-2536)
-1. Redirect the resources page path (/resources/) to the new path - [TBD]
-1. Remove the resources page code - [TBD]
-
-We expect removing the resources page to:
-
-* Ease the path to upgrading from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
-* Make it easier to refactor our resource models, after we get LocalStack in place - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
+1. ✅ Remove "Search These Resources" button - [EREGCSC-2506](https://jiraent.cms.gov/browse/EREGCSC-2506)
+1. ✅ Remove the "View More Changes" buttons on the homepage (under the "Recent Subregulatory Guidance" and "Recent Rules" tabs) - [EREGCSC-2519](https://jiraent.cms.gov/browse/EREGCSC-2519)
+1. ✅ Make the subjects page available while logged out - [EREGCSC-2499](https://jiraent.cms.gov/browse/EREGCSC-2499)
+1. ✅ Update the path for the subjects page - [EREGCSC-2536](https://jiraent.cms.gov/browse/EREGCSC-2536)
+1. 🔜 Update the navigation header to link to the subjects page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
+1. 🔜 Remove the resources page code and redirect the resources page path (/resources/) to the new path - [EREGCSC-2537](https://jiraent.cms.gov/browse/EREGCSC-2537)
 
 **To build a basic "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
-1. Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
-1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [underlying decision required about how to structure public resources vs internal resources]
-1. Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
-1. On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) - [EREGCSC-2538](https://jiraent.cms.gov/browse/EREGCSC-2538)
-1. Refactor our resource models (or at least make decisions about what we want to do) - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
+1. 🔜 Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
+1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
+1. ✅ On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) and include internal results - [EREGCSC-2538](https://jiraent.cms.gov/browse/EREGCSC-2538)
+1. On the current two-column "combined search" page, enable showing subject tags on items in results - [EREGCSC-2557](https://jiraent.cms.gov/browse/EREGCSC-2557)
+1. Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
 1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
-1. On the current two-column "combined search" page, enable showing internal results in "resources" column if logged in - [TBD]
-1. Convert existing two-column "combined search" page to one column [TBD]
-1. On the current two-column "combined search" page, enable showing subject tags on items in results (after we make the "Find Policy Documents" page available while logged out) - [TBD]
+1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [TBD]
+1. Remove search box from subject page sidebars - [TBD]
 1. Add filter by subject to "combined search" page - [TBD]
-1. Update "Find Policy Documents" pages to lead to "combined search" experience for search results - [TBD]
-    * Remove search from sidebar
-    * Add search to subject pages
-1. Retire search.gov integration code and parameters [TBD]
+1. Add search box to subject pages - [TBD]
+1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
 
 **Can be delayed, but will be needed for sustainability:**
 
+1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [underlying decision required about how to structure public resources vs internal resources]
+1. Refactor our resource models (or at least make decisions about what we want to do) - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
 1. Auto-index new public items - [TBD]
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
 
 **To replace useful functionality from the resources page, we should:**
 
 1. Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
-1. On "Find Policy Documents" pages, build filter-by-category for both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
+1. On subject pages, build filter-by-category for both internal and public categories - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. Add filter by category to "combined search" page - [TBD]
-1. Enable pagination for results in "Find Policy Documents" pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
-1. Consider adding explanatory text to the "Find Policy Documents" homepage - [TBD]
+1. Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
+1. Consider adding explanatory text to the subject homepage - [TBD]
 1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
-
-**Probably important:**
-1. Filter by group/division on subject pages - [Design story is EREGCSC-2515](https://jiraent.cms.gov/browse/EREGCSC-2515)
-1. Filter by group/division on combined search results
 
 **Nice to have:**
 

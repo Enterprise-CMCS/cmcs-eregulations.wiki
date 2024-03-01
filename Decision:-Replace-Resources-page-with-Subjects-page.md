@@ -106,7 +106,7 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **Can be delayed, but will be needed for sustainability:**
 
-1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [underlying decision required about how to structure public resources vs internal resources]
+1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [EREGCSC-2540](https://jiraent.cms.gov/browse/EREGCSC-2540)
 1. Refactor our resource models (or at least make decisions about what we want to do) - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
 1. Auto-index new public items - [TBD]
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)

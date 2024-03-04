@@ -5,7 +5,7 @@ The original vision for eRegulations involved regulations, rules, subregulatory 
 
 We’ve heard from SMEs and users in previous conversations that doing policy research in statute is important and tricky work. This research project should help us filter through the information we have, fill in the gaps, and lead us toward prioritized actions we can take to integrate statute into eRegulations.
 
-## Goals and research questions
+## Research goals and research questions
 
 ### 1. Understand how users need to interact with different sources of statutory information.
 

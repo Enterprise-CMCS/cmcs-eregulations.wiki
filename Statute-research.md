@@ -57,14 +57,14 @@ We expect to learn how we should prioritize these features we could build, along
 ## Methods
 
 * Individual informational interviews
-* Observation of individuals interacting with Figma prototypes
-* Summarizing relevant existing information from past interviews
+* Usability tests with Figma prototypes and existing websites
+* Summarizing relevant information from previous research projects
 
 ## Participants and recruiting
 
-We are targeting different user audiences (as defined at [[Audiences]]) for different research goals. The first phase of recruitment will involve scheduling individual informational interviews with internal SMEs to help us better describe what we currently know about our research goals and refine our interview and usability questions appropriately.
+We are targeting different user audiences (as defined at [[Audiences]]) for different research goals. The first phase of recruitment will involve scheduling individual informational interviews with internal SMEs to help us better describe what we currently know about our research goals and refine our interview and usability questions appropriately before we speak with CMCS staff.
 
-Following the SME interviews, we will proceed to recruit staff. Pressing factors to consider in recruiting participants for this study are accessibility and availability. It is important we remain considerate of staff's time and schedules. As such, we will recruit participants by reaching out first to those that have participated in recent outreach activities and expressed interest in talking to us. We'll reach out primarily via email. We will also leverage our Slack help channel for additional recruitment as needed. The table below describes the audiences we aim to learn from for each research goal.
+Following the SME interviews, we will proceed to recruit CMCS staff. Pressing factors to consider in recruiting participants for this study are accessibility and availability. It is important we remain considerate of staff's time and schedules. As such, we will recruit participants by reaching out first to those that have participated in recent outreach activities and expressed interest in talking to us. We'll reach out primarily via email. We will also leverage our Slack help channel for additional recruitment as needed. The table below describes the audiences we aim to learn from for each research goal.
 
 | Research Goal | Target Audiences | Description |
 | --- | --- | --- |
@@ -80,7 +80,7 @@ Transparency and informed consent:
 * All participants are employees of our company or our partner agency, and they are familiar with our team's work.
 * In our recruiting emails, we explain the subject of the study and the expected time commitment.
 * Participation is optional and voluntary.
-* We plan carefully so that we use staff time wisely.
+* We plan carefully and with accurate time estimates so that we use staff time wisely.
 * At the beginning of each interview, we describe the purpose of the session and ask for consent to record.
 
 Privacy: 

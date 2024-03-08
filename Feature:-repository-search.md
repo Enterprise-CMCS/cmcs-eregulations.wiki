@@ -72,3 +72,5 @@ Weights for regulation text sections:
 * Section title: A
 * Part title: A
 * Content: B
+
+We may be able to add the subpart title to the weighting list if we want to.

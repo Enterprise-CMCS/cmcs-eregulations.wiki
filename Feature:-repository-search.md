@@ -1,10 +1,10 @@
 We need to show the following materials in our blended search results:
 
 * Regulations
-* Policy documents:
+* Public policy documents that we link to:
   * Federal Register rules
   * Supplemental content: subregulatory guidance, technical assistance, etc.
-  * Uploaded files
+* Uploaded policy document files (internal to CMCS)
 
 Each kind of material has slightly different fields, so the purpose of this page is to explicitly document how we want search to work.
 

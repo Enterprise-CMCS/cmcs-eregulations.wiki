@@ -13,6 +13,8 @@ In our Postgres database we have:
     * AWS Textract to process PDFs, including text detection for scanned documents
     * A variety of open source libraries to process Outlook, Word, Excel, PowerPoint, RTF, TXT, HTML, image, and ZIP files
 
+We have a special process for extracting the full text of post-1994 Federal Register rules, because their website does not allow scraping their web pages. We fetch their text-only URL via their API and extract from that URL instead of the normal web page.
+
 We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html).
 
 ## Metadata

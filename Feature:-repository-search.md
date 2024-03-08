@@ -13,6 +13,7 @@ Each kind of material has slightly different fields, so the purpose of this page
 In our Postgres database we have:
 
  * The full text of regulation sections in scope, imported via eCFR API
+    * See [regcore search readme](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md)
  * Metadata about each document:
     * Imported via Federal Register API for post-1994 rules (and hand-corrected as needed)
     * Entered by hand for everything else
@@ -46,11 +47,11 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 ## Search result ranking 
 
-See [this doc for context](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
+Team members can [look at this doc for context (login required)](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
 
 Rank filter should be 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries. The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
 
-Weights:
+Weights for documents:
 
 * (FR doc) name: A
 * (Supplemental content) name: A
@@ -64,3 +65,10 @@ Weights:
 * Content: D
 
 We could add citations to the weighting list if we want to.
+
+Weights for regulation text sections:
+
+* Section number: A
+* Section title: A
+* Part title: A
+* Content: B

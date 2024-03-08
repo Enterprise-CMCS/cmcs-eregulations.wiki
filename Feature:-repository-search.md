@@ -1,4 +1,12 @@
-We need to show regulations and three kinds of policy documents in our blended search results (Federal Register rules, supplemental content, and uploaded files). Each kind has slightly different fields, so the purpose of this page is to explicitly document how we want this to work.
+We need to show the following materials in our blended search results:
+
+* Regulations
+* Policy documents:
+  * Federal Register rules
+  * Supplemental content: subregulatory guidance, technical assistance, etc.
+  * Uploaded files
+
+Each kind of material has slightly different fields, so the purpose of this page is to explicitly document how we want search to work.
 
 ## Background info about technology
 

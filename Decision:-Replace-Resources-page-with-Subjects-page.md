@@ -90,16 +90,17 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Update the navigation header to link to the subjects page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
 1. ✅ Remove the resources page code and redirect the resources page path (/resources/) to the new path - [EREGCSC-2537](https://jiraent.cms.gov/browse/EREGCSC-2537)
 
-**To build a basic "combined search" experience, we need these steps (some can be done in parallel with each other):**
+**To build a basic "combined search" experience, we need these steps:**
 
 1. ✅ Index most supplemental content (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
 1. 🔜 Index most Federal Register documents [EREGCSC-2552](https://jiraent.cms.gov/browse/EREGCSC-2552)
-1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
 1. ✅ On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) and include internal results - [EREGCSC-2538](https://jiraent.cms.gov/browse/EREGCSC-2538)
 1. 🔜 On the current two-column "combined search" page, enable showing subject tags on items in results - [EREGCSC-2557](https://jiraent.cms.gov/browse/EREGCSC-2557)
 
 **To build a good "combined search" experience, we need these steps:**
 
+1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
+1. ▶️ Conduct sessions for search usability [EREGCSC-2553](https://jiraent.cms.gov/browse/EREGCSC-2553)
 1. 🔜 Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
 1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [TBD]

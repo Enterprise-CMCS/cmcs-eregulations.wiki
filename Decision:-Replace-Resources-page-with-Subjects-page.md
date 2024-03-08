@@ -87,28 +87,33 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Remove the "View More Changes" buttons on the homepage (under the "Recent Subregulatory Guidance" and "Recent Rules" tabs) - [EREGCSC-2519](https://jiraent.cms.gov/browse/EREGCSC-2519)
 1. ✅ Make the subjects page available while logged out - [EREGCSC-2499](https://jiraent.cms.gov/browse/EREGCSC-2499)
 1. ✅ Update the path for the subjects page - [EREGCSC-2536](https://jiraent.cms.gov/browse/EREGCSC-2536)
-1. 🔜 Update the navigation header to link to the subjects page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
-1. 🔜 Remove the resources page code and redirect the resources page path (/resources/) to the new path - [EREGCSC-2537](https://jiraent.cms.gov/browse/EREGCSC-2537)
+1. ✅ Update the navigation header to link to the subjects page - [EREGCSC-2520](https://jiraent.cms.gov/browse/EREGCSC-2520)
+1. ✅ Remove the resources page code and redirect the resources page path (/resources/) to the new path - [EREGCSC-2537](https://jiraent.cms.gov/browse/EREGCSC-2537)
 
 **To build a basic "combined search" experience, we need these steps (some can be done in parallel with each other):**
 
-1. 🔜 Complete our indexing of all public items (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
+1. ✅ Index most supplemental content (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
+1. 🔜 Index most Federal Register documents [EREGCSC-2552](https://jiraent.cms.gov/browse/EREGCSC-2552)
 1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
 1. ✅ On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) and include internal results - [EREGCSC-2538](https://jiraent.cms.gov/browse/EREGCSC-2538)
-1. On the current two-column "combined search" page, enable showing subject tags on items in results - [EREGCSC-2557](https://jiraent.cms.gov/browse/EREGCSC-2557)
-1. Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
+1. 🔜 On the current two-column "combined search" page, enable showing subject tags on items in results - [EREGCSC-2557](https://jiraent.cms.gov/browse/EREGCSC-2557)
+
+**To build a good "combined search" experience, we need these steps:**
+
+1. 🔜 Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
 1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
+1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [TBD]
 1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [TBD]
 1. Remove search box from subject page sidebars - [TBD]
 1. Add filter by subject to "combined search" page - [TBD]
 1. Add search box to subject pages - [TBD]
-1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
 
 **Can be delayed, but will be needed for sustainability:**
 
+1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
 1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [EREGCSC-2540](https://jiraent.cms.gov/browse/EREGCSC-2540)
 1. Refactor our resource models (or at least make decisions about what we want to do) - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
-1. Auto-index new public items - [TBD]
+1. Auto-index new supplemental content items and FR docs - [TBD]
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
 
 **To replace useful functionality from the resources page, we should:**

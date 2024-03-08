@@ -105,6 +105,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [TBD]
 1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [TBD]
+1. [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. Remove search box from subject page sidebars - [TBD]
 1. Add filter by subject to "combined search" page - [TBD]
 1. Add search box to subject pages - [TBD]
@@ -119,7 +120,6 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **To replace useful functionality from the resources page, we should:**
 
-1. [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. Add filter by category to "combined search" page - [TBD]
 1. Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)

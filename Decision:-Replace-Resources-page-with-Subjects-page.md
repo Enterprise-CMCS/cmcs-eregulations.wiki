@@ -93,17 +93,18 @@ We don't have an analytics report that could easily tell us whether people use t
 **To build a basic "combined search" experience, we need these steps:**
 
 1. ✅ Index most supplemental content (other than very large PDFs and anything that refuses to be scraped) - [EREGCSC-2445](https://jiraent.cms.gov/browse/EREGCSC-2445)
-1. 🔜 Index most Federal Register documents [EREGCSC-2552](https://jiraent.cms.gov/browse/EREGCSC-2552)
+1. ▶️ Index most Federal Register documents [EREGCSC-2552](https://jiraent.cms.gov/browse/EREGCSC-2552)
 1. ✅ On the current two-column "combined search" page, show full-text results from our Postgres index for supplemental content and FR docs (remove the search.gov results) and include internal results - [EREGCSC-2538](https://jiraent.cms.gov/browse/EREGCSC-2538)
-1. 🔜 On the current two-column "combined search" page, enable showing subject tags on items in results - [EREGCSC-2557](https://jiraent.cms.gov/browse/EREGCSC-2557)
+1. ▶️ On the current two-column "combined search" page, enable showing subject tags on items in results - [EREGCSC-2557](https://jiraent.cms.gov/browse/EREGCSC-2557)
 
 **To build a good "combined search" experience, we need these steps:**
 
 1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
 1. ▶️ Conduct sessions for search usability [EREGCSC-2553](https://jiraent.cms.gov/browse/EREGCSC-2553)
+1. 🔜 [Spike] Improve efficiency in search endpoint [EREGCSC-2558](https://jiraent.cms.gov/browse/EREGCSC-2558)
 1. 🔜 Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
-1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
-1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [TBD]
+1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
+1. [Spike] Identify whether `content-search` API is missing any features needed for combined search [EREGCSC-2540](https://jiraent.cms.gov/browse/EREGCSC-2540)
 1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [TBD]
 1. [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. Remove search box from subject page sidebars - [TBD]
@@ -113,10 +114,13 @@ We don't have an analytics report that could easily tell us whether people use t
 **Can be delayed, but will be needed for sustainability:**
 
 1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
-1. [Spike] Identify whether `content-search` API is missing any features provided by `resources` API [EREGCSC-2540](https://jiraent.cms.gov/browse/EREGCSC-2540)
 1. Refactor our resource models (or at least make decisions about what we want to do) - [EREGCSC-1943](https://jiraent.cms.gov/browse/EREGCSC-1943)
 1. Auto-index new supplemental content items and FR docs - [TBD]
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
+
+**To add statute citations, we should:**
+
+1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
 
 **To replace useful functionality from the resources page, we should:**
 

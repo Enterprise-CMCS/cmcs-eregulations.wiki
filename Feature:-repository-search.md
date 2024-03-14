@@ -49,7 +49,13 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 Team members can [look at this doc for context (login required)](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
 
+### Rank filtering
+
+This environment variable tells our search system where to "cut off" the results: should it show lots of results, including less relevant results at the end, or should it only show fewer results that are most relevant? Lower numbers (like 0.01) mean show lots of results, and higher numbers (like 0.1) mean show fewer results.
+
 Rank filter should be 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries. The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
+
+### Weights
 
 Weights for documents:
 

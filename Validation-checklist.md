@@ -30,9 +30,8 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
   * Date (such as statute)
   * Name (such as CIBs)
   * Description
-* Download as CSV
 
-### Website aspects
+### Front-end aspects
 
 * "Jump to" part and section
   * Enter weird characters (should only accept numbers)
@@ -45,23 +44,29 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
   * Highlights in regulation text search results
   * Special characters in search queries: ` ! " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { | } ~ `
   * Links to regulation sections in search results
-  * [For searching resources only] Download CSV
 * Smaller screen size (such as low-resolution laptop screen)
 * Bigger screen size
 * Error pages (404, 500)
 * Accessibility - keyboard navigation
 * Accessibility - screenreader navigation
 
-### Repository
+### Admin panel
 
+* Add or edit supplemental content item
+* Add or edit Federal Register document
+
+### Internal documents
+
+* Log in and out using Django authentication
+* Log in and out using IDM
 * Download existing item
-* Upload and download new item
+* Admin panel: Upload and download new item
   * File with long filename
   * Large file (more than 5 mb) [not currently supported]
   * File with tricky characters in filename, such as `\ /`
-* Delete item
-* Edit item to add very long description and title, including Unicode characters
-* Add lots of citations to an item, including citations that are out of scope for eRegs and shouldn't visibly display (like 42 CFR 3.404)
+* Admin panel: Delete item
+* Admin panel: Edit item to add very long description and title, including Unicode characters
+* Admin panel: Add lots of citations to an item, including citations that are out of scope for eRegs and shouldn't visibly display (like 42 CFR 3.404)
 
 ### Subjects
 

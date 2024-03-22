@@ -74,5 +74,5 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Infrastructure
 
-* RSS feed page
-* API documentation page
+* RSS feed page (/latest/feed/)
+* API documentation page (/api/swagger/)

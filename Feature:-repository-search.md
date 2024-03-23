@@ -24,7 +24,7 @@ In our Postgres database we have:
 
 We have a special process for extracting the full text of post-1994 Federal Register rules, because their website does not allow scraping their web pages. We fetch their text-only URL via their API and extract from that URL instead of the normal web page.
 
-We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html).
+We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html), via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
 
 ## Metadata
 For context, our metadata fields for FR docs, supplemental content, and uploaded files are shown here, as they look on a subject page:
@@ -45,9 +45,9 @@ In search results, we always show the following document metadata if available:
 
 If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show that document metadata. This means:
 
-* FR doc: **name** (grey metadata) and **description** (blue link).
-* Supplemental content: **name** (grey metadata) and **description** (blue link).
-* Uploaded files: **name** (blue link) and **summary** (black text).
+* FR doc: **name** (grey metadata) and **description** (blue link)
+* Supplemental content: **name** (grey metadata) and **description** (blue link)
+* Uploaded files: **name** (blue link) and **summary** (black text)
 
 If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata and blue link) AND:
 

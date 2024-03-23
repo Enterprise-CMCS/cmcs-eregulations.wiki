@@ -33,11 +33,15 @@ For context, our metadata fields for FR docs, supplemental content, and uploaded
 
 ## Search result display
 
-Factors in what you see:
+Factors for what you can see:
 * Supplemental content and FR docs can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
 * If you're not logged in, you cannot see internal documents (uploaded files) in search results or elsewhere on the site.
 
-In search results, we always show the document category/type, date, subjects, and related citations if available.
+In search results, we always show the following document metadata if available:
+* Document category
+* Date
+* Subjects
+* Related citations
 
 If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show the document metadata. This means:
 

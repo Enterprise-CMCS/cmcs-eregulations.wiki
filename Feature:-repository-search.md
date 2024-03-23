@@ -43,7 +43,7 @@ In search results, we always show the following document metadata if available:
 * Subjects
 * Related citations
 
-If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show the document metadata. This means:
+If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show that document metadata. This means:
 
 * FR doc: **name** (grey metadata) and **description** (blue link).
 * Supplemental content: **name** (grey metadata) and **description** (blue link).

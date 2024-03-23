@@ -16,12 +16,13 @@ In our Postgres database we have:
     * See [regcore search readme](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md)
  * Metadata about each document:
     * Imported via Federal Register API for post-1994 rules (and hand-corrected as needed)
+        * Our FR API parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL.
     * Entered by hand for everything else
- * The full text of most documents, extracted via our Text Extractor Lambda function, which uses:
-    * Google Magika to detect file types
-    * AWS Textract to process PDFs, including text detection for scanned documents
+ * The full text of most documents, extracted via our [Text Extractor Lambda](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md), which uses:
+    * [Python Requests](https://requests.readthedocs.io/en/latest/) to grab content from URLs, respecting robots.txt and providing a custom user agent (`CMCSeRegsTextExtractorBot/1.0`)
+    * [Google Magika](https://google.github.io/magika/) to detect file types
+    * [AWS Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) to process PDFs, including text detection for scanned documents
     * A variety of open source libraries to process Outlook, Word, Excel, PowerPoint, RTF, TXT, HTML, image, and ZIP files
- * Our FR parser includes a special step because the Federal Register website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL. This method works for rules in the FR metadata database (1994 and later), not their older PDF-only rules.
 
 We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html) via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
 

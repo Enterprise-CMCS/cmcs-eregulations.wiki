@@ -21,8 +21,7 @@ In our Postgres database we have:
     * Google Magika to detect file types
     * AWS Textract to process PDFs, including text detection for scanned documents
     * A variety of open source libraries to process Outlook, Word, Excel, PowerPoint, RTF, TXT, HTML, image, and ZIP files
-
-We have a special process for extracting the full text of post-1994 Federal Register rules, because their website does not allow scraping their web pages. We fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and extract from that URL instead of the normal web page.
+ * Our FR parser includes a special step because the Federal Register website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL. This method works for rules in the FR metadata database (1994 and later), not their older PDF-only rules.
 
 We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html) via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
 

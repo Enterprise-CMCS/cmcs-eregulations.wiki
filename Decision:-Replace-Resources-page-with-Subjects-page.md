@@ -121,10 +121,6 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Auto-index new supplemental content items and FR docs - [TBD]
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
 
-**To add statute citations, we should:**
-
-1. On the current two-column "combined search" page, condense display of citations - [EREGCSC-2405](https://jiraent.cms.gov/browse/EREGCSC-2405)
-
 **To replace useful functionality from the resources page, we should:**
 
 1. Add filter by category to "combined search" page - [TBD]

@@ -33,6 +33,10 @@ For context, our metadata fields for FR docs, supplemental content, and uploaded
 
 ## Search result display
 
+Factors in what you see:
+* Supplemental content and FR docs can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
+* If you're not logged in, you cannot see internal documents (uploaded files) in search results or elsewhere on the site.
+
 In search results, we always show the document category/type, date, subjects, and related citations if available.
 
 If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show the document metadata. This means:
@@ -47,7 +51,7 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 ## Search result ranking 
 
-Team members can [look at this doc for context (login required)](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
+Team members can [look at this doc for context about decisions we made for weights (login required)](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
 
 ### Rank filtering
 

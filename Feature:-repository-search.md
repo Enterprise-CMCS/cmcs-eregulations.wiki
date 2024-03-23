@@ -27,6 +27,8 @@ We have a special process for extracting the full text of post-1994 Federal Regi
 We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html), via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
 
 ## Metadata
+[For team members, see "Structure and content of resources" (requires login)](https://docs.google.com/document/d/1RmTsaoFZVSt237BsDrOvBggewsQcFO5yYewfAO7SMWg/edit).
+
 For context, our metadata fields for FR docs, supplemental content, and uploaded files are shown here, as they look on a subject page:
 
 <img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">

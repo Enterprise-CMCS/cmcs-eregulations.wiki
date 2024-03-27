@@ -61,9 +61,17 @@ Team members can [look at this doc for context about decisions we made for weigh
 
 ### Rank filtering
 
-This environment variable tells our search system where to "cut off" the results: should it show lots of results, including less relevant results at the end, or should it only show fewer results that are most relevant? Lower numbers (like 0.01) mean show lots of results, and higher numbers (like 0.1) mean show fewer results.
+For background, see [Ranking Search Results in the Postgres docs](https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING).
 
-Rank filter should be 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries. The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
+Within our search process, each potential result for a query gets a ts_rank score. See the [definition of ts_rank](https://www.postgresql.org/docs/current/functions-textsearch.html): "Computes a score showing how well the vector matches the query."
+
+A high score (0.1) means very relevant, while a low score (0.01) means not very relevant.
+
+We have an environment variable that tells our search system where to "cut off" the results: should it show lots of results, including less relevant results at the end, or should it only show fewer results that are most relevant? A higher filter (like 0.1) mean show fewer results, and a lower filter (like 0.01) means show lots of results.
+
+The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
+
+Rank filter is typically 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries. As of March 27, 2024, it's 0.09 because that improves query performance.
 
 ### Weights
 

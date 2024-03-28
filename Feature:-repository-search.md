@@ -55,7 +55,9 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 * For all types of documents, show the relevant headline (excerpt) from the full-text content, in black text. (For uploaded files, this headline replaces the summary.)
 
-## Search result ranking 
+## Search result ranking
+
+
 
 ### Rank filtering
 

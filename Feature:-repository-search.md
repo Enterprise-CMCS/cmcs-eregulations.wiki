@@ -67,7 +67,7 @@ Within our search process, each potential result for a query gets a ts_rank scor
 
 A high score (0.1) means very relevant, while a low score (0.01) means not very relevant.
 
-We have an environment variable that tells our search system where to "cut off" the results: should it show lots of results, including less relevant results at the end, or should it only show fewer results that are most relevant? A higher filter (like 0.1) mean show fewer results, and a lower filter (like 0.01) means show lots of results.
+We have an environment variable that tells our search system where to "cut off" the results: should it only show fewer results that are most relevant, or should it show lots of results, including less relevant results at the end? A higher filter (like 0.1) mean show fewer results, and a lower filter (like 0.01) means show lots of results.
 
 The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
 

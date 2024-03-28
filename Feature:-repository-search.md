@@ -57,17 +57,15 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 ## Search result ranking
 
-
-
 ### Rank filtering
 
 For background, see [Ranking Search Results in the Postgres docs](https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING).
 
-Within our search process, each potential result for a query gets a ts_rank score. See the [definition of ts_rank](https://www.postgresql.org/docs/current/functions-textsearch.html): "Computes a score showing how well the vector matches the query."
+When Django directs Postgres to provide results for a query, each potential result for a query gets a ts_rank score. See the [definition of ts_rank](https://www.postgresql.org/docs/current/functions-textsearch.html): "Computes a score showing how well the vector matches the query."
 
 A high score (0.1) means very relevant, while a low score (0.01) means not very relevant.
 
-We have an environment variable that tells our search system where to "cut off" the results: should it only show fewer results that are most relevant, or should it show lots of results, including less relevant results at the end? A higher filter (like 0.1) mean show fewer results, and a lower filter (like 0.01) means show lots of results.
+We have an environment variable that tells Postgres how to filter the results: should it only show fewer results that are most relevant, or should it show lots of results, including less relevant results at the end? A higher filter (like 0.1) mean show fewer results, and a lower filter (like 0.01) means show lots of results.
 
 The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
 

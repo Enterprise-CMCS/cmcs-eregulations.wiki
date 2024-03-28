@@ -57,8 +57,6 @@ If the desired keyword(s) also exist in the extracted document text, show the **
 
 ## Search result ranking 
 
-Team members can [look at this doc for context about decisions we made for weights (login required)](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit).
-
 ### Rank filtering
 
 For background, see [Ranking Search Results in the Postgres docs](https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-RANKING).
@@ -75,6 +73,8 @@ Rank filter is typically 0.05 in all environments, for both basic (not quoted) a
 
 ### Weights
 
+[Context about decisions we made for weights (login required).](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit)
+
 Weights for documents:
 
 * (FR doc) name: A
@@ -88,7 +88,7 @@ Weights for documents:
 * Subjects (full names, short names, and abbreviations): D
 * Content: D
 
-We could add citations and FR docket numbers to the weighting list if we want to.
+We could add citations and FR docket numbers to the weighting list if we want to. We may not need date in that list.
 
 Weights for regulation text sections:
 

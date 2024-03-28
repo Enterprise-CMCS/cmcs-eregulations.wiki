@@ -73,6 +73,8 @@ Rank filter is typically 0.05 in all environments, for both basic (not quoted) a
 
 ### Weights
 
+To make search faster, we create and automatically maintain a "vector_column" with a pre-processed version of each content item. We create the the pre-processed version using "weight" values for various parts of the metadata and content for an item, so that (for example) a word in the title of a document counts more toward relevance than a word in the body of a document.
+
 [Context about decisions we made for weights (login required).](https://docs.google.com/document/d/1KIJRrv_7gGNvk5bAcZzTpgp4HB2O7oldGlsXSJGSMS8/edit)
 
 Weights for documents:

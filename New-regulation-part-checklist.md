@@ -16,6 +16,8 @@ To import a new part, use the parser configuration page in the admin panel. It h
 
 Our system checks for new content overnight, so you can expect to see the new information the next day.
 
+After uploading locations and FR docs, check in the admin panel under "Sections" to see if there are any locations in the part that aren't assigned to a subpart. This can happen for old sections that no longer exist but are associated with a FR rule or piece of supplemental content. If you want those rules to show up in the sidebar when you're looking at the subpart, manually assign those sections to the relevant subparts.
+
 ## Automated content
 
 Let's say you just checked all three checkboxes. These things should happen overnight:

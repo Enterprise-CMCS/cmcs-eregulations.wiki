@@ -22,7 +22,7 @@ Good test queries:
    * At rank filter 0.05, this returns 1400+ results
 * state plan amendment
    * At rank filter 0.05, this returns 2000+ results
-   * "Amendment" gets stemmed, but we should see "amendment" in the headline
+   * Should show the stemmed word "amendment" in the headline
 * Medicare
    * At rank filter 0.05, this returns 2100+ results
    * Shouldn't just return results for "medical" at the top

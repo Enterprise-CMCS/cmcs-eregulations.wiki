@@ -16,7 +16,7 @@ To import a new part, use the parser configuration page in the admin panel. It h
 
 Our system checks for new content overnight, so you can expect to see the new information the next day.
 
-After uploading locations and FR docs, check in the admin panel under "Sections" to see if there are any locations in the part that aren't assigned to a subpart. This can happen for old sections that no longer exist but are associated with a FR rule or piece of supplemental content. If you want those rules to show up in the sidebar when you're looking at the subpart, manually assign those sections to the relevant subparts.
+After uploading locations and FR docs, check in the admin panel under "Sections" to see if there are any locations in the part that aren't assigned to a subpart. This can happen for old sections that no longer exist but are associated with a FR rule or piece of supplemental content. To get those rules to show up in the sidebar for the relevant subpart, manually assign those sections to the relevant subparts. (If you're not sure which subpart, click a rule in that section's "linked resources" list and see what it said.)
 
 ## Automated content
 
@@ -43,8 +43,8 @@ Let's say you just checked all three checkboxes. These things should happen over
    * Check the automated grouping. Does it need adjustment to become part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
 * Is this regulation part older than approximately 2000? If yes, somebody needs to research and add in all relevant older FR rules and NPRMs.
    * If any 1990s rules are imported, check them and fill in any missing metadata. May need to do this for the early 2000s rules as well.
-   * You can partially address this by clicking the section footer links to Final Rules and ensuring that we have those docs in our sidebars, along with their NPRMs.
-   * Not all sections have those links though. You just have to use your subject matter expertise to find any additional rules that are worth having in our sidebars.
+   * You can add more older rules but clicking section footer links to Final Rules and ensuring that we have those docs in our sidebars, along with their NPRMs (a Final Rule will mention any associated NPRMs in its preamble).
+   * Not all sections have those links though. You just have to use your subject matter expertise to find any additional rules that are worth having in our sidebars. For example, we found [this article with an appendix that lists Medicaid-related rules published between 1981 and 1990](https://www.google.com/books/edition/Recommendations_and_Reports/uJdJAQAAIAAJ?hl=en&gbpv=1&pg=PA743&printsec=frontcover).
 * Check the automated statute citation links within the regulation text. If the text contains a citation that is outdated or contains a clerical error, clicking the link will give the user an error message. We can prevent those citations from becoming links by using the "Change Statute Link Configuration" panel and adding new exceptions.
 
 ## Next steps

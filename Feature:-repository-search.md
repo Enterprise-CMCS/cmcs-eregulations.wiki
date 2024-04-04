@@ -6,15 +6,15 @@ We need to show the following materials in our blended search results:
   * Supplemental content: subregulatory guidance, technical assistance, etc.
 * Uploaded policy document files (internal to CMCS)
 
-The purpose of this page is to explicitly document how we want search to work.
+The purpose of this page is to document how our search works (at a high level).
 
-## Goals
+## User experience goals
 
-* Take less than 5 seconds (ideally much less) to return relevant results.
+* Return relevant results in less than 5 seconds (ideally much less).
 * Return meaningful highlighting of where your query term shows up in the document.
-* Interpret what you mean instead of being 100% literal (stop words, stemming, etc.), but not too much.
+* Provide a bit of interpretation instead of being 100% literal (such as applying stop words, stemming, etc.), but not so much that it prevents relevant results.
 
-Good test queries:
+Helpful test queries:
 
 * state
    * At rank filter 0.05, this returns 2800+ results
@@ -40,11 +40,11 @@ In our Postgres database we have:
     * Imported via Federal Register API for post-1994 rules (and hand-corrected as needed)
         * Our FR API parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL.
     * Entered by hand for everything else
- * The full text of most documents, extracted via our [Text Extractor Lambda](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md), which uses:
+ * The full text of most documents, extracted via our [Text Extractor Lambda](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md). See that page for details. At a high level, it uses:
     * [Python Requests](https://requests.readthedocs.io/en/latest/) to grab content from URLs, respecting robots.txt and providing a custom user agent (`CMCSeRegsTextExtractorBot/1.0`)
     * [Google Magika](https://google.github.io/magika/) to detect file types
     * [AWS Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) to process PDFs, including text detection for scanned documents
-    * A variety of open source libraries to process Outlook, Word, Excel, PowerPoint, RTF, TXT, HTML, image, and ZIP files
+    * Several open source libraries to process a lot of file types
 
 We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html) via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
 
@@ -55,7 +55,7 @@ Our metadata fields for FR docs, supplemental content, and uploaded files are sh
 
 <img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">
 
-## Search result display
+## Resources search result display
 
 Factors for what you can see:
 * Supplemental content and FR docs can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.

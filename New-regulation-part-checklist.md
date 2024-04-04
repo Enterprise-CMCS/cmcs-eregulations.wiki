@@ -41,7 +41,7 @@ Let's say you just checked all three checkboxes. These things should happen over
    * For any corrections or withdrawals, check the relevant checkboxes - this marking doesn't happen automatically.
    * Correct any data entry errors. Sometimes older docs have incomplete data in the FR database.
    * Check the automated grouping. Does it need adjustment to become part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
-* Is this regulation part older than approximately 2000? If yes, somebody needs to research and add in all relevant older FR rules and NPRMs.
+* The FR API only has data back to about 1994. Is this regulation part older than approximately 2000? If yes, somebody needs to research and add in all relevant older FR rules and NPRMs.
    * If any 1990s rules are imported, check them and fill in any missing metadata. May need to do this for the early 2000s rules as well.
    * You can add more older rules but clicking section footer links to Final Rules and ensuring that we have those docs in our sidebars, along with their NPRMs (a Final Rule will mention any associated NPRMs in its preamble).
    * Not all sections have those links though. You just have to use your subject matter expertise to find any additional rules that are worth having in our sidebars. For example, we found [this article with an appendix that lists Medicaid-related rules published between 1981 and 1990](https://www.google.com/books/edition/Recommendations_and_Reports/uJdJAQAAIAAJ?hl=en&gbpv=1&pg=PA743&printsec=frontcover).

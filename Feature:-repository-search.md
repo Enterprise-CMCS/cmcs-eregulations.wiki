@@ -30,7 +30,9 @@ Helpful test queries:
    * At rank filter 0.05, this returns 1700+ results
    * Should show the stemmed words "personal" and "services" in highlights
 
-## Background info about technology
+## Background info about technology and data
+
+We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html) via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
 
 In our Postgres database we have:
 
@@ -38,28 +40,52 @@ In our Postgres database we have:
     * See [regcore search readme](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md)
  * Metadata about each document:
     * Imported via Federal Register API for post-1994 rules (and hand-corrected as needed)
-        * Our FR API parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL.
     * Entered by hand for everything else
- * The full text of most documents, extracted via our [Text Extractor Lambda](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md). See that page for details. At a high level, it uses:
+ * The full text of most documents, extracted via our [Text Extractor Lambda](https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md). See that page for details. It uses:
     * [Python Requests](https://requests.readthedocs.io/en/latest/) to grab content from URLs, respecting robots.txt and providing a custom user agent (`CMCSeRegsTextExtractorBot/1.0`)
     * [Google Magika](https://google.github.io/magika/) to detect file types
-    * [AWS Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) to process PDFs, including text detection for scanned documents
+    * [AWS Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) to process PDFs, including text detection for scanned documents (this is about [$1.50 per 1000 pages](https://aws.amazon.com/textract/pricing/))
     * Several open source libraries to process a lot of file types
 
-We use [Postgres full-text search](https://www.postgresql.org/docs/current/textsearch.html) via [Django's support for Postgres full-text search](https://docs.djangoproject.com/en/5.0/ref/contrib/postgres/search/).
+We limit scraping to documents that are 20 MB or less, to put a bound on using too much resources.
 
-## Context about metadata
+### Notes about Federal Register documents
+
+Our FR parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL.
+
+The raw text content of an indexed FR doc can be 2-3 MB or more.
+
+We don't index pre-1994 FR docs because we link to PDFs that we can't scrape:
+
+ * FederalRegister.gov "issue slice" links (we hand-generate these links by going to a URL like https://www.federalregister.gov/citation/55-FR-33907 and selecting "Document View")
+   * Example: https://archives.federalregister.gov/issue_slice/1990/8/20/33905-33909.pdf#page=3
+   * The FR site does not allow scraping them
+   * They usually include the document we want and several unrelated documents that were published on the same day by other agencies
+   * Usually less than 10 MB
+ * GovInfo.gov archival issues ([table of contents](https://www.govinfo.gov/app/collection/fr))
+   * Example: https://www.govinfo.gov/content/pkg/FR-1976-04-13/pdf/FR-1976-04-13.pdf#page=142 ([details page](https://www.govinfo.gov/app/details/FR-1976-04-13))
+   * Too big to scrape
+   * They include tons of unrelated documents that were published on the same day by other agencies
+   * Can be 50 to 150 MB or more
+* LOC.gov archival issues ([collection page](https://www.loc.gov/collections/federal-register/about-this-collection/))
+   * Example: https://tile.loc.gov/storage-services/service/ll/fedreg/fr043/fr043151/fr043151.pdf#page=246
+   * Similar to GovInfo archival issues
+
+### Metadata fields
 [For team members, see "Structure and content of resources" (requires login)](https://docs.google.com/document/d/1RmTsaoFZVSt237BsDrOvBggewsQcFO5yYewfAO7SMWg/edit).
 
 Our metadata fields for FR docs, supplemental content, and uploaded files are shown here as they look on a subject page:
 
 <img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">
 
-## Resources search result display
+## Display of resources search results
 
-Factors for what you can see:
+### Factors for what you can see
+
 * Supplemental content and FR docs can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
 * If you're not logged in, you cannot see internal documents (uploaded files) in search results or elsewhere on the site.
+
+### Display of metadata
 
 In search results, we always show the following document metadata if available:
 * Document category
@@ -76,6 +102,12 @@ If the desired keyword(s) exist only in the document metadata (FR doc **name** o
 If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata and blue link) AND:
 
 * For all types of documents, show the relevant headline (excerpt) from the full-text content, in black text. (For uploaded files, this headline replaces the summary.)
+
+We highlight matching keywords in bold in the document **description** and **summary** or **headline**. We could highlight them in the **name** as well.
+
+### Headlines
+
+We show headlines (excerpts) from only the first 50k characters in a document, because otherwise search is really slow. If you imagine a plain document in 12 point font, 50k characters is about 10 pages.
 
 ## Search result ranking
 

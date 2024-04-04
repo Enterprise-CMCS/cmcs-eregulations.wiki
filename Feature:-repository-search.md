@@ -6,7 +6,29 @@ We need to show the following materials in our blended search results:
   * Supplemental content: subregulatory guidance, technical assistance, etc.
 * Uploaded policy document files (internal to CMCS)
 
-Each kind of material has slightly different fields, so the purpose of this page is to explicitly document how we want search to work.
+The purpose of this page is to explicitly document how we want search to work.
+
+## Goals
+
+* Take less than 5 seconds (ideally much less) to return relevant results.
+* Return meaningful highlighting of where your query term shows up in the document.
+* Interpret what you mean instead of being 100% literal (stop words, stemming, etc.), but not too much.
+
+Good test queries:
+
+* state
+   * At rank filter 0.05, this returns 2800+ results
+* "state plan"
+   * At rank filter 0.05, this returns 1400+ results
+* state plan amendment
+   * At rank filter 0.05, this returns 2000+ results
+   * "Amendment" gets stemmed, but we should see "amendment" in the headline
+* Medicare
+   * At rank filter 0.05, this returns 2100+ results
+   * Shouldn't just return results for "medical" at the top
+* personal care services
+   * At rank filter 0.05, this returns 1700+ results
+   * Should show the stemmed words "personal" and "services" in highlights
 
 ## Background info about technology
 
@@ -69,7 +91,7 @@ We have an environment variable that tells Postgres how to filter the results: s
 
 The rank filter value for each environment is in our parameter store: `BASIC_SEARCH_FILTER` and `QUOTED_SEARCH_FILTER`.
 
-Rank filter is typically 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries. As of March 27, 2024, it's 0.09 because that improves query performance.
+Rank filter is 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries.
 
 ### Weights
 

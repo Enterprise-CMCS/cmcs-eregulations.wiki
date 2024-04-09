@@ -101,9 +101,9 @@ We don't have an analytics report that could easily tell us whether people use t
 
 1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
 1. ✅ Conduct sessions for search usability [EREGCSC-2553](https://jiraent.cms.gov/browse/EREGCSC-2553)
+1. ✅ [Spike] Improve efficiency in search endpoint [EREGCSC-2558](https://jiraent.cms.gov/browse/EREGCSC-2558)
 1. ▶️ Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
-1. 🔜 [Spike] Improve efficiency in search endpoint [EREGCSC-2558](https://jiraent.cms.gov/browse/EREGCSC-2558)
-1. [Spike] Path to efficient combined search [EREGCSC-2584](https://jiraent.cms.gov/browse/EREGCSC-2584)
+1. 🔜 [Spike] Path to efficient combined search [EREGCSC-2584](https://jiraent.cms.gov/browse/EREGCSC-2584)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
 1. [Spike] Identify whether `content-search` API is missing any features needed for combined search [EREGCSC-2540](https://jiraent.cms.gov/browse/EREGCSC-2540)
 1. [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
@@ -126,7 +126,6 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Add filter by category to "combined search" page - [TBD]
 1. Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
-1. Consider adding explanatory text to the subject homepage - [TBD]
 1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
 
 **Nice to have:**

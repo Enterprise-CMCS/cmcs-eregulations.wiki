@@ -101,7 +101,7 @@ If the desired keyword(s) exist only in the document metadata (FR doc **name** o
 
 If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata and blue link) AND:
 
-* For all types of documents, show the relevant excerpt (headline) from the full-text content, in black text. (For uploaded files, this headline replaces the summary.)
+* For all types of documents: if we have a relevant excerpt (headline) from the full-text content, display it in black text. (For uploaded files, this headline replaces the summary.)
   * Note that we show headlines from only the first 50k characters in a document, because otherwise search is really slow. If you imagine a plain document in 12 point font, 50k characters is about 10 pages.
 
 We highlight matching keywords in bold in the document **description** and **summary** or **excerpt**. We could highlight them in the **name** as well.

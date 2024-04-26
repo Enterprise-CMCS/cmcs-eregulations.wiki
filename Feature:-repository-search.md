@@ -22,7 +22,7 @@ Helpful test queries:
    * At rank filter 0.05, this returns 1400+ results
 * state plan amendment
    * At rank filter 0.05, this returns 2000+ results
-   * Should show the stemmed word "amendment" in the headline
+   * Should show the stemmed word "amendment" in highlights
 * Medicare
    * At rank filter 0.05, this returns 2100+ results
    * Shouldn't just return results for "medical" at the top
@@ -101,13 +101,10 @@ If the desired keyword(s) exist only in the document metadata (FR doc **name** o
 
 If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata and blue link) AND:
 
-* For all types of documents, show the relevant headline (excerpt) from the full-text content, in black text. (For uploaded files, this headline replaces the summary.)
+* For all types of documents, show the relevant excerpt (headline) from the full-text content, in black text. (For uploaded files, this headline replaces the summary.)
+  * Note that we show headlines from only the first 50k characters in a document, because otherwise search is really slow. If you imagine a plain document in 12 point font, 50k characters is about 10 pages.
 
 We highlight matching keywords in bold in the document **description** and **summary** or **headline**. We could highlight them in the **name** as well.
-
-### Headlines
-
-We show headlines (excerpts) from only the first 50k characters in a document, because otherwise search is really slow. If you imagine a plain document in 12 point font, 50k characters is about 10 pages.
 
 ## Search result ranking
 

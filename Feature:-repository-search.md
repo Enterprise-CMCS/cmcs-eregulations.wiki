@@ -141,7 +141,7 @@ Weights for documents:
 * Subjects (full names, short names, and abbreviations): D
 * Content: D
 
-We could add citations and FR docket numbers to the weighting list if we want to. We may not need date in that list.
+We could add citations and FR docket numbers to the weighting list if we want to.
 
 Weights for regulation text sections:
 

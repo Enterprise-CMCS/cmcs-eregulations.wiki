@@ -13,21 +13,25 @@ We believe that if we enabled the following interactions, they could help some o
 * When a person looks at a subject page, they see relevant regulation sections in the list of items (alongside resources).
 * When a person searches for some keywords, the regulation sections in the results are annotated with subjects (similar to resources). If they filter the search results by subject, the results include relevant regulations.
 
-We can't do this right now because we don't have data that answers the questions "What are the subjects related to a section?" or "What are the sections related to a subject?"
+Mockup of filtering search results by subject and seeing relevant regulations:
 
-We do have data that answers a different question: "What are the top subjects associated with the resources that are tagged to a section?"
+<img width="800" alt="Screenshot 2024-05-01 at 3 44 24 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/14114ff7-181a-43df-a9b6-f13df1edbf26">
+
+However, we can't do this because we don't have data that answers the question "What are the subjects related to a section?" (same question as "What are the sections related to a subject?").
+
+We do have data that answers a different question: "What are the top subjects associated with the resources related to a section?"
 
 ### Core questions
 
 Can we use the answer to "What are the top subjects associated with the resources that are tagged to a section?" to also answer "What are the subjects related to a section?"
 
-If not, is it worth building a way to annotate regulation sections with subjects?
+If not, is it worth building a way to hand-annotate regulation sections with subjects?
 
 ### What we know
 
 #### Principles
 
-Our users need accurate and comprehensive information for their policy research. If we can't provide information that is accurate and comprehensive, we need to either frame the information carefully so that users have the right expectations or not show the information at all. (As an example of careful framing, our statute page include links to SSA but notes it was last updated in 2019, and we observed that at least some users do notice that date.)
+Our users need accurate and comprehensive information for their policy research. If we can't provide information that is accurate and comprehensive, we need to either frame the information carefully so that users have the right expectations or not show the information at all. As an example of careful framing, our statute page include links to SSA.gov but notes it was last updated in 2019, and we observed that at least some users do notice that date.
 
 We have limited time and capacity for new feature development, so we need to focus on features that will have a big impact on making policy research easier.
 
@@ -35,23 +39,32 @@ We have limited time and capacity for new feature development, so we need to foc
 
 It could be useful to enable finding regulations by subject because:
 
-* On a combined search page, if you search for some keywords and filter the results by subject, you might expect to still see relevant regulations in the results.
-* Some topics are covered in various regulation sections in several parts.
+* On a combined search page, if you search for some keywords and filter the results by subject, the user could reasonably expect to see relevant regulations in the filtered results.
+* Some topics are covered in various regulation sections in several parts, so collecting those sections together on a subject page could be helpful.
 * Some regulations use language that isn't the everyday term for something - for example, "IMD exclusion" gets 0 search results in regulations, so we provide an imperfect workaround in the form of synonym suggestions:
 
 <img width="799" alt="Screenshot 2024-05-01 at 2 54 31 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/f90fdd02-398f-4d64-81e0-0a8697095243">
 
 However, subjects are less necessary for making regulations findable, compared to resources:
+
 * In most cases, the regulations are well-structured with clear section titles.
 * Regulations are organized by topic in their own way.
 
-We've heard more of this kind of user need (looking up information by subject) for statute citations than regulations.
+In user research, we've heard more about needing to look up information by subject for statute than regulations.
 
-#### Value of "top subjects" data
+#### Reusability of "top subjects" data
 
-For the purpose of displaying "top subjects of related documents" in sidebars, our SME is still reviewing the data, but we think we can have reasonable confidence in this feature being helpful if we limit it to showing subjects tagged to at least X documents (TBD, probably 5ish).
+For the purpose of displaying "top subjects of related documents" in sidebars, our SME is [still reviewing the data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), but we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 5ish). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
 
-Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
+However, there's a fair bit of imprecision in the data:
+
+* A bunch of documents cover multiple semi-unrelated topics, so they're tagged to multiple subjects and multiple regulation sections. This means that some of those subjects have nothing to do with some of the regulation sections.
+  * Consider the CIBs titled "Recent Developments in Medicaid and CHIP Policy", like [this one](https://www.medicaid.gov/federal-policy-guidance/downloads/CMCS-Info-Bulletin-March-2011-Final.pdf), which are a grab bag of topics.
+* A bunch of documents cover topics that are related to something in a tagged regulation section but not necessarily explicitly covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
+
+It's ok to have that kind of imprecision in a component clearly labeled "top subjects of related documents", because the reader has enough context to reason about the information.
+
+Subjects tagged to a regulation section wouldn't have that kind of label - they would look just like our hand-annotated subjects on documents - so we need a quite high threshold of confidence there. This data does not seem to be adequate for answering the question "What are the subjects related to a section?".
 
 #### Feasibility of hand-annotation
 
@@ -73,7 +86,7 @@ We're not sure how we would display regulations on the subject pages - they don'
 
 ### Should we use the top subjects data for annotating sections?
 
-Our SME does not think this data is usable for this purpose. [Need to add more detail here about why]
+Our SME does not think this data is usable for this purpose.
 
 ### Should we hand-annotate sections with subjects?
 

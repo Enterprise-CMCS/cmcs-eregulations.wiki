@@ -1,6 +1,6 @@
 | Thing | Info |
 |-|-|
-| Relevant features | Combined search; subject pages; regulation pages |
+| Relevant features | Subject pages and search |
 | Date started | 2024-05-01 |
 | Date finished |  |
 | Decision status | Draft |

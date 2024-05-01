@@ -113,23 +113,22 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **To build a good "combined search" experience, we need these steps:**
 
-1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [TBD]
-1. Remove search box from subject page sidebars - [TBD]
-1. Add filter by subject to "combined search" page - [TBD]
-1. Add search box to subject pages - [TBD]
+1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [EREGCSC-2657](https://jiraent.cms.gov/browse/EREGCSC-2657)
+1. Add filter by subject to "combined search" page - [EREGCSC-2658](https://jiraent.cms.gov/browse/EREGCSC-2658)
+1. Add filter by category to combined search - [EREGCSC-2659](https://jiraent.cms.gov/browse/EREGCSC-2659)
+1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
+
+**To build a good subject page experience, we need these steps:**
+1. Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
+1. Remove search box from subject page sidebars and add it to centers of subject pages - [TBD]
+1. Remove type filters from subject page sidebars and add them to centers of subject pages - [TBD]
+1. Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 
 **Can be delayed, but will be needed for sustainability:**
 
 1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
 1. Auto-index new supplemental content items and FR docs - [EREGCSC-2624](https://jiraent.cms.gov/browse/EREGCSC-2624)
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
-
-**To replace useful functionality from the resources page, we should:**
-
-1. Add filter by category to "combined search" page - [TBD]
-1. Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
-1. Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
-1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
 
 **Nice to have:**
 

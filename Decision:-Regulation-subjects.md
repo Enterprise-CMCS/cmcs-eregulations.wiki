@@ -37,7 +37,7 @@ It could be useful to enable finding regulations by subject because:
 <img width="799" alt="Screenshot 2024-05-01 at 2 54 31 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/f90fdd02-398f-4d64-81e0-0a8697095243">
 
 However, subjects are less necessary for making regulations findable, compared to resources:
-* In most cases, the regulations are well-structured with clear titles.
+* In most cases, the regulations are well-structured with clear section titles.
 * Regulations are organized by topic in their own way.
 
 We've heard more of this kind of user need (looking up information by subject) for statute citations than regulations.

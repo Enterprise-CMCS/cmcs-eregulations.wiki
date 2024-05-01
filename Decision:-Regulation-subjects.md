@@ -56,15 +56,15 @@ We're not sure how we would display regulations on the subject pages - they don'
 
 ### Should we use the top subjects data for annotating sections?
 
-Our SME does not think this data is usable for this purpose.
+Our SME does not think this data is usable for this purpose. [Need to add more detail here about why]
 
 ### Should we hand-annotate sections with subjects?
 
 Too much work for not enough value.
 
-### Should we hand-annotate subjects with related citations?
+### Should we hand-annotate subjects with related regulation citations?
 
-Maybe, although it's unlikely to be a make-or-break feature for us.
+Maybe, although it's unlikely to be a make-or-break feature for us. Probably more value in figuring out what we can do to make statute more navigable.
 
 ## Consequences
 

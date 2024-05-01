@@ -32,7 +32,7 @@ Our users need accurate and comprehensive information for their policy research.
 
 It could be useful to enable finding regulations by subject because:
 * Some topics are covered in various regulation sections in several parts.
-* Some regulations use language that isn't the everyday term for something - for example, "IMD exclusion" gets 0 search results in regulations:
+* Some regulations use language that isn't the everyday term for something - for example, "IMD exclusion" gets 0 search results in regulations, so we provide an awkward workaround in the form of synonyms:
 
 <img width="799" alt="Screenshot 2024-05-01 at 2 54 31 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/f90fdd02-398f-4d64-81e0-0a8697095243">
 

@@ -28,9 +28,17 @@ If not, is it worth building a way to annotate regulation sections with subjects
 #### Principles
 Our users need accurate and comprehensive information for their policy research. If we can't provide information that is accurate and comprehensive, we need to either frame the information carefully so that users have the right expectations or not show the information at all. (As an example of careful framing, our statute page include links to SSA but notes it was last updated in 2019, and we observed that at least some users do notice that date.)
 
-#### Value of these hypothetical features
+#### Value of including regulation sections on subject pages + annotating regulations with subjects in search results
 
-In most cases, the regulations are well-structured with clear titles, and they are organized by topic in their own way. Subjects are less necessary for making regulations findable, compared to resources.
+It could be useful to enable finding regulations by subject because:
+* Some topics are covered in various regulation sections in several parts.
+* Some regulations use language that isn't the everyday term for something - for example, "IMD exclusion" gets 0 search results in regulations.
+
+However, subjects are less necessary for making regulations findable, compared to resources:
+* In most cases, the regulations are well-structured with clear titles.
+* Regulations are organized by topic in their own way.
+
+We've heard more of this kind of user need (looking up stuff by subject) for statute citations than regulations.
 
 #### Value of "top subjects data"
 
@@ -43,8 +51,6 @@ Assuming we use that kind of threshold, some regulation sections won't display a
 We have so many parts, subparts, and sections that it would take a very long time to hand-annotate all of them with subjects, and our SME capacity is limited. There is not much value in less-than-complete annotation, because people expect to get reasonably comprehensive results if they look up a subject. For example, if a person looked up EPSDT and saw one of the related sections but not all of them, that could be confusing and reduce trust in eRegs.
 
 #### Alternatives
-
-We have heard more of this kind of user need (looking up stuff by subject) for statute citations than regulations.
 
 We've considered enabling hand-annotation of subjects with related regulation and statute citations, to be displayed as a kind of caption at the top of the subject page (not as an item in the list). That could serve some of the user needs. But it would be a fair bit of work.
 

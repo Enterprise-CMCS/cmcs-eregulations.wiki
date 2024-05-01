@@ -39,7 +39,7 @@ We have limited time and capacity for new feature development, so we need to foc
 
 It could be useful to enable finding regulations by subject because:
 
-* On a combined search page, if you search for some keywords and filter the results by subject, the user could reasonably expect to see relevant regulations in the filtered results.
+* On a combined search page, if you search for some keywords and filter the results by subject, the user could expect to see relevant regulations in the filtered results.
 * Some topics are covered in various regulation sections in several parts, so collecting those sections together on a subject page could be helpful.
 * Some regulations use language that isn't the everyday term for something - for example, "IMD exclusion" gets 0 search results in regulations, so we provide an imperfect workaround in the form of synonym suggestions:
 
@@ -59,9 +59,9 @@ For the purpose of displaying "top subjects of related documents" in sidebars, o
 However, there's a fair bit of imprecision in the data:
 
 * A bunch of documents cover multiple semi-unrelated topics, so they're tagged to multiple subjects and multiple regulation sections. This means that some of those subjects have nothing to do with some of the regulation sections. For example, the CIBs titled "Recent Developments in Medicaid and CHIP Policy", like [this one](https://www.medicaid.gov/federal-policy-guidance/downloads/CMCS-Info-Bulletin-March-2011-Final.pdf), are a grab bag of topics.
-* A bunch of documents cover topics that are related to something in a tagged regulation section but not necessarily explicitly covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
+* A bunch of documents cover topics that are related to something in a tagged regulation section but not covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
 
-It's ok to have that kind of imprecision in a component clearly labeled "top subjects of related documents", because the reader has enough context to reason about the information.
+It's ok to have that kind of imprecision in a component labeled "top subjects of related documents", because the reader has enough context to reason about the information.
 
 Subjects tagged to a regulation section wouldn't have that kind of label - they would look just like our hand-annotated subjects on documents - so we need a quite high threshold of confidence there. This data does not seem to be adequate for answering the question "What are the subjects related to a section?".
 
@@ -69,7 +69,7 @@ Subjects tagged to a regulation section wouldn't have that kind of label - they 
 
 We could build hand-annotation: our devs could enable annotating regulation sections with subjects, and our SME could do the annotations.
 
-We have so many parts, subparts, and sections that it would take a long time to hand-annotate all of them with subjects, and our SME capacity is limited. There is not much value in less-than-complete annotation, because people expect to get reasonably comprehensive results if they look up a subject. For example, if a person looked up EPSDT and saw one of the related sections but not all of them, that could be confusing and reduce trust in eRegs.
+We have so many parts, subparts, and sections that it would take a long time to hand-annotate all of them with subjects, and our SME capacity is limited. There is not much value in less-than-complete annotation, because people expect to get comprehensive results if they look up a subject. For example, if a person looked up EPSDT and saw one of the related sections but not all of them, that could be confusing and reduce trust in eRegs.
 
 We could hypothetically use our future work on semi-automated text classification for internal files (using natural language processing techniques) to make the hand-annotation process faster for regulations too, but we're not expecting to be able to classify documents fully automatically - to ensure accuracy, classification will always require SME review.
 

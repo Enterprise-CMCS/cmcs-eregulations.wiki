@@ -58,8 +58,7 @@ For the purpose of displaying "top subjects of related documents" in sidebars, o
 
 However, there's a fair bit of imprecision in the data:
 
-* A bunch of documents cover multiple semi-unrelated topics, so they're tagged to multiple subjects and multiple regulation sections. This means that some of those subjects have nothing to do with some of the regulation sections.
-  * Consider the CIBs titled "Recent Developments in Medicaid and CHIP Policy", like [this one](https://www.medicaid.gov/federal-policy-guidance/downloads/CMCS-Info-Bulletin-March-2011-Final.pdf), which are a grab bag of topics.
+* A bunch of documents cover multiple semi-unrelated topics, so they're tagged to multiple subjects and multiple regulation sections. This means that some of those subjects have nothing to do with some of the regulation sections. For example, the CIBs titled "Recent Developments in Medicaid and CHIP Policy", like [this one](https://www.medicaid.gov/federal-policy-guidance/downloads/CMCS-Info-Bulletin-March-2011-Final.pdf), are a grab bag of topics.
 * A bunch of documents cover topics that are related to something in a tagged regulation section but not necessarily explicitly covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
 
 It's ok to have that kind of imprecision in a component clearly labeled "top subjects of related documents", because the reader has enough context to reason about the information.

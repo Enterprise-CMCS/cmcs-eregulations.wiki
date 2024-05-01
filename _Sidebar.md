@@ -40,6 +40,7 @@
 * [[Decision: Repository admin tool]]
 * [[Decision: Item design direction]]
 * [[Decision: Replace Resources page with Subjects page]]
+* [[Decision: Regulation subjects]]
 
 ### User research
 * [[Fundamental needs and preferences]]

@@ -42,7 +42,7 @@ However, subjects are less necessary for making regulations findable, compared t
 
 We've heard more of this kind of user need (looking up information by subject) for statute citations than regulations.
 
-#### Value of "top subjects data"
+#### Value of "top subjects" data
 
 For the purpose of displaying "top subjects of related documents" in sidebars, our SME is still reviewing the data, but we think we can have reasonable confidence in this feature being helpful if we limit it to showing subjects tagged to at least X documents (TBD, probably 5ish).
 

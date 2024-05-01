@@ -102,11 +102,14 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Decide whether we're sticking with two columns or going to one column on "combined search" - [EREGCSC-2446](https://jiraent.cms.gov/browse/EREGCSC-2446)
 1. ✅ Conduct sessions for search usability [EREGCSC-2553](https://jiraent.cms.gov/browse/EREGCSC-2553)
 1. ✅ [Spike] Improve efficiency in search endpoint [EREGCSC-2558](https://jiraent.cms.gov/browse/EREGCSC-2558)
-1. ▶️ Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
-1. 🔜 [Spike] Path to efficient combined search [EREGCSC-2584](https://jiraent.cms.gov/browse/EREGCSC-2584)
+1. ✅ Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
+1. ✅ [Spike] Path to efficient combined search [EREGCSC-2584](https://jiraent.cms.gov/browse/EREGCSC-2584)
+1. ▶️ [Spike] Decide on new "v4" API endpoints [EREGCSC-2638](https://jiraent.cms.gov/browse/EREGCSC-2638)
+1. Refactor the resources app [EREGCSC-2639](https://jiraent.cms.gov/browse/EREGCSC-2639)
+1. Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
+1. Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
-1. [Spike] Identify whether `content-search` API is missing any features needed for combined search [EREGCSC-2540](https://jiraent.cms.gov/browse/EREGCSC-2540)
-1. [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
+1. ▶️ [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 
 **To build a good "combined search" experience, we need these steps:**
 
@@ -118,7 +121,7 @@ We don't have an analytics report that could easily tell us whether people use t
 **Can be delayed, but will be needed for sustainability:**
 
 1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
-1. Auto-index new supplemental content items and FR docs - [TBD]
+1. Auto-index new supplemental content items and FR docs - [EREGCSC-2624](https://jiraent.cms.gov/browse/EREGCSC-2624)
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
 
 **To replace useful functionality from the resources page, we should:**
@@ -137,3 +140,5 @@ We don't have an analytics report that could easily tell us whether people use t
 ## Consequences
 
 The current resource page allows displaying a list of all items in X category (or all items sorted by newest), without providing a query term. Our new designs don't have this. We don't think we need this. We feel confident we can design and build this if we need it.
+
+We need to do a lot of refactoring to make this happen.

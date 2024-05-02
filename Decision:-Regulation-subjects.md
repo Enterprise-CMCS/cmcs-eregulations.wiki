@@ -89,7 +89,7 @@ Our SME does not think this data is usable for this purpose.
 
 ### Should we hand-annotate sections with subjects?
 
-Too much work for not enough value.
+Could be useful, but at this point it's too much work for not enough value.
 
 ### Should we hand-annotate subjects with related regulation citations?
 

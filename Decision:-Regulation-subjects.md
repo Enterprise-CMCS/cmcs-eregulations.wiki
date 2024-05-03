@@ -42,6 +42,8 @@ We have limited time and capacity for new feature development, so we need to foc
 
 #### Value of seeing related subjects in regulation sidebars
 
+In general, we want to help people arrive on subject pages they might find useful.
+
 User stories:
 
 * As a policy researcher, sometimes I need to find guidance and other materials related to the regulation section or subpart that I’m reading. I can look up related guidance and rules in the sidebar using the category system, but I might also find it useful to see an overview of recent material in related subjects.

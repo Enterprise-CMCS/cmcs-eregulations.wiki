@@ -40,7 +40,7 @@ Our users need accurate and comprehensive information for their policy research.
 
 We have limited time and capacity for new feature development, so we need to focus on features that will have a big impact on making policy research easier.
 
-#### Value of seeing related subjects in sidebars
+#### Value of seeing related subjects in regulation sidebars
 
 User stories:
 

@@ -1,4 +1,4 @@
-All documents on this GitHub wiki are draft working documents, not necessarily complete or polished.
+Please note that all documents on this GitHub wiki are draft working documents, not necessarily complete or polished.
 
 Our CMCS eRegulations software team puts notes and documentation on this wiki to help us maintain a shared understanding of our work, including what we've done and why.
 

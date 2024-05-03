@@ -54,7 +54,7 @@ In user research, we've heard more about needing to look up information by subje
 
 #### Reusability of "top subjects" data
 
-For the purpose of displaying "top subjects of related documents" in sidebars, our SME is [still reviewing the data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), but we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 3 or 5). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
+For the purpose of displaying "top subjects of related documents" in sidebars, our SME [reviewed the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), and we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 3 or 5). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
 
 However, there's a fair bit of imprecision in the data:
 

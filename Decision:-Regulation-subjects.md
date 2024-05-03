@@ -8,15 +8,19 @@
 
 ## Background/context
 
-We believe that if we enabled the following interactions, they could help some of our users with policy research:
+We believe that if we enabled the following interactions, they could help some of our users with policy research.
 
-* When a person looks up related guidance and rules in a regulation sidebar, they can also visit related subjects to see an overview of recent material in related subjects.
-* When a person looks at a subject page, they see relevant regulation sections in the list of items (alongside resources).
-* When a person searches for some keywords, the regulation sections in the results are annotated with subjects (similar to resources). If they filter the search results by subject, the results include relevant regulations.
+1) When a person looks up related guidance and rules in a regulation sidebar, they can also visit related subjects to see an overview of recent material in related subjects:
 
-Mockup of filtering search results by subject and seeing relevant regulations:
+> <img width="250" alt="Screenshot 2024-05-03 at 4 40 48 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/848b3122-3a30-42a9-a32e-749423f11d29">
 
-<img width="800" alt="Screenshot 2024-05-01 at 3 44 24 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/14114ff7-181a-43df-a9b6-f13df1edbf26">
+2) When a person looks at a subject page, they see relevant regulation sections in the list of items (alongside resources), for example on a page like this:
+
+> <img width="527" alt="Screenshot 2024-05-03 at 4 45 17 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/fd0b0396-4375-41db-be62-38a537798d3f">
+
+3) When a person searches for some keywords, the regulation sections in the results are annotated with subjects (similar to resources). If they filter the search results by subject, the results include relevant regulations. Example:
+
+> <img width="750" alt="Screenshot 2024-05-01 at 3 44 24 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/14114ff7-181a-43df-a9b6-f13df1edbf26">
 
 However, we don't have data that answers the question "What are the subjects related to a section?" (same question as "What are the sections related to a subject?").
 
@@ -35,6 +39,15 @@ If not, is it worth building a way to hand-annotate regulation sections with sub
 Our users need accurate and comprehensive information for their policy research. If we can't provide information that is accurate and comprehensive, we need to either frame the information carefully so that users have the right expectations or not show the information at all. As an example of careful framing, our statute page include links to SSA.gov but notes it was last updated in 2019, and we observed that at least some users do notice that date.
 
 We have limited time and capacity for new feature development, so we need to focus on features that will have a big impact on making policy research easier.
+
+#### Value of seeing related subjects in sidebars
+
+User stories:
+
+* As a policy researcher, sometimes I need to find guidance and other materials related to the regulation section or subpart that I’m reading. I can look up related guidance and rules in the sidebar using the category system, but I might also find it useful to see an overview of recent material in related subjects.
+  * This means it's ok if a section about dental benefits has a related subject of EPSDT, because I might be looking at the regulation in the context of EPSDT. I could then go to the related subject and do a search or filter.
+* As a policy researcher, sometimes I'm looking at the regulations to try to learn about a topic I have in mind. I may not be sure whether that topic is covered in regulations, statute, or guidance, or where to find the most recent information on the topic. If I can see a relevant subject that reflects what I have in mind, I can click it to learn about recent related resources, and that might help me answer my question.
+* As a policy researcher, sometimes I need to look up regulations that I'm less familiar with and figure out how to interpret them. I'm probably interested in how these regulations are currently applied. If I could see a quick overview of recent related guidance, which I could get to by clicking related subjects, that could give me useful context for understanding the regulations.
 
 #### Value of finding regulations by subject
 

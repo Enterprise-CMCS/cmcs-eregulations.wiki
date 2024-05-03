@@ -92,7 +92,7 @@ No, our SME does not think this data is usable for this purpose.
 
 ### Should we use the top subjects data for sidebars?
 
-We're working on this.
+TBD
 
 ### Should we hand-annotate sections with subjects?
 

@@ -1,15 +1,16 @@
 | Thing | Info |
 |-|-|
-| Relevant features | Subject pages and search |
+| Relevant features | Subject pages, search, regulation pages |
 | Date started | 2024-05-01 |
-| Date finished | 2024-05-03 |
-| Decision status | Complete |
+| Date finished | |
+| Decision status | In progress |
 | Summary of outcome | We shouldn't reuse the related resource subject data for annotating the regulations. |
 
 ## Background/context
 
 We believe that if we enabled the following interactions, they could help some of our users with policy research:
 
+* When a person looks up related guidance and rules in a regulation sidebar, they can also visit related subjects to see an overview of recent material in related subjects.
 * When a person looks at a subject page, they see relevant regulation sections in the list of items (alongside resources).
 * When a person searches for some keywords, the regulation sections in the results are annotated with subjects (similar to resources). If they filter the search results by subject, the results include relevant regulations.
 
@@ -17,7 +18,7 @@ Mockup of filtering search results by subject and seeing relevant regulations:
 
 <img width="800" alt="Screenshot 2024-05-01 at 3 44 24 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/14114ff7-181a-43df-a9b6-f13df1edbf26">
 
-However, we can't do this because we don't have data that answers the question "What are the subjects related to a section?" (same question as "What are the sections related to a subject?").
+However, we don't have data that answers the question "What are the subjects related to a section?" (same question as "What are the sections related to a subject?").
 
 We do have data that answers a different question: "What are the top subjects associated with the resources related to a section?"
 
@@ -54,14 +55,14 @@ In user research, we've heard more about needing to look up information by subje
 
 #### Reusability of "top subjects" data
 
-For the purpose of displaying "top subjects of related documents" in sidebars, our SME [reviewed the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), and we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 3 or 5). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
+For the purpose of displaying "top subjects of related documents" in sidebars, our SME [is reviewing the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), and we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 3 or 5). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
 
 However, there's a fair bit of imprecision in the data:
 
 * A bunch of documents cover multiple semi-unrelated topics, so they're tagged to multiple subjects and multiple regulation sections. This means that some of those subjects have nothing to do with some of the regulation sections. For example, the CIBs titled "Recent Developments in Medicaid and CHIP Policy", like [this one](https://www.medicaid.gov/federal-policy-guidance/downloads/CMCS-Info-Bulletin-March-2011-Final.pdf), are a grab bag of topics.
 * A bunch of documents cover topics that are related to something in a tagged regulation section but not covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
 
-It's ok to have that kind of imprecision in a component labeled "top subjects of related documents", because the reader has enough context to reason about the information.
+It may be ok to have that kind of imprecision in a component labeled "top subjects of related documents", because the reader has enough context to reason about the information.
 
 Subjects tagged to a regulation section wouldn't have that kind of label - they would look just like our hand-annotated subjects on documents - so we need a quite high threshold of confidence there. This data does not seem to be adequate for answering the question "What are the subjects related to a section?".
 
@@ -69,7 +70,7 @@ Subjects tagged to a regulation section wouldn't have that kind of label - they 
 
 We could build hand-annotation: our devs could enable annotating regulation sections with subjects, and our SME could do the annotations.
 
-We have so many parts, subparts, and sections that it would take a long time to hand-annotate all of them with subjects, and our SME capacity is limited. There is not much value in less-than-complete annotation, because people expect to get comprehensive results if they look up a subject. For example, if a person looked up EPSDT and saw one of the related sections but not all of them, that could be confusing and reduce trust in eRegs.
+We have so many parts, subparts, and sections that it could take a long time to hand-annotate all of them with subjects, and our SME capacity is limited. There is not much value in less-than-complete annotation, because people expect to get comprehensive results if they look up a subject. For example, if a person looked up EPSDT and saw one of the related sections but not all of them, that could be confusing and reduce trust in eRegs.
 
 We could hypothetically use our future work on semi-automated text classification for internal files (using natural language processing techniques) to make the hand-annotation process faster for regulations too, but we're not expecting to be able to classify documents fully automatically - to ensure accuracy, classification will always require SME review.
 
@@ -79,17 +80,23 @@ We've considered enabling hand-annotation of subjects with related regulation an
 
 ## What we don't know
 
+How long would it take to hand-annotate regulation sections with subjects? Could we use that to generate related sections at the subpart level, or would that need to be hand-annotated too?
+
 We're not sure how we would display regulations on the subject pages - they don't have dates, so by default they would go to the end of the list in alphabetical order with the other undated items.
 
 ## Things we need to decide
 
-### Should we use the top subjects data for annotating sections?
+### Should we use the top subjects data for annotating sections, for the purpose of displaying regulations on subject pages?
 
 No, our SME does not think this data is usable for this purpose.
 
+### Should we use the top subjects data for sidebars?
+
+We're working on this.
+
 ### Should we hand-annotate sections with subjects?
 
-Could be useful, but at this point it's too much work for not enough value.
+Could be useful, but we're not sure yet if it's too much work for not enough value.
 
 ### Should we hand-annotate subjects with related regulation citations?
 

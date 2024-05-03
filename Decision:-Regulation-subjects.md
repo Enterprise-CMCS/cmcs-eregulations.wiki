@@ -4,7 +4,7 @@
 | Date started | 2024-05-01 |
 | Date finished | |
 | Decision status | In progress |
-| Summary of outcome | We shouldn't reuse the related resource subject data for annotating the regulations. |
+| Summary of outcome |  |
 
 ## Background/context
 

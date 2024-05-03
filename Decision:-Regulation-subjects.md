@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Subject pages and search |
 | Date started | 2024-05-01 |
-| Date finished |  |
-| Decision status | Draft |
-| Summary of outcome |  |
+| Date finished | 2024-05-03 |
+| Decision status | Complete |
+| Summary of outcome | We shouldn't reuse the related resource subject data for annotating the regulations. |
 
 ## Background/context
 
@@ -54,7 +54,7 @@ In user research, we've heard more about needing to look up information by subje
 
 #### Reusability of "top subjects" data
 
-For the purpose of displaying "top subjects of related documents" in sidebars, our SME is [still reviewing the data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), but we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 5ish). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
+For the purpose of displaying "top subjects of related documents" in sidebars, our SME is [still reviewing the data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), but we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 3 or 5). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
 
 However, there's a fair bit of imprecision in the data:
 
@@ -85,7 +85,7 @@ We're not sure how we would display regulations on the subject pages - they don'
 
 ### Should we use the top subjects data for annotating sections?
 
-Our SME does not think this data is usable for this purpose.
+No, our SME does not think this data is usable for this purpose.
 
 ### Should we hand-annotate sections with subjects?
 
@@ -97,3 +97,4 @@ Maybe, although it's unlikely to be a make-or-break feature for us. Probably mor
 
 ## Consequences
 
+We did some usability testing for single-column search and subject page designs with the concept that regulations would be annotated with subjects, so we would like to re-test them without that aspect to see if the designs still make enough sense.

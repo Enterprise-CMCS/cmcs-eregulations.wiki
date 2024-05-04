@@ -85,9 +85,9 @@ For the purpose of displaying "top subjects of related documents" in sidebars, o
 * Limit it to showing subjects tagged to at least X documents (TBD, could be 5 or 10)
 * Hide this component for any subpart or section with zero subjects that meet the criteria
 
-But no matter what, there would be some slippage.
+But no matter what, there would be some slippage. We have to decide if it's acceptable slippage.
 
-Subjects tagged to a regulation section wouldn't have a label like the sidebar component - they would look just like our hand-annotated subjects on documents, so we don't have room for slippage there.
+Subjects tagged to a regulation section would look just like our hand-annotated subjects on documents, so we don't have room for slippage there.
 
 #### Feasibility of hand-annotation
 

@@ -68,18 +68,26 @@ However, subjects are less necessary for making regulations findable, compared t
 
 In user research, we've heard more about needing to look up information by subject for statute than regulations.
 
-#### Reusability of "top subjects" data
+#### Usefulness of automated "top subjects" data
 
-For the purpose of displaying "top subjects of related documents" in sidebars, our SME [is reviewing the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), and we think we can have confidence in the accuracy of that feature if we limit it to showing subjects tagged to at least X documents (TBD, probably 3 or 5). Assuming we use that kind of threshold, some regulation sections won't display any top subjects, and that's fine.
-
-However, there's a fair bit of imprecision in the data:
+We can generate lists of related subjects for a section or subpart by counting the subjects associated with related documents. There's a fair bit of imprecision in the data:
 
 * A bunch of documents cover multiple semi-unrelated topics, so they're tagged to multiple subjects and multiple regulation sections. This means that some of those subjects have nothing to do with some of the regulation sections. For example, the CIBs titled "Recent Developments in Medicaid and CHIP Policy", like [this one](https://www.medicaid.gov/federal-policy-guidance/downloads/CMCS-Info-Bulletin-March-2011-Final.pdf), are a grab bag of topics.
+  * This is especially a problem with extremely long rules.
 * A bunch of documents cover topics that are related to something in a tagged regulation section but not covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
+* The feature is sensitive to changes in the data, and the data is incomplete - we have not tagged all of our documents with a complete set of subjects.
 
-It may be ok to have that kind of imprecision in a component labeled "top subjects of related documents", because the reader has enough context to reason about the information.
+For the purpose of displaying "top subjects of related documents" in sidebars, our SME [is reviewing the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), and we're figuring out if we can have confidence in the accuracy of automated lists. We're thinking we could:
 
-Subjects tagged to a regulation section wouldn't have that kind of label - they would look just like our hand-annotated subjects on documents - so we need a quite high threshold of confidence there. This data does not seem to be adequate for answering the question "What are the subjects related to a section?".
+* Label the component clearly, so that the reader has enough context to reason about the information
+* Limit it to showing the top X subjects for any subpart or section (TBD, draft is 5)
+* Limit it to counting documents that have fewer than X related subjects, to limit the impact of long documents that cover tons of subjects (TBD, draft is 10)
+* Limit it to showing subjects tagged to at least X documents (TBD, could be 5 or 10)
+* Hide this component for any subpart or section with zero subjects that meet the criteria
+
+But no matter what, there would be some slippage.
+
+Subjects tagged to a regulation section wouldn't have a label like the sidebar component - they would look just like our hand-annotated subjects on documents, so we don't have room for slippage there.
 
 #### Feasibility of hand-annotation
 

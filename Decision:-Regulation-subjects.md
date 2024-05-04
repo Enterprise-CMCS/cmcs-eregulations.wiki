@@ -42,7 +42,7 @@ We have limited time and capacity for new feature development, so we need to foc
 
 #### Value of seeing related subjects in regulation sidebars
 
-In general, we want to help people arrive on subject pages they might find useful.
+We want to help people arrive on subject pages they might find useful, so we want to find useful ways to integrate relevant subjects into the regulation reading experience.
 
 User stories:
 

@@ -122,6 +122,10 @@ The rank filter value for each environment is in our parameter store: `BASIC_SEA
 
 Rank filter is 0.05 in all environments, for both basic (not quoted) and phrase (quoted) search queries.
 
+### Normalization
+
+We're not yet using any of the Postgres document length normalization options.
+
 ### Weights
 
 To make search faster, we create and automatically maintain a "vector_column" with a pre-processed version of each content item. We create the the pre-processed version using "weight" values for various parts of the metadata and content for an item, so that (for example) a word in the title of a document counts more toward relevance than a word in the body of a document.

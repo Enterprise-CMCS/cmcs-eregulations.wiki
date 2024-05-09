@@ -47,7 +47,7 @@ In our Postgres database we have:
     * [AWS Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) to process PDFs, including text detection for scanned documents (this is about [$1.50 per 1000 pages](https://aws.amazon.com/textract/pricing/))
     * Several open source libraries to process a lot of file types
 
-We limit scraping to documents that are 20 MB or less, to put a bound on using too much resources.
+Our system only attempts to extract text from documents that are 20 MB or less, to put a bound on using too much resources. We may not really need this limitation, since we have a natural limit in place: our text extraction function is a Lambda, so it times out at 15 minutes.
 
 ### Notes about Federal Register documents
 
@@ -141,7 +141,10 @@ Weights for documents:
 * Subjects (full names, short names, and abbreviations): D
 * Content: D
 
-We could add citations and FR docket numbers to the weighting list if we want to.
+We may want to:
+
+* Bump subjects up to weight C
+* Add FR docket numbers to weight A
 
 Weights for regulation text sections:
 
@@ -150,4 +153,8 @@ Weights for regulation text sections:
 * Part title: A
 * Content: B
 
-We may be able to add the subpart title to the weighting list if we want to.
+We may want to:
+
+* Add subpart title to weight B
+* Reduce part title to weight B
+* Reduce content to weight C

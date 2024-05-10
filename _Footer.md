@@ -4,4 +4,4 @@ Our software team puts non-sensitive technical documentation on this wiki to hel
 
 For context, see the [HHS Open Source Software plan (2016)](https://www.hhs.gov/open/2016-plan/open-source-software.html) and [CMS Technical Reference Architecture section about Open Source Software](https://www.cms.gov/tra/Application_Development/AD_0200_Open_Source_Introduction.htm), including [Business Rule BR-OSS-13](https://www.cms.gov/tra/Application_Development/AD_0230_Open_Source_Business_Rules.htm): "CMS-Released OSS Code Must Include Documentation Accessible to the Open Source Community".
 
-For CMS staff and contractors: for more information about eRegs, [see internal site on Enterprise Confluence (requires login)](https://confluenceent.cms.gov/display/CED/eRegulations).
+For CMS staff and contractors: [additional internal documentation on Enterprise Confluence (requires login)](https://confluenceent.cms.gov/display/CED/eRegulations).

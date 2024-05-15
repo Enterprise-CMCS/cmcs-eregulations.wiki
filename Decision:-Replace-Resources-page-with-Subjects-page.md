@@ -135,6 +135,7 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **Nice to have:**
 
+1. Make the category options reflect the documents available from the entire set of results, with counts - [TBD]
 1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) - [TBD]
 1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?) - [TBD]
 1. Figure out the analytics data we want to track, based on some combination of title change, custom events, and custom dimensions that correspond to URL changes and/or filters. - [TBD]

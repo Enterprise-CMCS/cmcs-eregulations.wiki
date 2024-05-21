@@ -30,7 +30,7 @@ We do have data that answers a different question: "What are the top subjects as
 
 Can we use the answer to "What are the top subjects associated with the resources that are tagged to a section?" to also answer "What are the subjects related to a section?"
 
-If not, is it worth building a way to hand-annotate regulation sections with subjects?
+If not, should we try a text-classification algorithm or build a way to hand-annotate regulation sections with subjects?
 
 ### What we know
 
@@ -95,7 +95,11 @@ We could build hand-annotation: our devs could enable annotating regulation sect
 
 We have so many parts, subparts, and sections that it could take a long time to hand-annotate all of them with subjects, and our SME capacity is limited. There is not much value in less-than-complete annotation, because people expect to get comprehensive results if they look up a subject. For example, if a person looked up EPSDT and saw one of the related sections but not all of them, that could be confusing and reduce trust in eRegs.
 
-We could hypothetically use our future work on semi-automated text classification for internal files (using natural language processing techniques) to make the hand-annotation process faster for regulations too, but we're not expecting to be able to classify documents fully automatically - to ensure accuracy, classification will always require SME review.
+#### Feasibility of text classification
+
+We could try NLP techniques for associating subjects with regulation sections, such as [Fasttext text classification](https://fasttext.cc/docs/en/supervised-tutorial.html).
+
+We're not expecting to be able to classify documents fully automatically at high quality - to ensure accuracy, classification will always require SME review - but it might be good enough for sidebars.
 
 #### Alternatives
 

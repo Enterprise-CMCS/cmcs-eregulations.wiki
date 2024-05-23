@@ -77,9 +77,9 @@
 * [[Export data in JSON, RSS, XML]]
 * [[Federal Register docket number structure]]
 * [[Federal policy structured data options]]
+ * [[Contact info for external services]]
 * [[Statute table data elements]]
 * [[Citation formats]]
-* [[Contact info for external services]]
 
 ### Reference
 * [[Team terminology]]

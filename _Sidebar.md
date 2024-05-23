@@ -65,6 +65,7 @@
 ### Design
 * [[Design standards and conventions]]
 * [[Figma prototype links]]
+* [[Team terminology]]
 
 ### Development
 * [[000 system structure]]
@@ -81,6 +82,3 @@
 * [[Federal Register docket number structure]]
 * [[Statute table data elements]]
 * [[Citation formats]]
-
-### Reference
-* [[Team terminology]]

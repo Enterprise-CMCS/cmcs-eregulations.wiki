@@ -69,7 +69,6 @@
 ### Development
 * [[000 system structure]]
 * [[000 django lambda]]
-* [[Deploying Experimental Branches]]
 * [[Certificate Renewal]]
 * [[Validation checklist]]
 * [[Authentication and authorization]]

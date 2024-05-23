@@ -7,6 +7,6 @@
             - **Section:** Usually, but not always underneath a subpart (see 433.1 Definitions).
               - **Paragraph:** 433.1(a) 433.1(a)(2).
 
-(For team members: [the following diagram file is here](https://drive.google.com/file/d/1LqfpFvl38Tdss49KoaDx8UpmOqsjlaGm/view).)
+(For team members: [the following diagram file lives here](https://drive.google.com/file/d/1LqfpFvl38Tdss49KoaDx8UpmOqsjlaGm/view).)
 
 ![Structure of regulations drawio](https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/e11554a5-7151-4267-b215-d6c9c598a46b)

@@ -1,0 +1,10 @@
+- **Title:** e.g. 42
+  - **Chapter** or **Subtitle**: e.g. IV
+    - **Subchapter:** e.g. A, C, D: a set of parts.
+      - **Part:** e.g. 433: a set of regulation subparts and sections.
+        - **Subpart:** e.g. &quot;Subpart A&quot;: a set of sections.
+          - **Subject group:** i.e. &quot;Assignment of Rights to Benefits&quot;: uncommon, not used in citations.
+            - **Section:** Usually, but not always underneath a subpart (see 433.1 Definitions).
+              - **Paragraph:** 433.1(a) 433.1(a)(2).
+
+![Structure of regulations drawio](https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/e11554a5-7151-4267-b215-d6c9c598a46b)

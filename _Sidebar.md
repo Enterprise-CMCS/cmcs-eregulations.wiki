@@ -77,6 +77,7 @@
 * [[Export data in JSON, RSS, XML]]
 * [[Federal policy structured data options]]
   * [[Contact info for external services]]
+* [[Regulation structure]]
 * [[Federal Register docket number structure]]
 * [[Statute table data elements]]
 * [[Citation formats]]

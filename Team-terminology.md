@@ -51,11 +51,11 @@ This list is for our team to help us communicate in consistent ways among oursel
       - **Section** : Usually, but not always underneath a subpart (i.e. 433.1 Definitions)
         - **Paragraph** 433.1.a 433.1.a.2
 
-- **Regulation Text / Piece of Regulation:** Any bit (chonk/chunk) of regulation text
+- **Regulation Text / Piece of Regulation:** Any chunk of regulation text
 
 **Sidebar Content Structure Naming Conventions**
 
-- **Subpart Resources** / **Supplemental Content** (**SupCon**): Everything in the right sidebar. Content that relates to one or more Chonk of regulation.
+- **Subpart Resources** / **Supplemental Content** (**SupCon**): Everything in the right sidebar. Content that relates to one or more chunk of regulation.
 - **Subregulatory Guidance:** A specific category in the right sidebar
 
 - **Category** (example: &quot;Statutes/Executive Orders&quot; - everything under this will be collapsed)
@@ -65,5 +65,3 @@ This list is for our team to help us communicate in consistent ways among oursel
 ## Language We are Not Using
 
 **Prototype:** Use only with &quot;limited&quot; or &quot;HTML,&quot; not by itself
-
-**Cupcake** : Just because :-)

@@ -43,13 +43,13 @@ This list is for our team to help us communicate in consistent ways among oursel
 
 ## Regulation Structure
 
-- **Title:** e.g. 42 (and it our case only 42)
+- **Title:** e.g. 42
   - **Subchapter:** e.g. A, C, D (not really used in eRegs structure) A grouping of Parts
   - **Part:** e.g. 433 A set of regulations within a Title
-    - **Subpart:** e.g. &quot;Subpart A&quot; a set of sections. Not used in citations.
+    - **Subpart:** e.g. &quot;Subpart A&quot; a set of sections.
       - **Subject group:** Do not appear often (i.e. &quot;Assignment of Rights to Benefits&quot;) and not used in citations or referenced.
       - **Section** : Usually, but not always underneath a subpart (i.e. 433.1 Definitions)
-        - **Paragraph** 433.1.a 433.1.a.2
+        - **Paragraph** 433.1(a) 433.1(a)(2)
 
 - **Regulation Text / Piece of Regulation:** Any chunk of regulation text
 

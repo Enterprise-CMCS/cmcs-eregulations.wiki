@@ -1,4 +1,4 @@
-_From April 2021. Note for external readers: Some links are to internal documents that aren't publicly accessible._
+_Plan from April 2021 for some of our initial research. Note for external readers: Some links are to internal documents that aren't publicly accessible._
 
 ## Project Overview
 

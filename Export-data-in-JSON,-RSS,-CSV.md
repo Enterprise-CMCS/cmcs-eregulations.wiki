@@ -18,7 +18,7 @@ Our user audience generally doesn't use RSS feeds, so we haven't included the RS
 
 ## XML sitemap
 
-Go to `/sitemap.xml` to see a list of regulation pages in the site. We don't use this for anything right now. *Note: As of February 2024, this only includes regulation subparts from one title, and we support multiple titles now. This would need to be updated if it mattered.*
+Go to `/sitemap.xml` to see a list of regulation pages in the site. We don't use this for anything right now. *Note: As of February 2024, this only includes regulation subparts from one title, and we support multiple titles now. We would need to update this if it mattered.*
 
 ## Export to CSV (on hiatus)
 

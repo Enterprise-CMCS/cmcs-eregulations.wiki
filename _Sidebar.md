@@ -44,10 +44,10 @@
 
 ### User research
 * [[Fundamental needs and preferences]]
-* [[Research plan]]
+* [[Initial pilot research outline]]
+  * [[Research plan]]
 * [[Comparative analysis]]
 * [[Medicaid and CHIP regulations user experience]]
-* [[Initial pilot research outline]]
 * [[Statute research]]
 
 ### Usability studies

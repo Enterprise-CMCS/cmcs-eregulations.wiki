@@ -35,18 +35,6 @@ This list is for our team to help us communicate in consistent ways among oursel
 - **Findings** : Anything identified through the usability testing process that is actionable for the team. Findings can be positive or negative themes, usability issues, and/or bugs
 - **Recommendations** : In a usability test report, any finding that requires action is considered a recommendation
 
-## Regulation Structure
-
-- **Title:** e.g. 42
-  - **Subchapter:** e.g. A, C, D (not really used in eRegs structure) A grouping of Parts
-  - **Part:** e.g. 433 A set of regulations within a Title
-    - **Subpart:** e.g. &quot;Subpart A&quot; a set of sections.
-      - **Subject group:** Do not appear often (i.e. &quot;Assignment of Rights to Benefits&quot;) and not used in citations or referenced.
-      - **Section** : Usually, but not always underneath a subpart (i.e. 433.1 Definitions)
-        - **Paragraph** 433.1(a) 433.1(a)(2)
-
-- **Regulation Text / Piece of Regulation:** Any chunk of regulation text
-
 ## Sidebar Content Structure Naming Conventions
 
 - **Resources**: Everything in the right sidebar. Content that relates to one or more chunk of regulation.

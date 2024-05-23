@@ -14,12 +14,6 @@ This list is for our team to help us communicate in consistent ways among oursel
 - **Limited prototype** : High-fidelity, mimics a working website but will not have all the functionality since it&#39;s essentially a series of flat images with links to each other (Figma)
   - Review user flow, content/language to the degree it will help/hinder test users, interactions
 - **Skeleton / HTML prototype:** Functional HTML/CSS that&#39;s not hooked up to the back-end/database - can be used for testing or connected to the back-end
-- **Live code version**
-  - **Stock / Legacy** : eRegs more or less as you can pull it from the original open-source code (eRegs GitHub)
-  - **Dec Snapshot** : eRegs Dec. MVP with some updates
-  - **Working Draft / Pilot** : The current version we&#39;re actively developing
-    - In more &quot;complete&quot; versions, review everything from punctuation to pixel alignment to animations on UI interactions
-    - In less complete versions, you should get some context from the dev(s) on what level of polish/UI/content/database interaction to expect
 
 ## Research
 
@@ -53,15 +47,11 @@ This list is for our team to help us communicate in consistent ways among oursel
 
 - **Regulation Text / Piece of Regulation:** Any chunk of regulation text
 
-**Sidebar Content Structure Naming Conventions**
+## Sidebar Content Structure Naming Conventions
 
-- **Subpart Resources** / **Supplemental Content** (**SupCon**): Everything in the right sidebar. Content that relates to one or more chunk of regulation.
+- **Resources**: Everything in the right sidebar. Content that relates to one or more chunk of regulation.
 - **Subregulatory Guidance:** A specific category in the right sidebar
 
 - **Category** (example: &quot;Statutes/Executive Orders&quot; - everything under this will be collapsed)
   - **Name** (example: &quot;Social Security Act Section 1903(a)&quot;)
   - **Reference** (a reference to the resource, reachable by the web)
-
-## Language We are Not Using
-
-**Prototype:** Use only with &quot;limited&quot; or &quot;HTML,&quot; not by itself

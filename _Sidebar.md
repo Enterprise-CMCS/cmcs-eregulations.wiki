@@ -76,7 +76,7 @@
 * [[Authentication and authorization]]
 
 ### Data
-* [[Export data in JSON, RSS, CSV]]
+* [[Export data in JSON, RSS, XML]]
 * [[Federal Register docket number structure]]
 * [[Federal policy structured data options]]
 * [[Statute table data elements]]

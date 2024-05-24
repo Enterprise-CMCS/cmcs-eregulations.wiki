@@ -46,16 +46,16 @@
   * [[Display of rules and NPRMs in sidebar|Decision: Display of rules and NPRMs in sidebar]]
   * [[Empty states for supplemental content|Decision: Empty states for supplemental content]]
 * 2022
-  * [[Decision: Next steps for improving search]]
-  * [[Decision: How to display reserved locations]]
+  * [[Next steps for improving search|Decision: Next steps for improving search]]
+  * [[How to display reserved locations|Decision: How to display reserved locations]]
 * 2023
-  * [[Decision: Resources title filtering]]
-  * [[Decision: How to handle resources search]]
-  * [[Decision: Repository admin tool]]
-  * [[Decision: Item design direction]]
+  * [[Resources title filtering|Decision: Resources title filtering]]
+  * [[How to handle resources search|Decision: How to handle resources search]]
+  * [[Repository admin tool|Decision: Repository admin tool]]
+  * [[Item design direction|Decision: Item design direction]]
 * 2024
-  * [[Decision: Replace Resources page with Subjects page]]
-  * [[Decision: Regulation subjects]]
+  * [[Replace Resources page with Subjects page|Decision: Replace Resources page with Subjects page]]
+  * [[Regulation subjects|Decision: Regulation subjects]]
 
 ### User research
 * [[Medicaid and CHIP regulations user experience]]
@@ -67,15 +67,17 @@
 
 ### Usability studies
 * [[Usability study SOP]]
-* [[Timeline findings and recommendations]]
-* [[Navigation findings and recommendations]]
-* [[Supplemental content + crossrefs findings and recommendations I]]
-* [[Supplemental content + crossrefs findings and recommendations II]]
-  * [[Study: Cross references]]
-* [[Site flow findings and recommendations]]
-* [[Supplemental Resources usability findings and recommendations]]
-* [[Multi view usability findings and recommendations: Regulation to resource flow]]
-* [[Async resources feedback]]
+* 2021
+  * [[Timeline|Timeline findings and recommendations]]
+  * [[Navigation|Navigation findings and recommendations]]
+  * [[Supplemental content + crossrefs I|Supplemental content + crossrefs findings and recommendations I]]
+  * [[Supplemental content + crossrefs II|Supplemental content + crossrefs findings and recommendations II]]
+    * [[Study: Cross references]]
+  * [[Site flow|Site flow findings and recommendations]]
+  * [[Supplemental resources|Supplemental Resources usability findings and recommendations]]
+* 2022
+  * [[Multi view|Multi view usability findings and recommendations: Regulation to resource flow]]
+  * [[Resources|Async resources feedback]]
 
 ### Design
 * [[Design standards and conventions]]

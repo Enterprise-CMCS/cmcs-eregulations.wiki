@@ -1,4 +1,4 @@
-Context for team members: see the [statute table element description ticket](https://jiraent.cms.gov/browse/EREGCSC-1887).
+_Background info for team members: see the [statute table element description ticket](https://jiraent.cms.gov/browse/EREGCSC-1887)._
 
 ## Example links for reference
 

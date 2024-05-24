@@ -1,17 +1,16 @@
-### Product
+### Overview
 * [[Project context / problem statement|https://github.com/CMSgov/cmcs-eregulations/wiki]]
 * [[Use cases]]
 * [[Audiences]]
 * [[Functionality]]
-* Policy content:
-  * [[Resources linking system]]
-  * [[Parts in scope]]
-  * [[New regulation part checklist]]
 * Pilot:
   * [[Pilot stage]]
   * [[Potential capabilities]]
-* Repository:
-  * [[Repository user flows]]
+
+### Policy content
+* [[Parts in scope]]
+* [[Resources linking system]]
+* [[New regulation part checklist]]
 
 ### Data
 * [[Export data in JSON, RSS, XML]]
@@ -23,10 +22,11 @@
   * [[Statute context]]
 * [[Citation formats]]
 
-### Feature briefs
+### Features
 * [[Feature: site homepage]]
 * [[Feature: content authoring]]
   * [[Admin panel structure]]
+  * [[Content editor user flows]]
 * [[Feature: timeline]]
 * [[Feature: definitions]]
 * [[Feature: repository search]]

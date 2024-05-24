@@ -3,7 +3,9 @@
 * [[Use cases]]
 * [[Audiences]]
 * [[Functionality]]
-* [[Policy content]]
+* Policy content:
+  * [[Policy content]]
+  * [[Parts in scope]]
   * [[New regulation part checklist]]
 * Pilot:
   * [[Pilot stage]]

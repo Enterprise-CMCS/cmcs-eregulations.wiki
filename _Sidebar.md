@@ -22,14 +22,6 @@
 * [[Statute table data elements]]
 * [[Citation formats]]
 
-### User research
-* [[Fundamental needs and preferences]]
-* [[Initial pilot research outline]]
-  * [[Research plan]]
-* [[Comparative analysis]]
-* [[Medicaid and CHIP regulations user experience]]
-* [[Statute research]]
-
 ### Feature briefs
 * [[Feature: site homepage]]
 * [[Feature: content authoring]]
@@ -59,6 +51,14 @@
 * [[Decision: Item design direction]]
 * [[Decision: Replace Resources page with Subjects page]]
 * [[Decision: Regulation subjects]]
+
+### User research
+* [[Fundamental needs and preferences]]
+* [[Initial pilot research outline]]
+  * [[Research plan]]
+* [[Comparative analysis]]
+* [[Medicaid and CHIP regulations user experience]]
+* [[Statute research]]
 
 ### Usability studies
 * [[Usability study SOP]]

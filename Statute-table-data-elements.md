@@ -1,4 +1,15 @@
-See the [statute table element description](https://jiraent.cms.gov/browse/EREGCSC-1887) ticket.
+Context for team members: see the [statute table element description ticket](https://jiraent.cms.gov/browse/EREGCSC-1887).
+
+## Example links for reference
+
+See also: [up-to-date Social Security Act](https://www.govinfo.gov/app/details/COMPS-8765/).
+
+| Social Security Act | United States Code | GovInfo details |
+|---|---|---|
+| Section 1900 | [42 U.S.C. 1396. Medicaid and CHIP Payment and Access Commission](https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2022-title42/USCODE-2022-title42-chap7-subchapXIX-sec1396) Aug. 14, 1935, ch. 531, title XIX, §1900 |
+| Section 1901 | [42 U.S.C. 1396-1. Appropriations](https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396-1) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2022-title42/USCODE-2022-title42-chap7-subchapXIX-sec1396-1) Aug. 14, 1935, ch. 531, title XIX, §1901 | 
+| Section 1902 | [42 U.S.C. 1396a. State plans for medical assistance](https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396a) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2022-title42/USCODE-2022-title42-chap7-subchapXIX-sec1396a) Aug. 14, 1935, ch. 531, title XIX, §1902 | 
+| Section 1903 | [42 U.S.C. 1396b. Payments to States](https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title42-section1396b&num=0&edition=prelim) | [GovInfo](https://www.govinfo.gov/app/details/USCODE-2022-title42/USCODE-2022-title42-chap7-subchapXIX-sec1396b) Aug. 14, 1935, ch. 531, title XIX, §1903 |
 
 ## Data elements
 
@@ -17,7 +28,7 @@ The values in this section exist for each cell in the table. Each individual val
 
 Values in this section exist as the hyperlink for each cell in the table. The same rules apply as above. Additionally, we'll need rules to generate the URLs.
 
-URL examples are all for SSA Section 1900 ([view section data in admin panel](https://regulations-pilot.cms.gov/admin/regulations/statutelinkconverter/1038/change/)).
+URL examples are all for SSA Section 1900. View section data in admin panel: `/admin/regulations/statutelinkconverter/1038/change/`
 
 - **House.gov web URL** There's no evidence that any of these links will break and we think the parser is robust enough.
    - URL example: `https://uscode.house.gov/view.xhtml?hl=false&edition=prelim&req=granuleid%3AUSC-prelim-title42-section1396`

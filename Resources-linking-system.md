@@ -102,12 +102,6 @@ Each item has an item ID and some combination of the following aspects (all are 
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
 * Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
 
-We currently allow multiple items to have the same URL. We also allow items to be saved without a URL. We may need to enforce that items have unique URLs.
-
-### Index of documents
-
-We have an index of all resources in RSS feed format, including supplemental content and FR rules. To see it, add /latest/feed/ to the end of our URL, like this: `https://example.com/latest/feed/`). This is a machine-readable format that we use in our search system.
-
 ### Data cleanup
 
 Data is easier to process and search if it's tidy.

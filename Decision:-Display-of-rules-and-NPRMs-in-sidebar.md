@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Supplemental content sidebar |
 | Date started | 2021-10-18 |
-| Date finished | |
-| Decision status |  |
-| Summary of outcome |  |
+| Date finished | 2022-01 |
+| Decision status | Done |
+| Summary of outcome | We decided to implement grouped FR docs in sidebars, and we did! |
 
 ## Background/context
 

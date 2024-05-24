@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Supplemental content sidebar |
 | Date started | 2021-12-16 |
-| Date finished | |
-| Decision status | In progress |
-| Summary of outcome |  |
+| Date finished | 2022-02 |
+| Decision status | Implemented |
+| Summary of outcome | We chose the simplest option, "None" |
 
 ## Background/context
 
@@ -94,4 +94,4 @@ We could also add explanatory language, like the "i" in the prototype that said 
 
 ## Consequences
 
-We'd need to file a story for implementing the chosen empty-state phrase.
+We'd need to implement the chosen empty-state phrase.

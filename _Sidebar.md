@@ -1,16 +1,16 @@
 ### Overview
 * [[Project context / problem statement|https://github.com/CMSgov/cmcs-eregulations/wiki]]
-* [[Use cases]]
 * [[Audiences]]
-* [[Functionality]]
-* Pilot:
+* [[Use cases]]
+* Older point-in-time info:
   * [[Pilot stage]]
   * [[Potential capabilities]]
+  * [[Functionality]]
 
 ### Policy content
 * [[Parts in scope]]
-* [[Resources linking system]]
 * [[New regulation part checklist]]
+* [[Resources linking system]]
 
 ### Data
 * [[Export data in JSON, RSS, XML]]

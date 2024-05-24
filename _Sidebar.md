@@ -4,7 +4,7 @@
 * [[Audiences]]
 * [[Functionality]]
 * Policy content:
-  * [[Policy content]]
+  * [[Resources linking system]]
   * [[Parts in scope]]
   * [[New regulation part checklist]]
 * Pilot:

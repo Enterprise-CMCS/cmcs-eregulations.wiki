@@ -2,7 +2,7 @@ _For reference for the team._
 
 ### Federal Register items vs "supplemental content" items
 
-We have two kinds of items in our database:
+We have two kinds of links in our database:
 
 * **Federal Register documents**
   * Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are automatically marked "approved", since the parser does a good job at importing accurate info for new documents.
@@ -37,13 +37,9 @@ It is easy for the devs to adjust the length of time for caching, for example to
 
 ### Category structure
 
-You can assign an item to a **category**, **subcategory**, or **neither**. If you assign it to neither, it won't show up on the site sidebars.
+You can assign an item to a **category** or **subcategory**.
 
-On the site sidebars, categories can display a list of subcategories **or** a list of items. For example, the category "Subregulatory Guidance" only shows subcategories, while the category "Reports to Congress" only shows items.
-
-If a category contains a mix of items and subcategories, the category will **only show the subcategories**. The items won't show up. For example, if you categorize an item as directly belonging to "Subregulatory Guidance" even though that category contains subcategories, that item won't show up on the site. To get them to show up, put them into a relevant subcategory.
-
-Subcategories contain items. (We have the option to have sub-sub-categories, but we haven't made any so far. If we did, subcategories would have the same pattern: they could only contain sub-sub-categories **or** items.)
+On the site sidebars, categories display a list of subcategories that belong to the category, then a list of items that belong to the category. Subcategories contain items.
 
 ### Category hierarchy
 

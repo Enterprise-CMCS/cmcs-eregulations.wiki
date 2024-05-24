@@ -8,9 +8,17 @@
 * Pilot:
   * [[Pilot stage]]
   * [[Potential capabilities]]
-  * [[What's new?]]
 * Repository:
   * [[Repository user flows]]
+
+### Data
+* [[Export data in JSON, RSS, XML]]
+* [[Federal policy structured data options]]
+  * [[Contact info for external services]]
+* [[Regulation structure]]
+* [[Federal Register docket number structure]]
+* [[Statute table data elements]]
+* [[Citation formats]]
 
 ### Feature briefs
 * [[Feature: site homepage]]
@@ -73,12 +81,3 @@
 * [[Certificate Renewal]]
 * [[Validation checklist]]
 * [[Authentication and authorization]]
-
-### Data
-* [[Export data in JSON, RSS, XML]]
-* [[Federal policy structured data options]]
-  * [[Contact info for external services]]
-* [[Regulation structure]]
-* [[Federal Register docket number structure]]
-* [[Statute table data elements]]
-* [[Citation formats]]

@@ -2,18 +2,17 @@
 * [[Project context / problem statement|https://github.com/CMSgov/cmcs-eregulations/wiki]]
 * [[Audiences]]
 * [[Use cases]]
-* Older point-in-time info:
+* [[Functionality]]
+* Archive:
   * [[Pilot stage]]
   * [[Potential capabilities]]
-  * [[Functionality]]
 
-### Policy content
+### Content
 * [[Parts in scope]]
-* [[New regulation part checklist]]
+  * [[New regulation part checklist]]
 * [[Resources linking system]]
 
 ### Data
-* [[Export data in JSON, RSS, XML]]
 * [[Federal policy structured data options]]
   * [[Contact info for external services]]
 * [[Regulation structure]]
@@ -21,6 +20,7 @@
 * [[Statute table data elements]]
   * [[Statute context]]
 * [[Citation formats]]
+* [[Export data in JSON, RSS, XML]]
 
 ### Features
 * [[Feature: site homepage]]
@@ -32,33 +32,37 @@
 * [[Feature: repository search]]
 
 ### Decisions
-* [[Decision: Reg content sources]]
-* [[Decision: Default content view]]
-* [[Decision: System last updated behavior]]
-* [[Decision: Paragraph indenting]]
-* [[Decision: Content authoring workflow]]
-* [[Decision: Browser support (desktop)]]
-* [[Decision: Focus in left nav submenu]]
-* [[Decision: Multiple content views]]
-* [[Decision: Content review workflow]]
-* [[Decision: Wayfinding while reading content]]
-* [[Decision: Display of rules and NPRMs in sidebar]]
-* [[Decision: Empty states for supplemental content]]
-* [[Decision: Next steps for improving search]]
-* [[Decision: How to display reserved locations]]
-* [[Decision: Resources title filtering]]
-* [[Decision: How to handle resources search]]
-* [[Decision: Repository admin tool]]
-* [[Decision: Item design direction]]
-* [[Decision: Replace Resources page with Subjects page]]
-* [[Decision: Regulation subjects]]
+* 2021
+  * [[Decision: Reg content sources]]
+  * [[Decision: Default content view]]
+  * [[Decision: System last updated behavior]]
+  * [[Decision: Paragraph indenting]]
+  * [[Decision: Content authoring workflow]]
+  * [[Decision: Browser support (desktop)]]
+  * [[Decision: Focus in left nav submenu]]
+  * [[Decision: Multiple content views]]
+  * [[Decision: Content review workflow]]
+  * [[Decision: Wayfinding while reading content]]
+  * [[Decision: Display of rules and NPRMs in sidebar]]
+  * [[Decision: Empty states for supplemental content]]
+* 2022
+  * [[Decision: Next steps for improving search]]
+  * [[Decision: How to display reserved locations]]
+* 2023
+  * [[Decision: Resources title filtering]]
+  * [[Decision: How to handle resources search]]
+  * [[Decision: Repository admin tool]]
+  * [[Decision: Item design direction]]
+* 2024
+  * [[Decision: Replace Resources page with Subjects page]]
+  * [[Decision: Regulation subjects]]
 
 ### User research
-* [[Fundamental needs and preferences]]
+* [[Medicaid and CHIP regulations user experience]]
+  * [[Fundamental needs and preferences]]
 * [[Initial pilot research outline]]
   * [[Research plan]]
 * [[Comparative analysis]]
-* [[Medicaid and CHIP regulations user experience]]
 * [[Statute research]]
 
 ### Usability studies
@@ -82,5 +86,5 @@
 * [[000 system structure]]
 * [[000 django lambda]]
 * [[Certificate Renewal]]
-* [[Validation checklist]]
 * [[Authentication and authorization]]
+* [[Validation checklist]]

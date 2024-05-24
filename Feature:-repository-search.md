@@ -1,3 +1,5 @@
+_The purpose of this page is to document how our search works (at a high level)._
+
 We need to show the following materials in our blended search results:
 
 * Regulations
@@ -5,8 +7,6 @@ We need to show the following materials in our blended search results:
   * Federal Register rules
   * Supplemental content: subregulatory guidance, technical assistance, etc.
 * Uploaded policy document files (internal to CMCS)
-
-The purpose of this page is to document how our search works (at a high level).
 
 ## User experience goals
 

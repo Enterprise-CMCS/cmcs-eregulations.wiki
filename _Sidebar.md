@@ -20,6 +20,7 @@
 * [[Regulation structure]]
 * [[Federal Register docket number structure]]
 * [[Statute table data elements]]
+  * [[Statute context]]
 * [[Citation formats]]
 
 ### Feature briefs

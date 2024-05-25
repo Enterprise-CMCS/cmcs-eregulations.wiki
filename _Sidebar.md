@@ -1,9 +1,9 @@
 ### Overview
-* [[Project context / problem statement|https://github.com/CMSgov/cmcs-eregulations/wiki]]
+* [[Project context / problem statement|https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki]]
 * [[Audiences]]
 * [[Use cases]]
 * [[Functionality]]
-* Archive:
+* Archive
   * [[Pilot stage]]
   * [[Potential capabilities]]
 
@@ -78,7 +78,7 @@
 * 2022
   * [[Multi view|Multi view usability findings and recommendations: Regulation to resource flow]]
   * [[Resources|Async resources feedback]]
-* 2023-2024: [[Dovetail (requires login)|https://macbis.dovetail.com/folders/161ruAJBDsfX9bEaOOfNY2/projects]]
+* 2023-2024: [[🔒 Dovetail (requires login)|https://macbis.dovetail.com/folders/161ruAJBDsfX9bEaOOfNY2/projects]]
 
 ### Design
 * [[Design standards and conventions]]
@@ -86,8 +86,16 @@
 * [[Team terminology]]
 
 ### Development
-* [[000 system structure]]
-* [[000 django lambda]]
-* [[Certificate Renewal]]
+* [[🔒 Overview (requires login)|https://confluenceent.cms.gov/pages/viewpage.action?pageId=98768172]]
 * [[Authentication and authorization]]
 * [[Validation checklist]]
+* Search
+  * [[Regulations Search|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md]]
+  * [[Text Extractor|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md]]
+* Security tools
+  * [[Gitleaks|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/SECRETSCANNING.md]]
+  * [[Snyk|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/SnykReadMe.md]]
+* Archive
+  * [[System structure|000 system structure]]
+  * [[Django Lambda|000 django lambda]]
+  * [[Certificate Renewal]]

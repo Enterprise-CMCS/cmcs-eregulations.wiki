@@ -27,7 +27,7 @@ Reasons you may need to do more imports:
   1. Click the **“Import Conversions”** button.
 1. If it tells you that some items were imported but have no name or title, **open those links in new tabs so that you can fill out the missing info** based on a copy of the title.
 1. Briefly check the rest of the list against a copy of the title and make sure it’s not missing any sections. (One way to check is to copy that XML link, open it in your browser, and review the information.) If it’s missing something that you expected, tell the team.
-1. Now you can click **“Return”**! You’re done.
+1. Now you can click **“Return”**. You’re done!
 
 ## How to add a single section
 

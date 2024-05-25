@@ -39,7 +39,3 @@ This list is for our team to help us communicate in consistent ways among oursel
 
 - **Resources**: Everything in the right sidebar. Content that relates to one or more chunk of regulation.
 - **Subregulatory Guidance:** A specific category in the right sidebar
-
-- **Category** (example: &quot;Statutes/Executive Orders&quot; - everything under this will be collapsed)
-  - **Name** (example: &quot;Social Security Act Section 1903(a)&quot;)
-  - **Reference** (a reference to the resource, reachable by the web)

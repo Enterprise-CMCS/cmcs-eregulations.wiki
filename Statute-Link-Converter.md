@@ -34,5 +34,3 @@ Reasons you may need to do more imports:
 In our **“Statute Link Converters”** panel, the gray button labeled **“Add statute link converter”** allows adding a single section conversion if you need to.
 
 For example, Title 11 has an odd case in its data file (`https://www.govinfo.gov/content/pkg/COMPS-8763/uslm/COMPS-8763.xml`). The text of the law does not include the expected explicit connection between section number 1147 and its USC citation, so it’s appropriate for our automated converter to skip this one. If we wanted to include it anyway, we could manually add it using the “Add statute link converter” panel.
-
-Based on searching eCFR, Title 42 and 45 don’t seem to have any references to Section 1147 of the Social Security Act, so we don’t need to add a converter for 1147.

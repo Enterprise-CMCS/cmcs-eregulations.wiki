@@ -7,19 +7,20 @@
   * [[Pilot stage]]
   * [[Potential capabilities]]
 
-### Content
-* [[Parts in scope]]
-  * [[New regulation part checklist]]
-* [[Resources linking system]]
-
 ### Data
 * [[Federal policy structured data options]]
   * [[Contact info for external services]]
-* [[Regulation structure]]
-* [[Federal Register docket number structure]]
-* [[Statute table data elements]]
+* [[Resources linking system]]
+* Regulations
+  * [[Regulation structure]]
+  * [[Parts in scope]]
+  * [[New regulation part checklist]]
+* Statute
+  * [[Statute Link Converter]]
+  * [[Statute table data elements]]
   * [[Statute context]]
 * [[Citation formats]]
+* [[Federal Register docket number structure]]
 * [[Export data in JSON, RSS, XML]]
 
 ### Features

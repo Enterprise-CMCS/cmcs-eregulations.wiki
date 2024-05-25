@@ -12,7 +12,7 @@ Reasons you may need to do more imports:
 * **We add regulation parts** that contain SSA section citations in other titles, and we want to make those citations into links.
   * For example, let’s say we add a regulation part that has citations to a section in a less commonly-used title, like Section 301 in Title 3. If we haven’t uploaded the Title 3 file, that citation won’t link anywhere. We may want to import a file to create those links.
 * **A new law has become effective**, and it added more sections to a title of the US Code. For example, Title 3 currently ends with Section 306 (42 U.S.C. 506). Let’s say we put Title 3 in our database, but in a few months a new section gets added, Section 307 (42 U.S.C. 507). Regulation text citations to Section 307 won’t link anywhere. We’ll need to upload a new version of the file to make it into a link.
-* Less common: We add regulation parts that contain citations to a different Act, in the style of “Section xyz of the Act”, and we want to link those to the appropriate place. (This case is unlikely in Medicaid & CHIP, but it could happen if we added regulations related to Medicare, Indian Health Service, etc).
+* We add regulation parts that contain citations to a different Act, in the style of “Section xyz of the Act”, and we want to link those to the appropriate place. (This could happen if we added regulations related to Medicare, Indian Health Service, etc.)
 
 ## How to add all the sections in a SSA title
 

@@ -101,30 +101,3 @@ Each item has an item ID and some combination of the following aspects (all are 
 * Category [such as "State Health Official (SHO) Letter"]
 * URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
 * Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
-
-### Data cleanup
-
-Data is easier to process and search if it's tidy.
-
-Manual QA:
-
-* Download as spreadsheet, sort A-Z and Z-A by each of the various columns, see if anything is missing or inconsistent.
-* Are there any "null"s that shouldn't be nulls?
-* Run it through a broken link checker - are there any broken links?
-* Are there any HTTP links? All links should be HTTPS.
-* Check for links to non-.gov websites. Is it a legitimate government website or publication? For example, is it an official CMS sites that are run by contractors, such as [PASRR Technical Assistance Center](https://www.pasrrassist.org/) or [ResDAC](https://resdac.org/)?
-
-We've manually removed:
-
-* Duplicate items (multiple items with the same URL)
-* Hidden Unicode control characters
-* Newlines
-* Double spaces
-
-We may still need to systematically re-process:
-
-* Curly quotes
-* Curly apostrophes `’`
-* Em dashes and en dashes `—` (may also need to make sure they have spaces around them, to ensure searchability)
-* Copyright and registered trademark symbols `®`
-* Section symbols

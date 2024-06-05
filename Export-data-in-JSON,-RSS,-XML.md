@@ -8,15 +8,15 @@ APIs for retrieving non-sensitive information (such as regulation text and metad
 
 APIs for modifying information or retrieving internal information (such as uploaded files) are controlled by Django authorization management, which is hooked to CMS SSO authentication.
 
-## RSS
-
-Go to `/latest/feed/` to get an RSS feed with all of our supplemental content and Federal Register document links. We previously used this feed to tell Search.gov about the public content we wanted them to automatically index.
-
-Our user audience generally doesn't use RSS feeds, so we haven't included the RSS feed link in our headers to enable auto-discovery. We could, it just hasn't been important to add.
-
 ## XML sitemap
 
 Go to `/sitemap.xml` to see a list of regulation pages in the site. We don't use this for anything right now. *Note: As of February 2024, this only includes regulation subparts from one title, and we support multiple titles now.*
+
+## RSS (retired)
+
+We previously had an RSS feed with all of our links to public documents, including Federal Register documents, at `/latest/feed/`.
+
+We built this to tell Search.gov about the public content we wanted them to automatically index, using their [supplemental content feature](https://search.gov/admin-center/content/domains-advanced.html). We stopped using Search.gov, and our user audience doesn't use RSS feeds, so when we refactored some related features, we removed this instead of updating it.
 
 ## Export to CSV (retired)
 

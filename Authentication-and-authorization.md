@@ -13,7 +13,7 @@ Dev info:
 * [Working with CMS Single-Sign-On](https://github.com/Enterprise-CMCS/cmcs-eregulations?tab=readme-ov-file#working-with-cms-single-sign-on) in our readme
 * [Team developer guide (requires login)](https://docs.google.com/document/d/1ddF4Zl7FhaSmfUWYV3mAbkcqMaWIM7LK7qCqvzPYJ80/edit)
 
-Separate from user authentication and authorization, our dev and val environment URLs (including experimental branches) also require [basic HTTP auth](https://en.wikipedia.org/wiki/Basic_access_authentication) as a simple gate to prevent use of non-prod versions of the site outside of the development team. We have environment variables `HTTP_AUTH_PASSWORD` and `HTTP_AUTH_USER` to configure those credentials.
+Separate from user authentication and authorization, our dev and val environment URLs (including experimental branches) require [basic HTTP auth](https://en.wikipedia.org/wiki/Basic_access_authentication) as a simple gate to prevent use of non-prod versions of the site outside of the development team. We have environment variables `HTTP_AUTH_PASSWORD` and `HTTP_AUTH_USER` to configure those credentials.
 
 ## How to log in
 

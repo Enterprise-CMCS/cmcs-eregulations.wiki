@@ -15,7 +15,7 @@ Dev info:
 
 ## How to log in
 
-1. CMS IDM: `/login/`
+1. CMS IDM: `/login/` (this is configured by the `LOGIN_URL` parameter)
 2. Django authentication: `/admin/`
 
 ## Authorization

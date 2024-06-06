@@ -57,3 +57,7 @@ Methods supported:
 * Prod environment
   * Django auth
   * Prod IDM
+
+## Dev/val environment gate
+
+Dev and val environment URLs (including experimental branches) also require basic HTTP authentication. We have environment variables `HTTP_AUTH_PASSWORD` and `HTTP_AUTH_USER` to configure what these credentials should be.

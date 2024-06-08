@@ -1,26 +1,50 @@
 _For reference for the team._
 
-### Federal Register items vs "supplemental content" items
+## Structure of resources
 
-We have two kinds of links in our database:
+Each public resource has an item ID and some combination of the following aspects (all are optional):
 
-* **Federal Register documents**
-  * Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are automatically marked "approved", since the parser does a good job at importing accurate info for new documents.
-    * By default, we only pull in documents that are marked in the FR doc metadata as associated with our parts in scope. So, for example, if a FR doc is only related to 42 CFR 413, we won't pull it in, since that's not a part in our scope. (See "Configuration of subpart and section info" below for more details.)
-  * We also use the FR API information to automatically associate new documents with any existing "group" of related documents (such as associating a Final Rule with its NPRM).
-    * Our system uses each document's docket number to automatically group related items together, although the RIN could serve this function as well.
-    * Our admin panel allows us to customize the grouping, because sometimes the FR has clerical errors that prevent automatic grouping. Older documents are also less consistent about docket numbers - some have no docket number - so we need to manually group those documents.
-  * The FR API includes most CMS FR documents from present to 1994. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing locations. We also corrected a lot of the "groups" by hand.
-  * We manually entered all the documents in our database dated before 1994, including locations.
-* **Supplemental content documents**
-  * This includes all documents except FR documents: links to related statutes, subregulatory guidance, technical assistance documents, etc.
-  * We enter all of this information by hand. SMEs add the locations by hand, based on their professional judgment, using our [criteria whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) as a guide (also linked on the live site for reader review).
+* Date [can be year, year + month, or year + month + day, such as "2021-10-18"]
+* Name [identifier, such as "SHO # 21-005"]
+* Description [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
+* Category [such as "State Health Official (SHO) Letter"]
+* URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
+* Regulation citations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
+* Statute citations
+
+## Types of resources
+
+### Public links (formerly known as supplemental content)
+
+This includes all public documents except FR documents, such as links to related statutes, subregulatory guidance, technical assistance documents, etc.
+
+SMEs enter all of this information by hand. For determining how to associate related regulation citations, they use our [criteria whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) as a guide (also linked on the live site for reader review).
+
+### Federal Register links
+
+Our system automatically pulls in new documents via the FederalRegister.gov API, including automatically populating the "locations" list (associated sections and subparts). New documents are automatically marked "approved", since the parser does a good job at importing accurate info for new documents.
+
+By default, we only pull in documents that are marked in the FR doc metadata as associated with our parts in scope. So, for example, if a FR doc is only related to 42 CFR 413, we won't pull it in, since that's not a part in our scope. (See "Configuration of subpart and section info" below for more details.)
+
+#### Grouping
+
+We also use the FR API information to automatically associate new documents with any existing "group" of related documents (such as associating a Final Rule with its NPRM).
+
+Our system uses each document's docket number to automatically group related items together, although the RIN could serve this function as well.
+
+Our admin panel allows us to customize the grouping, because sometimes the FR has clerical errors that prevent automatic grouping. Older documents are also less consistent about docket numbers - some have no docket number - so we need to manually group those documents.
+
+#### Older documents
+
+The FR API includes most CMS FR documents from present to 1994. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing locations. We also corrected a lot of the "groups" by hand.
+
+We manually entered all the documents in our database dated before 1994, including locations.
+
+## Categories
 
 ### Category structure
 
-You can assign an item to a **category** or **subcategory**.
-
-On the site sidebars, categories display a list of subcategories that belong to the category, then a list of items that belong to the category. Subcategories contain items.
+You can assign an item to a **category** or **subcategory**. On the site sidebars, categories display a list of subcategories that belong to the category, then a list of items that belong to the category. Subcategories contain items.
 
 ### Category hierarchy
 
@@ -56,6 +80,8 @@ Our admin panel enables team members to:
 * Add text descriptions for categories, to be displayed under the category name (subcategories don't display descriptions)
 * Determine the placement of a category or subcategory in the list, by giving it a numerical value for its order (for example, a category with a weight of "1" would show up first in the list, and a category with a weight of "1000" would show up last)
 
+## Related regulation citations
+
 ### Creation of subpart and section info
 
 Approximately once a day, our parser fetches data from eCFR. At that time, our system reads the structure of sections and subparts from eCFR, and it makes that information available to the rest of the system in a convenient format (posts it to a supplemental content endpoint).
@@ -71,14 +97,3 @@ Under "Parser Configuration", we can add parts from any title and declare whethe
 * Upload the regulation text (so that the part displays in our Table of Contents, people can read it within eRegulations, etc.)
 * Upload "locations" (add the subpart and section info to our admin panel, allowing us to associate documents with those locations)
 * Upload FR docs (fetch Federal Register rules related to that part and put them into our resources database)
-
-### Supplemental content item structure
-
-Each item has an item ID and some combination of the following aspects (all are optional):
-
-* Date [can be year, year + month, or year + month + day, such as "2021-10-18"]
-* Name [identifier, such as "SHO # 21-005"]
-* Description [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
-* Category [such as "State Health Official (SHO) Letter"]
-* URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
-* Locations [section or subpart info, such as "42 435.4", "42 435.907", etc.]

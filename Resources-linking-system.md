@@ -16,25 +16,6 @@ We have two kinds of links in our database:
   * This includes all documents except FR documents: links to related statutes, subregulatory guidance, technical assistance documents, etc.
   * We enter all of this information by hand. SMEs add the locations by hand, based on their professional judgment, using our [criteria whitepaper](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit) as a guide (also linked on the live site for reader review).
 
-### Caching
-
-When you view a regulation page on eRegulations, the website "caches" the supplemental content for that page - in other words, it saves a copy of the list in a tiny file on your computer (as part of a hidden browser storage folder). That tiny cache file expires (gets automatically deleted) when it's 8 hours old, so people should see fresh data at least once a day.
-
-How to bypass the cache:
-* You can open an incognito window to see new material: Ctrl-Shift-N (Windows) or Command-Shift-N (mac OS) in Chrome or Edge.
-* You can go to our cache-clearing tool (add /cache/ to the end of our URL, like this: `https://example.com/cache/`), scroll to the end, and choose "delete all cache items".
-
-Pros: 
-
-* If you view a page and then refresh it or load it again in a little while, the supplemental content loads instantly. This is intended to be a good experience for users doing research, especially anyone on a slower internet connection.
-
-Cons:
-
-* When a SME views a regulation page, then tags a piece of supplemental content intended to show up in the supplemental content list for that page, and then views the page again a minute later, it'll show the old version from the cache.
-* A user doing research may not see brand-new links until their next work day.
-
-It is easy for the devs to adjust the length of time for caching, for example to change it from 8 hours to 1 hour or 1 day.
-
 ### Category structure
 
 You can assign an item to a **category** or **subcategory**.

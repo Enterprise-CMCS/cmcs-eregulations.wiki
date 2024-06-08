@@ -16,6 +16,7 @@
   * [[New regulation part checklist]]
 * Resources
   * [[Resources linking system]]
+  * [[Frontend caching]]
   * [[Resources data cleaning]]
   * [[Federal Register docket number structure]]
 * Statute

@@ -99,6 +99,8 @@
 * Security tools
   * [[Gitleaks|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/SECRETSCANNING.md]]
   * [[Snyk|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/SnykReadMe.md]]
+* Tests and linting
+  * [[ESLint (JavaScript)|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/ui/regulations/README.md]]
 * Archive
   * [[System structure|000 system structure]]
   * [[Django Lambda|000 django lambda]]

@@ -1,3 +1,5 @@
+_Note: For a long time, this was set to 8 hours. As of June 2024, we turned off caching to minimize confusion for SMEs editing content._
+
 When you view a regulation page on eRegulations, the website "caches" certain bits of data for that page - in other words, it saves a copy of the data in a tiny file on your computer (as part of a hidden browser storage folder). That tiny cache file expires (gets automatically deleted) at a configurable time, so people should see fresh data periodically.
 
 Pros: 
@@ -11,7 +13,7 @@ Cons:
 
 ### Configuration
 
-The devs can adjust the length of time for caching or turn it off. For a long time, this was set to 8 hours. As of June 2024, we turned off caching to minimize confusion for SMEs editing content.
+The devs can adjust the length of time for caching or turn it off.
 
 ### How to bypass the cache
 

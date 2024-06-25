@@ -148,8 +148,9 @@ Weights for documents:
 
 We may want to:
 
-* Bump subjects up to weight C
 * Add FR docket numbers to weight A
+* Bump subjects up to weight C
+* Add related regulation and statute citations to weight C
 
 Weights for regulation text sections:
 

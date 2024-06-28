@@ -105,19 +105,19 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Upgrade from Vue 2 to Vue 3 - [EREGCSC-1765](https://jiraent.cms.gov/browse/EREGCSC-1765)
 1. ✅ [Spike] Path to efficient combined search [EREGCSC-2584](https://jiraent.cms.gov/browse/EREGCSC-2584)
 1. ✅ [Spike] Decide on new "v4" API endpoints [EREGCSC-2638](https://jiraent.cms.gov/browse/EREGCSC-2638)
-1. ▶️ Refactor the resources app [EREGCSC-2639](https://jiraent.cms.gov/browse/EREGCSC-2639)
-1. 🔜 Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
-1. Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
+1. ✅ Refactor the resources app [EREGCSC-2639](https://jiraent.cms.gov/browse/EREGCSC-2639)
+1. ✅ Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
+1. ▶️ Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
 
 **To build a good subject page experience, which will also become (in modified format) the combined search page, we need these steps:**
 1. ✅ [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. ✅ Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
-1. ▶️ Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
-1. 🔜 Remove type filters from subject page sidebars and add them to centers of subject pages - [EREGCSC-2679](https://jiraent.cms.gov/browse/EREGCSC-2679)
-1. Add "sort by" newest/oldest - [TBD]
-1. Remove search box from subject page sidebars and add it to centers of subject pages - [TBD]
-1. Update the sidebar style [TBD]
+1. ✅ Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
+1. ✅ Remove type filters from subject page sidebars and add them to centers of subject pages - [EREGCSC-2679](https://jiraent.cms.gov/browse/EREGCSC-2679)
+1. Add "sort by" newest/oldest - [EREGCSC-2681](https://jiraent.cms.gov/browse/EREGCSC-2681)
+1. Remove search box from subject page sidebars and add it to centers of subject pages - [EREGCSC-2685](https://jiraent.cms.gov/browse/EREGCSC-2685)
+1. Update the sidebar style [EREGCSC-2682](https://jiraent.cms.gov/browse/EREGCSC-2682)
 1. Update the homepage [TBD]
 
 **To build a good "combined search" experience, we need these steps:**

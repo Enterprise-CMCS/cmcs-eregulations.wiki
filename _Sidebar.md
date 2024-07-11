@@ -24,7 +24,7 @@
   * [[Statute table data elements]]
   * [[Statute context]]
 * [[Citation formats]]
-* [[Export data in JSON, RSS, XML]]
+* [[Export data]]
 
 ### Features
 * [[Site homepage|Feature: site homepage]]

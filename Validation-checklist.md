@@ -1,5 +1,9 @@
 Suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more.
 
+Experimental branch expected behavior:
+* Should have a full copy of production data (may be somewhat outdated - should have been refreshed within the past few months).
+* Links to downloading internal files may not work.
+
 ### Regulation text
 
 See also: [special cases in reg parts in scope](https://docs.google.com/document/d/1bofOOrjC46Lai3thcfjakfEF1Hpip1wpiysmBe1rZFk/edit).

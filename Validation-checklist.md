@@ -19,6 +19,9 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 ### Resource items
 
 * Federal Register items in sidebars, including groups
+  * Adding a new regulation citation to an FR link
+  * Adding a different FR link to the same group as an existing FR link, and ensuring that they both appear on the first one's regulation citation
+  * Switching groups that are assigned to FR links and verifying the citation sidebar displays
 * Other supplemental content items in sidebars
 * Sidebar empty states
 * Resources associated with:

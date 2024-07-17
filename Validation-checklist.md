@@ -72,6 +72,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Admin panel: Delete item
 * Admin panel: Edit item to add very long description and title, including Unicode characters
 * Admin panel: Add lots of citations to an item, including citations that are out of scope for eRegs and shouldn't visibly display (like 42 CFR 3.404)
+* Front end: View a list of all internal documents (go to a single subject and select internal documents, then clear that subject)
 
 ### Subjects
 

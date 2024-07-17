@@ -1,8 +1,6 @@
 Suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more.
 
-Experimental branch expected behavior:
-* Should have a full copy of production data (may be somewhat outdated - should have been refreshed within the past few months).
-* Links to downloading internal files may not work.
+Experimental branch expected data: when an experimental branch is created, it should have a relatively recent full copy of production data. This will be current as of the latest the data copy was manually refreshed to the dev environment, as of the date the experimental branch was created.
 
 ### Regulation text
 

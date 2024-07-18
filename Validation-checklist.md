@@ -57,7 +57,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Admin panel
 
-* Add or edit supplemental content item
+* Add or edit public link
 * Add or edit Federal Register document
 
 ### Internal documents
@@ -80,5 +80,5 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 ### Infrastructure
 
-* RSS feed page (/latest/feed/)
+* Site map (/sitemap.xml)
 * API documentation page (/api/swagger/)

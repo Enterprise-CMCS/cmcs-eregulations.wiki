@@ -44,7 +44,7 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 * Link to a specific section
 * Link to a specific paragraph within a section
 * Print mode
-* History mode
+* History mode (view old version, such as /42/483/Subpart-B/2023-12-28/)
 * Search
   * Highlights in regulation text search results
   * Special characters in search queries: ` ! " # $ % & ' ( ) * + , - . / : ; < = > ? @ [ \ ] ^ _ { | } ~ `

@@ -7,7 +7,7 @@ eRegulations has test users with different roles are used by the application, fo
     - Active: checked
     - Staff status: checked
     - Superuser status: checked
-    - How it is used by the application: to verify that it can see administrative elements
+    - How it is used by the application: to verify that it can see administrative elements, and to verify internal link and file behavior
 
 - `reader_user`
     - Group: `EREGS_READER`
@@ -20,6 +20,6 @@ eRegulations has test users with different roles are used by the application, fo
 
 To test functionality within eRegulations – for example, to ensure that an editor cannot see elements that only a manager should see – create (or activate, if one already exists) a user in that group and generate a new password for it. Use a [password generator](https://www.whatsmyip.org/random-password-generator/) to make a secure password.
 
-Use the change password screen within the Django admin to set a new password for the temporary user. You can then log in with those credentials in a new session.
+Use the change password screen within the Django admin to set a new password for the temporary user if it is an existing user. Log in with those credentials in a new session.
 
 Deactivate the user in the Django admin when testing is completed.

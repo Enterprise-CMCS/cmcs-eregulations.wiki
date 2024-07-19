@@ -26,7 +26,7 @@ We have four roles: reader, editor, manager, admin.
 
 Django includes a "groups" feature for managing permissions. We have one group for each role.
 
-CMS IDM is connected to a "job code" system that manages authorization: individual users request a specific job code appropriate to their role for each CMS application they use. We have four job codes per IDM environment, one for each role. Each job code is connected to a Django group. We have [details about job codes on the CMS side (requires login)](https://confluenceent.cms.gov/display/CED/Job+codes) and about [roles on the Django side](https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Roles-and-permissions).
+CMS IDM is connected to a "job code" system that manages authorization: individual users request a specific job code appropriate to their role for each CMS application they use. We have four job codes per IDM environment, one for each role. Each job code is connected to a Django group. We have [details about job codes on the CMS side (requires login)](https://confluenceent.cms.gov/display/CED/Job+codes) and about [roles and permissions on the Django side](https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Roles-and-permissions).
 
 The expected process for an IDM user is:
 1. Have an IDM account

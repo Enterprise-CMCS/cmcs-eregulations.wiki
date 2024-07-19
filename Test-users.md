@@ -1,6 +1,6 @@
 ## Used by the application
 
-eRegulations has test users with different roles are used by the application, for example in a unit test. These users, and their properties, should not be modified.
+eRegulations has test users with different roles are used by the application, for example in a unit test. These users, and their properties, including whether they are active, should not be modified.
 
 - root user (ask dev team for username to ensure it is not modified)
     - Group: `EREGS_ADMIN`

@@ -82,3 +82,4 @@ See also: [special cases in reg parts in scope](https://docs.google.com/document
 
 * Site map (/sitemap.xml)
 * API documentation page (/api/swagger/)
+* Cache manager (/cache/)

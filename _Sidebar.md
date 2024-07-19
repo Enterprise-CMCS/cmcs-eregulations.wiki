@@ -92,6 +92,7 @@
 ### Development
 * [[🔒 Overview (requires login)|https://confluenceent.cms.gov/pages/viewpage.action?pageId=98768172]]
 * [[Authentication and authorization]]
+  * [[Roles and permissions|https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Roles-and-permissions]]
 * [[Validation checklist]]
 * Search
   * [[Regulations Search|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md]]

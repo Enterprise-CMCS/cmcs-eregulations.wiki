@@ -1,3 +1,5 @@
+This page includes an updated version of the diagram here: https://eregs.github.io/introduction/
+
 - **Title:** e.g. 42
   - **Chapter** or **Subtitle**: e.g. IV
     - **Subchapter:** e.g. A, C, D: a set of parts.

@@ -1,6 +1,6 @@
 The following diagram is based on the one at https://eregs.github.io/introduction/ and customized to show structures common in Medicaid regulations.
 
-This is intended to be a helpful reference for developers working with the relationships between chunks of regulations. See also: https://www.ecfr.gov/developers/documentation/api/v1
+This is intended to be a helpful reference for developers working with the relationships between chunks of regulations. See also: https://www.ecfr.gov/developers/documentation/api/v1 + https://github.com/usgpo/bulk-data/blob/main/CFR-XML_User-Guide.md#2-schema-description
 
 - **Title:** e.g. 42
   - **Chapter** or **Subtitle**: e.g. IV

@@ -4,7 +4,7 @@ We needed to figure out how to automatically (or semi-automatically) group toget
 
 <img width="305" alt="Screenshot 2024-07-21 at 11 58 11 AM" src="https://github.com/user-attachments/assets/d166bfd0-f524-4f9f-ace1-b1292915b94c">
 
-RIN numbers ([example](https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18)) seem to be the official way to do this, but docket numbers get pretty close, and it can be hard to find RIN numbers for old rules.
+RIN numbers ([example](https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=201210&RIN=0938-AR18)) seem to be the official way to do this, but docket numbers get pretty close, and it can be hard to find RIN numbers for old rules. So here's what we learned about docket numbers.
 
 ## Examples
 

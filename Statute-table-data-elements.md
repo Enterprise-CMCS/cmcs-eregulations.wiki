@@ -1,5 +1,11 @@
 _Background info for team members: see the [statute table element description ticket](https://jiraent.cms.gov/browse/EREGCSC-1887)._
 
+## Example statute table
+
+This is our goal. This table addresses several user needs - see [[statute research findings|Statute research#findings]].
+
+<img width="787" alt="Screenshot 2024-07-21 at 11 48 28 AM" src="https://github.com/user-attachments/assets/18a3cc26-304a-4cfe-9223-9fc395e70506">
+
 ## Example links for reference
 
 See also: [up-to-date Social Security Act](https://www.govinfo.gov/app/details/COMPS-8765/).

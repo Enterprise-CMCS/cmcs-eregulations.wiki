@@ -1,4 +1,4 @@
-This page includes an updated version of the diagram here: https://eregs.github.io/introduction/
+The following diagram is based on the one at https://eregs.github.io/introduction/ and customized to show structures common in Medicaid regulations.
 
 - **Title:** e.g. 42
   - **Chapter** or **Subtitle**: e.g. IV

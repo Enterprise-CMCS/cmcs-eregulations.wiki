@@ -7,14 +7,14 @@ eRegulations has test users with different roles are used by the application, fo
     - Active: checked
     - Staff status: checked
     - Superuser status: checked
-    - How it is used by the application: to verify that it can see administrative elements, and to verify internal link and file behavior
+    - How it is used by the application: to verify that it can detect administrative elements on the page, and to verify internal link and file behavior
 
 - `reader_user`
     - Group: `EREGS_READER`
     - Active: checked
     - Staff status: checked
     - Superuser status: unchecked
-    - How it is used by the application: to verify that it cannot see administrative elements
+    - How it is used by the application: to verify that it cannot detect administrative elements on the page
 
 ## Used for testing within the interface
 

@@ -18,8 +18,8 @@ eRegulations has test users with different roles are used by the application, fo
 
 ## Used for testing within the interface
 
-To test functionality within eRegulations – for example, to ensure that an editor cannot see elements that only a manager should see – create (or activate, if one already exists) a user in that group and generate a new password for it. Use a [password generator](https://www.whatsmyip.org/random-password-generator/) to make a secure password.
+To test functionality within eRegulations – for example, to ensure that an editor cannot access elements that only a manager should access – create (or activate, if one already exists) a user in that group and generate a new password for it. Use a [password generator](https://www.whatsmyip.org/random-password-generator/) to make a secure password.
 
-Use the change password screen within the Django admin to set a new password for the temporary user if it is an existing user. Log in with those credentials in a new session.
+Use the change password screen within the Django admin to set a new password for the temporary user if it is an existing user. Log in with those credentials in a new session. Use that session to test the functionality in question for that user group.
 
 Deactivate the user in the Django admin when testing is completed.

@@ -2,15 +2,31 @@ _For reference for the team._
 
 ## Structure of resources
 
-Each public resource has an item ID and some combination of the following aspects (all are optional):
+Each resource has an item ID (assigned by the system) and some combination of the following aspects:
 
 * Date [can be year, year + month, or year + month + day, such as "2021-10-18"]
-* Name [identifier, such as "SHO # 21-005"]
-* Description [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
+* Document ID [identifier, such as "SHO # 21-005"]
+* Title [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
 * Category [such as "State Health Official (SHO) Letter"]
-* URL [such as "https://www.medicaid.gov/federal-policy-guidance/downloads/sho21005.pdf"]
+* URL (or filename for internal files)
+* Subjects
 * Regulation citations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
 * Statute citations
+* Editor notes (only shown in the admin panel)
+* Approval status
+
+Internal links and files also have:
+
+* Summary
+
+Federal Register links also have:
+
+* Document number
+* Docket numbers
+* Groups
+* Action type
+* Correction status
+* Withdrawal status
 
 ## Types of resources
 
@@ -39,6 +55,14 @@ Our admin panel allows us to customize the grouping, because sometimes the FR ha
 The FR API includes most CMS FR documents from present to 1994. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing locations. We also corrected a lot of the "groups" by hand.
 
 We manually entered all the documents in our database dated before 1994, including locations.
+
+### Internal links
+
+This is meant for links to Box, SharePoint, etc. These are entered by hand.
+
+### Internal files
+
+These are entered by hand.
 
 ## Categories
 

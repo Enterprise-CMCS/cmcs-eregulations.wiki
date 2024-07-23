@@ -1,4 +1,4 @@
-_For reference for the team._
+_For reference for the team. See also: [structure and content of resources](https://docs.google.com/document/d/1RmTsaoFZVSt237BsDrOvBggewsQcFO5yYewfAO7SMWg/edit#heading=h.fwtfc8hfzcwq), which should get consolidated into this page._
 
 ## Structure of resources
 

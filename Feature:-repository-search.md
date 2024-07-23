@@ -5,8 +5,10 @@ We need to show the following materials in our blended search results:
 * Regulations
 * Public policy documents that we link to:
   * Federal Register rules
-  * Supplemental content: subregulatory guidance, technical assistance, etc.
-* Uploaded policy document files (internal to CMCS)
+  * Public links: subregulatory guidance, technical assistance, etc.
+* Internal policy documents (internal to CMCS):
+  * Internal files: uploaded files that are hosted within eRegulations
+  * Internal links: Box, Sharepoint, or other URLs hosted within other CMCS tools
 
 ## User experience goals
 
@@ -71,10 +73,14 @@ We don't index pre-1994 FR docs because we link to PDFs that we can't scrape:
    * Example: https://tile.loc.gov/storage-services/service/ll/fedreg/fr043/fr043151/fr043151.pdf#page=246
    * Similar to GovInfo archival issues
 
+### Notes about internal links
+
+Searching the full text of internal links depends on whether we can programmatically access and index those documents through APIs or other tools, and on whether we've been able to build an integration. Our current infrastructure does not include any such integrations.
+
 ### Metadata fields
 [For team members, see "Structure and content of resources" (requires login)](https://docs.google.com/document/d/1RmTsaoFZVSt237BsDrOvBggewsQcFO5yYewfAO7SMWg/edit).
 
-Our metadata fields for FR docs, supplemental content, and uploaded files are shown here as they look on a subject page:
+Our metadata fields for FR docs, public links, internal links, and internal files are shown here as they look on a subject page:
 
 <img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">
 
@@ -82,8 +88,8 @@ Our metadata fields for FR docs, supplemental content, and uploaded files are sh
 
 ### Factors for what you can see
 
-* Supplemental content and FR docs can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
-* If you're not logged in, you cannot see internal documents (uploaded files) in search results or elsewhere on the site.
+* FR docs, public links, internal links, and internal files can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
+* If you're not logged in, you cannot see internal documents (internal files or internal links) in search results or elsewhere on the site.
 
 ### Display of metadata
 
@@ -93,19 +99,20 @@ In search results, we always show the following document metadata if available:
 * Subjects
 * Related citations
 
-If the desired keyword(s) exist only in the document metadata (FR doc **name** or **description**, supplemental content **name** or **description**, uploaded file **name** or **summary**, etc.), show that document metadata. This means:
+If the desired keyword(s) exist only in the document metadata (FR doc **Document ID** or **Title**, public link **Document ID** or **Title**, internal file **Title** or **Summary**, etc.), show that document metadata. This means:
 
-* FR doc: **name** (grey metadata) and **description** (blue link)
-* Supplemental content: **name** (grey metadata) and **description** (blue link)
-* Uploaded files: **name** (blue link) and **summary** (black text)
+* FR doc: **Document ID** (grey metadata) and **Title** (blue link)
+* Public Links: **Document ID** (grey metadata) and **Title** (blue link)
+* Internal Links: **Document ID** (grey metadata) and **Title** (blue link)
+* Internal files: **Title** (blue link) and **Summary** (black text)
 
-If the desired keyword(s) also exist in the extracted document text, show the **name** and **description** (grey metadata and blue link) AND:
+If the desired keyword(s) also exist in the extracted document text, show the **Document ID** and **Title** (grey metadata and blue link) AND:
 
-* For all types of documents: if we have a relevant excerpt (headline) from the full-text content, display it in black text. (For uploaded files, this headline replaces the summary.)
+* For all types of documents: if we have a relevant excerpt (headline) from the full-text content, display it in black text. (For internal files, this headline replaces the summary.)
   * The amount of text is configured via the variables `SEARCH_HEADLINE_MAX_WORDS`, `SEARCH_HEADLINE_MIN_WORDS`, and `SEARCH_HEADLINE_MAX_FRAGMENTS`. These correspond to MaxWords, MinWords, and MaxFragments as described in [12.3.4. Highlighting Results](https://www.postgresql.org/docs/current/textsearch-controls.html#TEXTSEARCH-HEADLINE).
   * Note that we show headlines from only the first 50k characters in a document, because otherwise search is really slow. If you imagine a plain document in 12 point font, 50k characters is about 10 pages. (This is configured via the `SEARCH_HEADLINE_TEXT_MAX` variable.)
 
-We highlight matching keywords in bold in the document **description** and **summary** or **excerpt**. We could highlight them in the **name** as well.
+We highlight matching keywords in bold in the document **Title** and **Summary** or **excerpt**. We could highlight them in the **Document ID** as well.
 
 ## Search result ranking
 
@@ -135,13 +142,13 @@ To make search faster, we create and automatically maintain a "vector_column" wi
 
 Weights for documents:
 
-* (FR doc) name: A
-* (Supplemental content) name: A
-* (Uploaded file) name: A
-* (FR doc) description: A
-* (Supplemental content) description: A
-* (Uploaded file) summary: B
-* (Uploaded file) filename: C
+* (FR doc) Document ID: A
+* (Public link) Document ID: A
+* (Internal file) Document ID: A
+* (FR doc) Title: A
+* (Public link) Title: A
+* (Internal file) summary: B
+* (Internal file) filename: C
 * Date: C
 * Subjects (full names, short names, and abbreviations): D
 * Content: D

@@ -1,8 +1,8 @@
-## Used by the application
+## Used by the application in automated processes
 
-eRegulations has test users with different roles are used by the application, for example in a unit test. These users, and their properties, including whether they are active, should not be modified.
+eRegulations has test users with different roles are used by the application, for example in a unit test. These users, and their properties, including whether they are active, **should not be modified**.
 
-- root user (ask dev team for username to ensure it is not modified)
+- root user (username is randomly generated; you can ask dev team which one this is)
     - Group: `EREGS_ADMIN`
     - Active: checked
     - Staff status: checked
@@ -16,7 +16,7 @@ eRegulations has test users with different roles are used by the application, fo
     - Superuser status: unchecked
     - How it is used by the application: to verify that it cannot detect administrative elements on the page
 
-## Used for testing within the interface
+## Used for manual testing by team members
 
 To test functionality within eRegulations – for example, to ensure that an editor cannot access elements that only a manager should access – create (or activate, if one already exists) a user in that group and generate a new password for it. Use a [password generator](https://www.whatsmyip.org/random-password-generator/) to make a secure password.
 

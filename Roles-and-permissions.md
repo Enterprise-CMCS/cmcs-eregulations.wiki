@@ -79,6 +79,7 @@ This user group is manually assigned all of the previous permissions from EREGS_
 ### Base class: Resources for regulations
 
 #### Model: Resource Group
+It's possible that these capabilities will at some point be useful for EREGS_EDITOR users, but for now they are specific to EREGS_MANAGER and EREGS_ADMIN users.
 - Can add Resource Group
 - Can change Resource Group
 - Can delete Resource Group

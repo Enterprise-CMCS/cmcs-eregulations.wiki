@@ -51,13 +51,13 @@ In our Postgres database we have:
 
 Our system only attempts to extract text from documents that are 20 MB or less, to put a bound on using too much resources. We may not really need this limitation, since we have a natural limit in place: our text extraction function is a Lambda, so it times out at 15 minutes.
 
-### Notes about Federal Register documents
+### Notes about Federal Register links
 
 Our FR parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL.
 
-The raw text content of an indexed FR doc can be 2-3 MB or more.
+The raw text content of an indexed FR link can be 2-3 MB or more.
 
-We don't index pre-1994 FR docs because we link to PDFs that we can't scrape:
+We don't index pre-1994 FR links because we link to PDFs that we can't scrape:
 
  * FederalRegister.gov "issue slice" links (we hand-generate these links by going to a URL like https://www.federalregister.gov/citation/55-FR-33907 and selecting "Document View")
    * Example: https://archives.federalregister.gov/issue_slice/1990/8/20/33905-33909.pdf#page=3
@@ -78,17 +78,14 @@ We don't index pre-1994 FR docs because we link to PDFs that we can't scrape:
 Searching the full text of internal links depends on whether we can programmatically access and index those documents through APIs or other tools, and on whether we've been able to build an integration. Our current infrastructure does not include any such integrations.
 
 ### Metadata fields
-[For team members, see "Structure and content of resources" (requires login)](https://docs.google.com/document/d/1RmTsaoFZVSt237BsDrOvBggewsQcFO5yYewfAO7SMWg/edit).
 
-Our metadata fields for FR docs, public links, internal links, and internal files are shown here as they look on a subject page:
-
-<img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">
+See [[Resources linking system]] for details about our metadata fields for public links, FR links, internal links, and internal files.
 
 ## Display of resources search results
 
 ### Factors for what you can see
 
-* FR docs, public links, internal links, and internal files can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
+* FR links, public links, internal links, and internal files can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.
 * If you're not logged in, you cannot see internal documents (internal files or internal links) in search results or elsewhere on the site.
 
 ### Display of metadata
@@ -99,7 +96,7 @@ In search results, we always show the following document metadata if available:
 * Subjects
 * Related citations
 
-If the desired keyword(s) exist only in the document metadata (FR doc **Document ID** or **Title**, public link **Document ID** or **Title**, internal file **Title** or **Summary**, etc.), show that document metadata. This means:
+If the desired keyword(s) exist only in the document metadata (FR link **Document ID** or **Title**, public link **Document ID** or **Title**, internal file **Title** or **Summary**, etc.), show that document metadata. This means:
 
 * FR doc: **Document ID** (grey metadata) and **Title** (blue link)
 * Public Links: **Document ID** (grey metadata) and **Title** (blue link)

@@ -35,7 +35,7 @@ As shown on a subject page:
 
 <img width="403" alt="subject page" src="https://github.com/user-attachments/assets/704ad176-c555-4ab8-89b4-d866d8a981ed">
 
-In search results (see [[Feature: repository search]] for details):
+In search results (see [[Feature: repository search|Feature:-repository-search#display-of-resources-search-results]] for details):
 
 <img width="376" alt="search results" src="https://github.com/user-attachments/assets/c4b7c560-00a6-42da-b99c-ad65d10c4115">
 

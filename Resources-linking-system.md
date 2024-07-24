@@ -28,6 +28,12 @@ Federal Register links also have:
 * Correction status
 * Withdrawal status
 
+## Display of resources
+
+As shown on a subject page:
+
+<img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">
+
 ## Types of resources
 
 ### Public links (formerly known as supplemental content)

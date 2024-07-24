@@ -1,6 +1,8 @@
-Suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more.
+_Purpose: These are suggested things to consider when you're working on an aspect of eRegulations or reviewing a story - feel free to add more! You can also use the list at [[Functionality]] as a holistic set of things to check after major changes._
 
-Experimental branch expected data: when an experimental branch is created, it should have a relatively recent full copy of production data. This will be current as of the latest the data copy was manually refreshed to the dev environment, as of the date the experimental branch was created.
+### Data
+
+**Experimental branch expected data:** When an experimental branch is created, it should have a relatively recent full copy of production data (users, links, files, etc.). This should be current as of the latest the data was manually refreshed to the dev environment, as of the date the experimental branch was created.
 
 ### Regulation text
 

@@ -18,6 +18,7 @@ Each resource has an item ID (assigned by the system) and some combination of th
 Internal links and files also have:
 
 * Summary
+* _Coming soon: Visibility status_
 
 Federal Register links also have:
 

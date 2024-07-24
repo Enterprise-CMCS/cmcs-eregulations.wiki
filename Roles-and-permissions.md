@@ -10,7 +10,7 @@ It's probably worth assigning this checkbox on the group level, if that is possi
 
 ## EREGS_READER
 
-This user group currently has no assigned permissions. *Is this correct?*
+This user group currently has no assigned permissions. Any permissions that are assigned through these methods apply only to the Django admin system, not to the front end of the website, which is the only part of the website that EREGS_READER users access.
 
 ## EREGS_EDITOR
 
@@ -75,6 +75,14 @@ This user group has manually assigned permissions to create, read, update, and d
 ## EREGS_MANAGER
 
 This user group is manually assigned all of the previous permissions from EREGS_EDITOR. Additionally, managers receive the following additional capabilities.
+
+### Base class: Resources for regulations
+
+#### Model: Resource Group
+- Can add Resource Group
+- Can change Resource Group
+- Can delete Resource Group
+- Can view Resource Group
 
 ### Base class: postgres based search for regulations
 

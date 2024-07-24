@@ -32,7 +32,11 @@ Federal Register links also have:
 
 As shown on a subject page:
 
-<img width="403" alt="Screenshot 2023-12-18 at 5 05 43 PM" src="https://github.com/Enterprise-CMCS/cmcs-eregulations/assets/391313/450f7234-d5a9-4b1f-b8dd-377cdcf86f3c">
+<img width="403" alt="subject page" src="https://github.com/user-attachments/assets/704ad176-c555-4ab8-89b4-d866d8a981ed">
+
+In search results (see [[Feature: repository search]] for details):
+
+<img width="376" alt="search results" src="https://github.com/user-attachments/assets/c4b7c560-00a6-42da-b99c-ad65d10c4115">
 
 ## Types of resources
 

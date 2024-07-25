@@ -2,7 +2,7 @@
 
 eRegulations has test users with different roles are used by the application, for example in a unit test. These users, and their properties, including whether they are active, **should not be modified**.
 
-- root user (username is randomly generated; you can ask dev team which one this is)
+- root user (username is randomly generated; if doing any work with existing users and the name isn't clear, ask the dev team which one this is)
     - Group: `EREGS_ADMIN`
     - Active: checked
     - Staff status: checked

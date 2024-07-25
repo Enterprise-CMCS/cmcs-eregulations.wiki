@@ -85,8 +85,6 @@ You can assign an item to a **category** or **subcategory**. On the site sidebar
 
 The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness.
 
-By default, content items are sorted by most recent first for all items with dates, then items without dates in alphanumeric order. (For an example of alphanumeric order, see [call numbers in a library](https://lib.arizona.edu/call-number-tutorial).) Federal Register documents have a special "grouped" ordering, to help people find related rules.
-
 We add and update categories as we work on the content; the following list is an example.
 
 * Statutes
@@ -114,6 +112,21 @@ Our admin panel enables team members to:
 * Associate a subcategory with a parent category
 * Add text descriptions for categories, to be displayed under the category name (subcategories don't display descriptions)
 * Determine the placement of a category or subcategory in the list, by giving it a numerical value for its order (for example, a category with a weight of "1" would show up first in the list, and a category with a weight of "1000" would show up last)
+
+## Sorting
+
+This applies to lists that are not sorted by relevance (not search results), such as sidebars and subject pages.
+
+In sidebars, Federal Register documents have a special "grouped" ordering, to help people find related rules.
+
+Default sort order for content items in general:
+
+1. All items **with dates** are sorted in reverse-chronological order (most recent first) by date.
+  1. If multiple items have the same date, use the following order.
+1. Then all items **without dates** but **with Document IDs** are sorted in alphanumeric order by Document ID. (For an example of alphanumeric order, see [call numbers in a library](https://lib.arizona.edu/call-number-tutorial).)
+  1. If multiple items have the same Document ID, use the following order.
+1. Then all items **without dates or Document IDs** are sorted in alphanumeric order by Document Title.
+  1. If multiple items have the same Document Title, sort them in any order. Doesn't matter at that point.
 
 ## Related regulation citations
 

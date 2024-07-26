@@ -98,9 +98,9 @@ In search results, we always show the following document metadata if available:
 
 If the desired keyword(s) exist only in the document metadata (FR link **Document ID** or **Title**, public link **Document ID** or **Title**, internal file **Title** or **Summary**, etc.), show that document metadata. This means:
 
-* FR doc: **Document ID** (grey metadata) and **Title** (blue link)
-* Public Links: **Document ID** (grey metadata) and **Title** (blue link)
-* Internal Links: **Document ID** (grey metadata) and **Title** (blue link)
+* FR link: **Document ID** (grey metadata) and **Title** (blue link)
+* Public link: **Document ID** (grey metadata) and **Title** (blue link)
+* Internal link: **Document ID** (grey metadata) and **Title** (blue link)
 * Internal files: **Title** (blue link) and **Summary** (black text)
 
 If the desired keyword(s) also exist in the extracted document text, show the **Document ID** and **Title** (grey metadata and blue link) AND:
@@ -139,10 +139,10 @@ To make search faster, we create and automatically maintain a "vector_column" wi
 
 Weights for documents:
 
-* (FR doc) Document ID: A
+* (FR link) Document ID: A
 * (Public link) Document ID: A
 * (Internal file) Document ID: A
-* (FR doc) Title: A
+* (FR link) Title: A
 * (Public link) Title: A
 * (Internal file) summary: B
 * (Internal file) filename: C

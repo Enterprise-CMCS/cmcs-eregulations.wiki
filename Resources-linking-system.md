@@ -9,6 +9,7 @@ Each resource has an item ID (assigned by the system) and some combination of th
 * Title [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
 * Category [such as "State Health Official (SHO) Letter"]
 * URL (or filename for internal files)
+  * Extract_URL - this is a hidden field that is only populated for post-1994 Federal Register links, to support searching those documents
 * Subjects
 * Regulation citations [section or subpart info, such as "42 435.4", "42 435.907", etc.]
 * Statute citations

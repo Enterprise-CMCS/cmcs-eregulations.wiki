@@ -53,7 +53,7 @@ Our system only attempts to extract text from documents that are 20 MB or less, 
 
 ### Notes about Federal Register links
 
-Our FR parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that to the Text Extractor Lambda instead of the normal URL.
+Our FR parser includes a special step to enable search indexing because the FR website does not allow scraping their normal URLs: we fetch their text-only URL via [their API](https://www.federalregister.gov/developers/documentation/api/v1) and give that Extract_URL to the Text Extractor Lambda instead of the normal URL.
 
 The raw text content of an indexed FR link can be 2-3 MB or more.
 

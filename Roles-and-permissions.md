@@ -1,16 +1,26 @@
-Each Django user group within eRegs is associated with an IDM EUA Job Code (with a login, see [details about the job codes](https://confluenceent.cms.gov/display/CED/Job+codes)). Permissions for the Django user groups are assigned within the Django admin system, and they vary based on Django's currently configured models and the methods configured for those models.
+## Context 
 
-## General permissions
+We use [Django's built-in permissions system, which has a concept of user groups](https://docs.djangoproject.com/en/5.0/topics/auth/default/#permissions-and-authorization). Django allows assigning permissions to user groups.
 
-A Django user is first assigned the Active status field as a checkbox on their profile for any of the following permissions to apply.
+## Our implementation
 
-To sign in to the admin site, whatever their group, a user is assigned the Staff status field as a checkbox on their profile.
+Each Django user group within eRegs is associated with an EUA Job Code (with a login, see [details about the job codes](https://confluenceent.cms.gov/display/CED/Job+codes)).
+
+A CMS person cannot log into eRegs unless they have an EUA job code. When they log in, our system automatically assigns attributes based on their job codes.
 
 ## EREGS_READER
+
+Status: Active
+
+Because this user group does not get "Staff" status, they cannot log into the admin panel.
 
 This user group currently has no assigned permissions. Any permissions that are assigned through these methods apply only to the Django admin system, not to the front end of the website, which is the only part of the website that EREGS_READER users access.
 
 ## EREGS_EDITOR
+
+Status: Active, Staff
+
+This user group has "Staff" status, which allows them to log into the admin panel.
 
 This user group has manually assigned permissions to create, read, update, and delete resources. Resource objects inherit the properties of resources.
 
@@ -72,6 +82,8 @@ This user group has manually assigned permissions to create, read, update, and d
 
 ## EREGS_MANAGER
 
+Status: Active, Staff
+
 This user group is manually assigned all of the previous permissions from EREGS_EDITOR. Additionally, managers receive the following additional capabilities.
 
 ### Base class: Resources for regulations
@@ -92,5 +104,7 @@ It's possible that these capabilities will at some point be useful for EREGS_EDI
 - Can view synonym
 
 ## EREGS_ADMIN
+
+Status: Active, Staff, and Superuser
 
 This user group has no assigned permissions. Each user within the group is assigned the Superuser status field as a checkbox on their profile, giving them all capabilities on the site.

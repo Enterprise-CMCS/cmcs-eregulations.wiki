@@ -4,9 +4,9 @@ We use [Django's built-in permissions system, which has a concept of user groups
 
 ## Our implementation
 
-Each Django user group within eRegs is associated with an EUA Job Code (with a login, see [details about the job codes](https://confluenceent.cms.gov/display/CED/Job+codes)).
+Each EUA Job Code is associated with a Django user group (with a login, see [details about the job codes](https://confluenceent.cms.gov/display/CED/Job+codes)).
 
-A CMS person cannot log into eRegs unless they have an EUA job code. When they log in, our system automatically assigns attributes based on their job codes.
+A CMS person cannot log into eRegs unless they have an EUA job code. When they log in, our system automatically assigns status attributes and a group based on their job codes.
 
 ## EREGS_READER
 

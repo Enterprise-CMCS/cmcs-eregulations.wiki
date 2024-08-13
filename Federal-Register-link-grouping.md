@@ -15,6 +15,8 @@ Example user questions:
 ### Examples
 This diagram shows fictitious but realistic examples of complex relationships between FR links. Our users need to navigate these relationships while doing policy research. This is why we needed to build a robust system for displaying FR links instead of simply sorting them in chronological order.
 
+![2024-07 EREGCSC-2727 Documenting FR behavior](https://github.com/user-attachments/assets/cd8206e9-a66f-4674-b52c-646ce06977f2)
+
 ## How we display organized FR links
 Simplified explanation of how the application displays FR links in organized lists (regulation sidebars and homepage):
 

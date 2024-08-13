@@ -54,13 +54,7 @@ Our system automatically pulls in new documents via the FederalRegister.gov API,
 
 By default, we only pull in documents that are marked in the FR doc metadata as associated with our parts in scope. So, for example, if a FR doc is only related to 42 CFR 413, we won't pull it in, since that's not a part in our scope. (See "Configuration of subpart and section info" below for more details.)
 
-#### Grouping
-
-We also use the FR API information to automatically associate new documents with any existing "group" of related documents (such as associating a Final Rule with its NPRM).
-
-Our system uses each document's docket number to automatically group related items together, although the RIN could serve this function as well.
-
-Our admin panel allows us to customize the grouping, because sometimes the FR has clerical errors that prevent automatic grouping. Older documents are also less consistent about docket numbers - some have no docket number - so we need to manually group those documents.
+Our system groups FR documents as [[described in this page|Federal-Register-link-grouping]].
 
 #### Older documents
 

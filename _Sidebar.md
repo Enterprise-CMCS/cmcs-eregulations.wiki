@@ -86,7 +86,7 @@
 
 ### Design
 * [[Design standards and conventions]]
-* [[Figma prototype links]]
+* [[Figma folder links]]
 * [[Team terminology]]
 
 ### Development

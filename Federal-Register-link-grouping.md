@@ -12,6 +12,10 @@ Example user questions:
 - **Subpart:** Can you show me a list of all NPRMs and Final Rules that changed (or proposed to change) **any section** in the subpart I'm looking at?
 - **Section:** Can you show me a list of all NPRMs and Final Rules that changed (or proposed to change) **this section?**
 
+### Design
+
+<img width="305" alt="Screenshot 2024-07-21 at 11 58 11 AM" src="https://github.com/user-attachments/assets/d166bfd0-f524-4f9f-ace1-b1292915b94c">
+
 ### Examples
 This diagram shows fictitious but realistic examples of complex relationships between FR links. Our users need to navigate these relationships while doing policy research. This is why we needed to build a robust system for displaying FR links instead of simply sorting them in chronological order.
 
@@ -22,7 +26,7 @@ Simplified explanation of how the application displays FR links in organized lis
 
 1. Create groups of FR links
     1. Take the list of items in the Final Rules and Proposed Rules categories.
-    1. In this list of items, find groups of items with docket numbers that start with the same XXX-### pattern (any number of characters + a dash + any number of characters before the next dash).
+    1. In this list of items, find groups of items with docket numbers that start with the same XXX-### pattern (any number of characters + a dash + any number of characters before the next dash). See [[Federal Register docket number structure]].
     1. Store each group of items.
     1. Also, a person can create or update groups by hand.
     1. Treat each ungrouped item as a group of one.

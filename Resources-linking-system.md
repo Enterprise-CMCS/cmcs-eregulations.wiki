@@ -112,7 +112,7 @@ Our admin panel enables team members to:
 
 This applies to lists that are not sorted by relevance (not search results), such as sidebars and subject pages.
 
-In sidebars, Federal Register documents have a special "grouped" ordering, to help people find related rules - see [[Federal-Register-link-grouping]].
+Special case: in sidebars and on the homepage, Federal Register documents are sorted into "groups" to help people find related rules - see [[Federal Register link grouping]].
 
 Default sort order for content items in general:
 

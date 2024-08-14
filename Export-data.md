@@ -10,7 +10,7 @@ APIs for modifying information or retrieving internal information (such as uploa
 
 ## XML sitemap
 
-Go to `/sitemap.xml` to see a list of regulation pages in the site. We don't use this for anything right now. *Note: As of February 2024, this only includes regulation subparts from one title, and we support multiple titles now.*
+Go to `/sitemap.xml` to see a list of regulation pages in the site. We don't use this for anything right now. *Note: As of February 2024, this only includes regulation subparts from one title, but we support multiple titles now, so this is missing some info.*
 
 ## RSS (retired)
 

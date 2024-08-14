@@ -17,9 +17,9 @@
 * Resources
   * [[Resources linking system]]
   * [[Federal Register link grouping]]
-  * [[Frontend caching]]
-  * [[Resources data cleaning]]
   * [[Federal Register docket number structure]]
+  * [[Resources data cleaning]]
+  * [[Frontend caching]]
 * Statute
   * [[Statute Link Converter]]
   * [[Statute table data elements]]

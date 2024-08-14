@@ -107,7 +107,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ [Spike] Decide on new "v4" API endpoints [EREGCSC-2638](https://jiraent.cms.gov/browse/EREGCSC-2638)
 1. ✅ Refactor the resources app [EREGCSC-2639](https://jiraent.cms.gov/browse/EREGCSC-2639)
 1. ✅ Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
-1. ▶️ Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
+1. ✅ Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
 
 **To build a good subject page experience, which will also become (in modified format) the combined search page, we need these steps:**
@@ -118,7 +118,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Add "sort by" newest/oldest - [EREGCSC-2681](https://jiraent.cms.gov/browse/EREGCSC-2681)
 1. Remove search box from subject page sidebars and add it to centers of subject pages - [EREGCSC-2685](https://jiraent.cms.gov/browse/EREGCSC-2685)
 1. Update the sidebar style [EREGCSC-2682](https://jiraent.cms.gov/browse/EREGCSC-2682)
-1. Update the homepage [TBD]
+1. Update the subject homepage [TBD]
 
 **To build a good "combined search" experience, we need these steps:**
 
@@ -129,7 +129,7 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **Can be delayed, but will be needed for sustainability:**
 
-1. Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
+1. ✅ Retire search.gov integration code and parameters [EREGCSC-2541](https://jiraent.cms.gov/browse/EREGCSC-2541)
 1. Auto-index new supplemental content items and FR docs - [EREGCSC-2624](https://jiraent.cms.gov/browse/EREGCSC-2624)
 1. Auto-index new internal items - [EREGCSC-2255](https://jiraent.cms.gov/browse/EREGCSC-2255)
 

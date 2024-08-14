@@ -16,10 +16,10 @@
   * [[New regulation part checklist]]
 * Resources
   * [[Resources linking system]]
+  * [[Federal Register link grouping]]
   * [[Frontend caching]]
   * [[Resources data cleaning]]
   * [[Federal Register docket number structure]]
-  * [[Federal Register link grouping]]
 * Statute
   * [[Statute Link Converter]]
   * [[Statute table data elements]]

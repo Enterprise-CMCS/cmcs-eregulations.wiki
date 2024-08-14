@@ -1,5 +1,7 @@
 ## Context
 
+See implementation at [[Federal Register link grouping]].
+
 We needed to figure out how to automatically (or semi-automatically) group together Federal Register rules, like this:
 
 <img width="305" alt="Screenshot 2024-07-21 at 11 58 11 AM" src="https://github.com/user-attachments/assets/d166bfd0-f524-4f9f-ace1-b1292915b94c">

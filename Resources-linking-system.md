@@ -7,7 +7,7 @@ Each resource has an item ID (assigned by the system) and some combination of th
 * Date [can be year, year + month, or year + month + day, such as "2021-10-18"]
 * Document ID [identifier, such as "SHO # 21-005"]
 * Title [usually a document title, such as "Re: Medicaid Eligibility for COFA Migrants"]
-* Category [such as "State Health Official (SHO) Letter"]
+* Category or Subcategory [such as "State Health Official (SHO) Letter"] See [[Categorizing resources]] for more about how these work
 * URL (or filename for internal files)
   * Extract_URL - this is a hidden field that is only populated for post-1994 Federal Register links, to support searching those documents
 * Subjects
@@ -29,6 +29,7 @@ Federal Register links also have:
 * Action type
 * Correction status
 * Withdrawal status
+* A Category that defaults to "Proposed and Final Rules"
 
 ## Display of resources
 
@@ -39,6 +40,8 @@ As shown on a subject page:
 In search results (see [[Feature: repository search|Feature:-repository-search#display-of-resources-search-results]] for details):
 
 <img width="376" alt="search results" src="https://github.com/user-attachments/assets/c4b7c560-00a6-42da-b99c-ad65d10c4115">
+
+On regulation sidebars, categories display a list of subcategories that belong to the category, then a list of items that belong to the category. Subcategories contain items.
 
 ## Types of resources
 
@@ -69,44 +72,6 @@ This is meant for links to Box, SharePoint, etc. These are entered by hand.
 ### Internal files
 
 These are entered by hand.
-
-## Categories
-
-### Category structure
-
-You can assign an item to a **category** or **subcategory**. On the site sidebars, categories display a list of subcategories that belong to the category, then a list of items that belong to the category. Subcategories contain items.
-
-### Category hierarchy
-
-The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness.
-
-We add and update categories as we work on the content; the following list is an example.
-
-* Statutes
-* Federal Register Documents (groups of documents, sorted in date order by the most-recently-published document that each group contains)
-* Related Regulations
-* Subregulatory Guidance
-  * State Medicaid Director Letter (SMDL)
-  * State Health Official Letter (SHO)
-  * CMCS Informational Bulletin (CIB)
-  * Frequently Asked Questions (FAQs)
-  * State Medicaid Manual (SMM)
-* Implementation Resources
-  * State Plan Amendment Resources
-  * Technical Assistance for States
-  * Templates
-  * Toolkits
-  * Waiver Resources
-  * Other Resources
-
-### Configuration of categories and subcategories
-
-Our admin panel enables team members to:
-
-* Create, rename, and delete categories and subcategories
-* Associate a subcategory with a parent category
-* Add text descriptions for categories, to be displayed under the category name (subcategories don't display descriptions)
-* Determine the placement of a category or subcategory in the list, by giving it a numerical value for its order (for example, a category with a weight of "1" would show up first in the list, and a category with a weight of "1000" would show up last)
 
 ## Sorting
 

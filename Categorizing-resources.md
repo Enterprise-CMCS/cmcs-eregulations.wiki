@@ -1,0 +1,35 @@
+## Categories
+
+Resources can be assigned to categories and subcategories. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources.
+
+### Category hierarchy
+
+The top-level categories and subregulatory guidance subcategories should be arranged in order of authoritativeness.
+
+We add and update categories as we work on the content; the following list is an example.
+
+* Statutes
+* Federal Register Documents (groups of documents, sorted in date order by the most-recently-published document that each group contains)
+* Related Regulations
+* Subregulatory Guidance
+  * State Medicaid Director Letter (SMDL)
+  * State Health Official Letter (SHO)
+  * CMCS Informational Bulletin (CIB)
+  * Frequently Asked Questions (FAQs)
+  * State Medicaid Manual (SMM)
+* Implementation Resources
+  * State Plan Amendment Resources
+  * Technical Assistance for States
+  * Templates
+  * Toolkits
+  * Waiver Resources
+  * Other Resources
+
+### Configuration of categories and subcategories
+
+Our admin panel enables team members to:
+
+* Create, rename, and delete categories and subcategories
+* Associate a subcategory with a parent category
+* Add text descriptions for categories, to be displayed under the category name (subcategories don't display descriptions)
+* Determine the placement of a category or subcategory in the list, by giving it a numerical value for its order (for example, a category with a weight of "1" would show up first in the list, and a category with a weight of "1000" would show up last)

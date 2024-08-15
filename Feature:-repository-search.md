@@ -49,7 +49,7 @@ In our Postgres database we have:
     * [AWS Textract](https://docs.aws.amazon.com/textract/latest/dg/what-is.html) to process PDFs, including text detection for scanned documents (this is about [$1.50 per 1000 pages](https://aws.amazon.com/textract/pricing/))
     * Several open source libraries to process a lot of file types
 
-Our system only attempts to extract text from documents that are 20 MB or less, to put a bound on using too much resources. We may not really need this limitation, since we have a natural limit in place: our text extraction function is a Lambda, so it times out at 15 minutes.
+For PDFs, our system only attempts to extract text from documents that are 20 MB or less, to put a bound on using too much resources.
 
 ### Notes about Federal Register links
 

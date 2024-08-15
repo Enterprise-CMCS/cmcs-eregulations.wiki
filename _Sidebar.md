@@ -16,6 +16,7 @@
   * [[New regulation part checklist]]
 * Resources
   * [[Resources linking system]]
+  * [[Categorizing resources]]
   * [[Federal Register link grouping]]
   * [[Federal Register docket number structure]]
   * [[Resources data cleaning]]

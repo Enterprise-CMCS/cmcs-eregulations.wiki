@@ -1,4 +1,4 @@
-## Categories
+## Categories and subcategories
 
 Resources can be assigned to categories and subcategories. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources.
 

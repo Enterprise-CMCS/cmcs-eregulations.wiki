@@ -1,6 +1,6 @@
 ## Categories and subcategories
 
-Resources can be assigned to categories and subcategories, which help users understand what what kind of resource a document is. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources.
+Resources can be assigned to categories and subcategories, which can help users understand what what kind of resource a document is. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources.
 
 ### Category hierarchy
 

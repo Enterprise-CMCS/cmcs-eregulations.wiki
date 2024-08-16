@@ -33,3 +33,13 @@ Our admin panel enables team members to:
 * Associate a subcategory with a parent category
 * Add text descriptions for categories, to be displayed under the category name (subcategories don't display descriptions)
 * Determine the placement of a category or subcategory in the list, by giving it a numerical value for its order (for example, a category with a weight of "1" would show up first in the list, and a category with a weight of "1000" would show up last)
+
+## Subjects
+
+Resources can also be assigned any number of subjects. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources. Subjects do not have a hierarchy. A list of all subjects makes up the sidebar navigation on the Find by Subject page.
+
+Our admin panel enables team members to:
+
+- Create, rename, and delete subjects
+- Assign a short name or abbreviation to a subject that might be understood in different ways.
+- Add text descriptions for subjects to help editors use them appropriately.

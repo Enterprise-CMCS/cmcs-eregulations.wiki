@@ -1,6 +1,6 @@
 ## Categories and subcategories
 
-Resources can be assigned to categories and subcategories, which can help users understand what what kind of resource a document is. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources.
+Resources can be assigned to categories and subcategories, which can help users understand what what kind of resource a document is. See [[the Resources linking page|Resources linking system]] for how this affects content and display of resources.
 
 ### Category hierarchy
 
@@ -36,7 +36,7 @@ Our admin panel enables team members to:
 
 ## Subjects
 
-Resources can also be assigned any number of subjects, which can help users research a topic. See [[the Resources linking page|Resources linking]] for how this affects content and display of resources. Subjects do not have a hierarchy. A list of all subjects makes up the sidebar navigation on the Find by Subject page.
+Resources can also be assigned any number of subjects, which can help users research a topic. See [[the Resources linking page|Resources linking system]] for how this affects content and display of resources. Subjects do not have a hierarchy. A list of all subjects makes up the sidebar navigation on the Find by Subject page.
 
 Our admin panel enables team members to:
 

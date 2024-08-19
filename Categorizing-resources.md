@@ -41,5 +41,5 @@ Resources can also be assigned any number of subjects, which can help users rese
 Our admin panel enables team members to:
 
 - Create, rename, and delete subjects
-- Assign a short name or abbreviation to a subject that might be understood in different ways.
-- Add text descriptions for subjects to help editors use them appropriately.
+- Assign a short name or abbreviation to a subject that people might know by different names
+- Add text descriptions for subjects to help editors use them appropriately

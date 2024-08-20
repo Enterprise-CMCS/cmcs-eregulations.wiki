@@ -127,7 +127,12 @@ The eRegs homepage loads the three most recent Subregulatory Guidance and Federa
 
 Documents in the Recent Subregulatory Guidance section display with their subcategory, date and identifier if present, and title.
 
+![image](https://github.com/user-attachments/assets/bb4b14f5-4caf-4e13-b8ed-d12dea5d0f08)
+
 Recent Rules display with their Action Type, date and citation number, and title.
+
+![image](https://github.com/user-attachments/assets/58c0e4f8-3105-4dd2-a98d-34622c8ceec2)
+
 
 ### Regulation sidebars
 

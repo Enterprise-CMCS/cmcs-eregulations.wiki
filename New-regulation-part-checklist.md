@@ -4,9 +4,9 @@ Purpose: This is a step-by-step guide for SMEs and other team members who need t
 
 * Consult the team to check for potential technical issues before importing a new part - we may want to try it in a dev environment first. Most are fine, but for example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable the website to display that part's table of contents.
 
-* In our existing database of supplemental content items, look for items relevant to the new part and ensure they are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the regulation citations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
+* In our existing database of public and internal resources, look for items relevant to the new part and ensure they are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the regulation citations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
 
-* Refer to our [criteria doc](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit). To fulfill our goals, you may need to research and add more supplemental content items, such as additional kinds of guidance. Doing this before the import means that the new part shows up with useful resources, but you can always add more items after the import as well.
+* Refer to our [criteria doc](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit). To fulfill our goals, you may need to research and add more resources, such as additional public links. Doing this before the import means that the new part shows up with useful resources, but you can always add more items after the import as well.
 
 ## Configure the import
 
@@ -18,7 +18,7 @@ To import a new part, use the parser configuration page in the admin panel. It h
 
 Our system checks for new content overnight, so you can expect to see the new information the next day.
 
-After uploading locations and FR docs, check in the admin panel under "Sections" to see if there are any locations in the part that aren't assigned to a subpart. This can happen for old sections that no longer exist but are associated with a FR rule or piece of supplemental content. To get those rules to show up in the sidebar for the relevant subpart, manually assign those sections to the relevant subparts. (If you're not sure which subpart, click a rule in that section's "linked resources" list and see what it said.)
+After uploading locations and FR docs, check in the admin panel under "Sections" to see if there are any locations in the part that aren't assigned to a subpart. This can happen for old sections that no longer exist but are associated with a FR rule or other type of resource. To get those rules to show up in the sidebar for the relevant subpart, manually assign those sections to the relevant subparts. (If you're not sure which subpart, click a rule in that section's "linked resources" list and see what it said.)
 
 ## Automated content
 
@@ -27,7 +27,7 @@ Let's say you just checked all three checkboxes. These things should happen over
 * The text of the part becomes visible and searchable. You can access it from the homepage Table of Contents and the "jump to".
    * Like all existing parts, from now on, every night our system will check for updates to the regulation text and automatically import them.
 * All subparts and sections in that part become available as regulation locations in the admin panel (if they weren't already in there).
-* Any items in our database (such as supplemental content items and FR docs) that are already tagged to sections in that part will show up in the part sidebars.
+* Any items in our database (such as public links and FR docs) that are already tagged to sections in that part will show up in the part sidebars.
    * We automatically import any other Federal Register rules that changed (or proposed to change) sections in that part.
    * When you add (or import) a new FR doc, we automatically index the new document (if possible).
 * Within the regulation text, any citations to existing SSA sections in our database will become clickable links. For a quick way to check which SSA sections are in our database, look at our Statutes page.

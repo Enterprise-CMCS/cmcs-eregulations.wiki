@@ -37,7 +37,11 @@ Let's say you just checked all three checkboxes. These things should happen over
 
 ## Quality assurance
 
+### Regulations
 * Click through all the new subparts. Do they seem to work normally? Great! If you get an unexpected error, tell the team.
+
+### Federal Register links
+
 * Review and refine the new auto-imported Federal Register rules. You can find them as the newest items on our FR Documents page in the admin panel.
    * Add subjects to the new documents.
    * For any corrections or withdrawals, check the relevant checkboxes - this marking doesn't happen automatically.
@@ -47,6 +51,9 @@ Let's say you just checked all three checkboxes. These things should happen over
    * If any 1990s rules are imported, check them and fill in any missing metadata. May need to do this for the early 2000s rules as well.
    * You can add more older rules but clicking section footer links to Final Rules and ensuring that we have those docs in our sidebars, along with their NPRMs (a Final Rule will mention any associated NPRMs in its preamble).
    * Not all sections have those links though. You just have to use your subject matter expertise to find additional rules that are relevant. For example, we found [this article with an appendix that lists Medicaid-related rules published between 1981 and 1990](https://www.google.com/books/edition/Recommendations_and_Reports/uJdJAQAAIAAJ?hl=en&gbpv=1&pg=PA743&printsec=frontcover), and [this index of HHS rules and regulations](https://www.hhs.gov/sites/default/files/titles42-and-45-hhs-regulations.xlsx).
+
+### Statute citations
+
 * Check the automated statute citation links within the regulation text. If the text contains a citation that is outdated or contains a clerical error, clicking the link will give the user an error message. We can prevent those citations from becoming links by using the "Change Statute Link Configuration" panel and adding new exceptions.
 
 ## Next steps

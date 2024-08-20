@@ -13,6 +13,7 @@
 * Regulations
   * [[Regulation structure]]
   * [[Parts in scope]]
+  * [[Population of regulation citations]]
   * [[New regulation part checklist]]
 * Resources
   * [[Resources linking system]]

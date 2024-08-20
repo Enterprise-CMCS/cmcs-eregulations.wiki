@@ -23,7 +23,7 @@
   * [[Resources data cleaning]]
   * [[Frontend caching]]
 * Statute
-  * [[Statute Link Converter]]
+  * [[Statute link converter]]
   * [[Statute table data elements]]
   * [[Statute context]]
 * [[Citation formats]]

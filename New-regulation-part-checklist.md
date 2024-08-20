@@ -4,7 +4,7 @@ Purpose: This is a step-by-step guide for SMEs and other team members who need t
 
 * Consult the team to check for potential technical issues before importing a new part - we may want to try it in a dev environment first. Most are fine, but for example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable the website to display that part's table of contents.
 
-* In our existing database of supplemental content items, look for items relevant to the new part and ensure they are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the locations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
+* In our existing database of supplemental content items, look for items relevant to the new part and ensure they are tagged with those regulation sections or subparts. This step means that when the new part becomes visible, it'll immediately show relevant resources in its sidebars. (If you can't find the regulation citations in the database, you can do the "Upload locations" configuration below, without importing the reg text.)
 
 * Refer to our [criteria doc](https://docs.google.com/document/d/1G7uEO10pU7IUBudhcroZzi-tS6hsTR5t/edit). To fulfill our goals, you may need to research and add more supplemental content items, such as additional kinds of guidance. Doing this before the import means that the new part shows up with useful resources, but you can always add more items after the import as well.
 

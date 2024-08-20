@@ -13,7 +13,7 @@ Purpose: This is a step-by-step guide for SMEs and other team members who need t
 To import a new part, use the parser configuration page in the admin panel. It has three checkboxes, and you can choose which one you want at this time (or all three):
 
 * **Upload reg text.** This means import the text of the regulation and make it show up to readers as a new part.
-* **Upload locations.** This means import the full list of sections and subparts in that part, so that we can tag items to the locations in that part. No visible user impact.
+* **Upload locations.** This means import the full list of sections and subparts in that part, so that we can tag items to the locations in that part. No visible user impact. (See also [[[Population of regulation citations]].)
 * **Upload FR docs.** This means import the Federal Register rules that changed (or proposed to change) sections in that part. This FR database has rules back to approximately the early 2000s, with limited information between 1996 and 2000.
 
 Our system checks for new content overnight, so you can expect to see the new information the next day.

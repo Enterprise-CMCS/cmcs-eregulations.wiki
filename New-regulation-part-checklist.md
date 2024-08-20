@@ -1,3 +1,5 @@
+Purpose: This is a step-by-step guide for SMEs and other team members who need to add a new regulation part to eRegs.
+
 ## Prepare for adding the new part
 
 * Consult the team to check for potential technical issues before importing a new part - we may want to try it in a dev environment first. Most are fine, but for example, 45 CFR 75 has an unusual structure with many appendixes, so we'd need to write some new code to enable the website to display that part's table of contents.

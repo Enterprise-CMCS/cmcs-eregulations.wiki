@@ -83,6 +83,10 @@ See [[Resources linking system]] for details about our metadata fields for publi
 
 ## Display of resources search results
 
+Example:
+
+<img width="376" alt="search results" src="https://github.com/user-attachments/assets/c4b7c560-00a6-42da-b99c-ad65d10c4115">
+
 ### Factors for what you can see
 
 * FR links, public links, internal links, and internal files can be marked "approved" or not approved in the admin panel. Items that aren't approved are only visible in the admin panel (which is only available to logged-in users), never shown in search results or elsewhere on the site.

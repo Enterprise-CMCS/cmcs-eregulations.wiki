@@ -16,7 +16,9 @@ Option to annotate a resource with regulation citations:
 
 ## Configuration of subpart and section info
 
-In the admin panel under "Parser Configuration", we can add parts from any title and declare whether the parser should do one or more of these things with that part:
+Users with the admin role are allowed to add and edit section and subpart items by hand in the admin panel, but you should not do that, because that tends to introduce inconsistency and duplicates.
+
+Instead, in the admin panel under "Parser Configuration", you can add parts from any title and declare whether the parser should do one or more of these things with that part:
 
 * Upload the regulation text (so that the part displays in our Table of Contents, people can read it within eRegulations, etc.)
 * Upload "locations" (add the subpart and section info to our admin panel, allowing us to associate documents with those locations)

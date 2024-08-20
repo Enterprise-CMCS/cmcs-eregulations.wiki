@@ -21,7 +21,6 @@
   * [[Federal Register link grouping]]
   * [[Federal Register docket number structure]]
   * [[Resources data cleaning]]
-  * [[Frontend caching]]
 * Statute
   * [[Statute link converter]]
   * [[Statute table data elements]]
@@ -34,9 +33,10 @@
 * [[Content authoring|Feature: content authoring]]
   * [[Admin panel structure]]
   * [[Content editor user flows]]
-* [[Timeline|Feature: timeline]]
-* [[Definitions|Feature: definitions]]
 * [[Repository search|Feature: repository search]]
+* [[Timeline|Feature: timeline]]
+* Not built
+  * [[Definitions|Feature: definitions]]
 
 ### Decisions
 * 2021
@@ -97,6 +97,7 @@
 * [[Authentication and authorization]]
   * [[Roles and permissions|https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Roles-and-permissions]]
   * [[Test users|https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Test-users]]
+* [[Frontend caching]]
 * [[Validation checklist]]
 * Search
   * [[Regulations Search|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md]]

@@ -133,16 +133,23 @@ Recent Rules display with their Action Type, date and citation number, and title
 
 ![image](https://github.com/user-attachments/assets/58c0e4f8-3105-4dd2-a98d-34622c8ceec2)
 
-
 ### Regulation sidebars
 
 Regulation sidebars display each designated category, or category that contains subcategories, set to display with that citation. Usually this means the category or subcategory has a document related to that citation, unless the category is set to show even if it is empty. 
 
+![image](https://github.com/user-attachments/assets/2dec2d17-fdc5-4ce4-a9f1-441f9912af42)
+
 Subcategories display first, followed by items that are not in a subcategory. Federal Register links are displayed in groups, as described in our [[page about FR link grouping|Federal-Register-link-grouping]]. Categories and subcategories are collapsed by default, and expand when clicked to show resources in them.
+
+![image](https://github.com/user-attachments/assets/c1d12c2a-4800-4c3d-ad64-44ce8ebe340e)
 
 Individual items display with bold dates and identifiers. This gives a bigger click target to items that don’t have, or don’t display, a title. We haven’t yet displayed file type icons for public resources, but will do that soon. Resources that link to a URL outside of eRegs have an external link icon.
 
+![image](https://github.com/user-attachments/assets/0531143b-3f91-4684-a867-b60bda9b1072)
+
 If a user is signed in to eRegs, the sidebar resources are grouped by Public (resources associated with a citation that anyone on eRegs can access) and Internal (resources that the signed in user can access). Once authentication and document visibility are available to all relevant users, we will make a separate page to document those features.
+
+![image](https://github.com/user-attachments/assets/70d06226-dd32-48dd-9952-c6d6cd2d074b)
 
 ### Search results and subject pages
 

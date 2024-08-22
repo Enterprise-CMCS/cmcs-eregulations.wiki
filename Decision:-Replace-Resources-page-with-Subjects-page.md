@@ -109,6 +109,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
 1. ✅ Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
+1. Re-enable admin and API features for search synonyms [EREGCSC-2804](https://jiraent.cms.gov/browse/EREGCSC-2804)
 
 **To build a good subject page experience, which will also become (in modified format) the combined search page, we need these steps:**
 1. ✅ [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
@@ -125,6 +126,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [EREGCSC-2657](https://jiraent.cms.gov/browse/EREGCSC-2657)
 1. Add filter by category to combined search - [EREGCSC-2659](https://jiraent.cms.gov/browse/EREGCSC-2659)
 1. Add filter by subject to "combined search" page - [EREGCSC-2658](https://jiraent.cms.gov/browse/EREGCSC-2658)
+1. Re-enable search synonyms on "combined search" page [EREGCSC-2732](https://jiraent.cms.gov/browse/EREGCSC-2732)
 1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
 
 **Can be delayed, but will be needed for sustainability:**

@@ -63,7 +63,7 @@ We are planning to offer filter by category on the revised "combined search" pag
 
 #### Download CSV of results (all items or filtered results)
 
-Britta uses it (see [[Export data in JSON, RSS, CSV]]) but is okay with rebuilding it later.
+Britta uses it (see [[Export data]]) but is okay with rebuilding it later.
 
 #### Sort by newest or oldest (or relevance for keyword searches)
 
@@ -109,25 +109,22 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
 1. ✅ Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
 1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
-1. Re-enable admin and API features for search synonyms [EREGCSC-2804](https://jiraent.cms.gov/browse/EREGCSC-2804)
 
 **To build a good subject page experience, which will also become (in modified format) the combined search page, we need these steps:**
 1. ✅ [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)
 1. ✅ Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
 1. ✅ Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. ✅ Remove type filters from subject page sidebars and add them to centers of subject pages - [EREGCSC-2679](https://jiraent.cms.gov/browse/EREGCSC-2679)
-1. Add "sort by" newest/oldest - [EREGCSC-2681](https://jiraent.cms.gov/browse/EREGCSC-2681)
 1. Remove search box from subject page sidebars and add it to centers of subject pages - [EREGCSC-2685](https://jiraent.cms.gov/browse/EREGCSC-2685)
 1. Update the sidebar style [EREGCSC-2682](https://jiraent.cms.gov/browse/EREGCSC-2682)
 1. Update the subject homepage [TBD]
+1. Add "sort by" newest/oldest - [EREGCSC-2681](https://jiraent.cms.gov/browse/EREGCSC-2681)
 
 **To build a good "combined search" experience, we need these steps:**
 
 1. Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [EREGCSC-2657](https://jiraent.cms.gov/browse/EREGCSC-2657)
 1. Add filter by category to combined search - [EREGCSC-2659](https://jiraent.cms.gov/browse/EREGCSC-2659)
-1. Add filter by subject to "combined search" page - [EREGCSC-2658](https://jiraent.cms.gov/browse/EREGCSC-2658)
-1. Re-enable search synonyms on "combined search" page [EREGCSC-2732](https://jiraent.cms.gov/browse/EREGCSC-2732)
-1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
+1. Add filter by subject to combined search page - [EREGCSC-2658](https://jiraent.cms.gov/browse/EREGCSC-2658)
 
 **Can be delayed, but will be needed for sustainability:**
 
@@ -137,6 +134,9 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **Nice to have:**
 
+1. Re-enable admin and API features for search synonyms [EREGCSC-2804](https://jiraent.cms.gov/browse/EREGCSC-2804)
+1. Re-enable search synonyms on "combined search" page [EREGCSC-2732](https://jiraent.cms.gov/browse/EREGCSC-2732)
+1. Add "sort by" newest/oldest/relevance in "combined search" page - [TBD]
 1. Make the category options reflect the documents available from the entire set of results, with counts - [TBD]
 1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) - [TBD]
 1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?) - [TBD]

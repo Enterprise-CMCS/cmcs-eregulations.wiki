@@ -2,9 +2,9 @@
 |-|-|
 | Relevant features | Subject pages, search, regulation pages |
 | Date started | 2024-05-01 |
-| Date finished | |
-| Decision status | In progress |
-| Summary of outcome |  |
+| Date finished | 2024-05-21 |
+| Decision status | Complete |
+| Summary of outcome | Decided not to move forward on this |
 
 ## Background/context
 
@@ -77,7 +77,7 @@ We can generate lists of related subjects for a section or subpart by counting t
 * A bunch of documents cover topics that are related to something in a tagged regulation section but not covered by that regulation. For example, top related subjects for 440.120 include Substance Use Disorder, but the section does not cover that topic explicitly.
 * The feature is sensitive to changes in the data, and the data is incomplete - we have not tagged all of our documents with a complete set of subjects.
 
-For the purpose of displaying "top subjects of related documents" in sidebars, our SME [is reviewing the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit), and we're figuring out if we can have confidence in the accuracy of automated lists. We're thinking we could:
+For the purpose of displaying "top subjects of related documents" in sidebars, our SME [reviewed the preliminary data](https://docs.google.com/document/d/1tl6F1bBJeRWqapM4rOgNVEuiSbdBl8WRQffXIxQ23rQ/edit). We wanted to figure out if we can have confidence in the accuracy of automated lists. We could:
 
 * Label the component clearly, so that the reader has enough context to reason about the information
 * Limit it to showing the top X subjects for any subpart or section (TBD, draft is 5)
@@ -119,15 +119,19 @@ No, our SME does not think this data is usable for this purpose.
 
 ### Should we use the top subjects data for sidebars?
 
-TBD
+No, our SME does not think this data is usable for this purpose.
 
 ### Should we hand-annotate sections with subjects?
 
-Could be useful, but we're not sure yet if it's too much work for not enough value.
+Could be useful, but it seems like too much work for not enough value.
 
 ### Should we hand-annotate subjects with related regulation citations?
 
 Maybe, although it's unlikely to be a make-or-break feature for us. Probably more value in figuring out what we can do to help people find what they need in statute.
+
+### Should we try using text classification to create subject data for annotation sections?
+
+Could be interesting, but we'd need to revisit this later when we're ready to do some text classification work.
 
 ## Consequences
 

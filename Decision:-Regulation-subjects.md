@@ -136,3 +136,5 @@ Could be interesting, but we'd need to revisit this later when we're ready to do
 ## Consequences
 
 We did some usability testing for single-column search and subject page designs with the concept that regulations would be annotated with subjects, so we would like to re-test them without that aspect to see if the designs still make enough sense.
+
+We implemented some experimental code but it was still buggy ([Jira epic](https://jiraent.cms.gov/browse/EREGCSC-2630)); we removed it in a refactor.

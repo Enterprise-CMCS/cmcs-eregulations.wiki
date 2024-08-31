@@ -20,7 +20,7 @@ By default, we only pull in documents that are marked in the FR doc metadata as 
 
 Our system groups FR documents as described in [[Federal Register link grouping]].
 
-The FR API includes most Medicaid-and-CHIP-related FR documents from 1994 to the present. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing citations. We also corrected a lot of the "groups" by hand.
+The FR API includes most Medicaid-and-CHIP-related FR documents from 1994 to the present. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing citations. We also corrected a lot of the groups by hand.
 
 #### Documents from before 1994
 

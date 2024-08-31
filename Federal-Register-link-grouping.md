@@ -1,7 +1,7 @@
 ## Purpose of this feature
-Our readers want to find Federal Register documents (Final Rules and NPRMs) that changed (or proposed changes to) the regulations that they’re reading.
+Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, also known as rules; we usually call them FR links) that changed or proposed changes to the regulations that they’re reading.
 
-To help our readers find FR links (aka “rules”) relevant to the regulations they are researching, we provide subpart-by-subpart and section-by-section lists of relevant FR links in regulation sidebars.
+To help our readers find FR links relevant to the regulations they are researching, we provide subpart-by-subpart and section-by-section lists of relevant FR links in regulation sidebars.
 
 FR links have relationships to each other, so it’s not sufficient to simply provide a list of FR links sorted by most recent date. Our readers often need to find an NPRM that is associated with a Final Rule that changed the subpart or section they are researching. In regulation sidebars, we provide **groups** of relevant Federal Register documents so that they can easily find the NPRM (or other document) that they need, without having to dig around the Federal Register.
 

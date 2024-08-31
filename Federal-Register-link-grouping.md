@@ -1,8 +1,8 @@
 ## Purpose of this feature
 ### Problem
-Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules; we usually call them FR links) that changed (or proposed to change) to the regulations that they’re reading. Some regulation sections end with a list of citations to Final Rules that changed them, but many of those lists only include recent history, and it takes work to dig up related NPRMs and corrections. You can easily miss something, which is not good if you're doing serious policy analysis.
+Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules; we usually call them FR links) that changed (or proposed to change) to the regulations that they’re reading.
 
-Example of citations as shown on eCFR ([42 CFR 438.3](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A/section-438.3)):
+Some regulation sections end with a list of citations to Final Rules that changed them, but many of those lists only include recent history, and it takes work to dig up related NPRMs and corrections. You can easily miss something, which is not good if you're doing serious policy analysis. Example of citations as shown on eCFR ([42 CFR 438.3](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A/section-438.3)):
 
 <img width="632" alt="Screenshot 2024-08-30 at 6 50 45 PM" src="https://github.com/user-attachments/assets/afae4ef8-d983-4416-bcbf-aaf1ae2699c8">
 
@@ -25,7 +25,7 @@ This sidebar for 438.3 provides easy access to NPRMs and corrections that are no
 <img width="280" alt="Screenshot 2024-08-30 at 6 54 44 PM" src="https://github.com/user-attachments/assets/65ced9aa-7196-4295-b4ec-cfd695ef8ffa">
 
 ### Examples
-This diagram shows fictitious but realistic examples of complex relationships between FR links. Our users need to navigate these relationships while doing policy research. This is why we needed to build a robust system for displaying FR links instead of simply sorting them in chronological order.
+This diagram shows fictitious but realistic examples of complex relationships between FR links. Our users need to navigate these relationships while doing policy research. This is why we built a robust system for grouping and ordering FR links instead of sorting them in raw chronological order.
 
 ![2024-07 EREGCSC-2727 Documenting FR behavior](https://github.com/user-attachments/assets/cd8206e9-a66f-4674-b52c-646ce06977f2)
 

@@ -97,7 +97,7 @@ We have so many parts, subparts, and sections that it could take a long time to 
 
 #### Feasibility of text classification
 
-We could try NLP techniques for associating subjects with regulation sections, such as [Fasttext text classification](https://fasttext.cc/docs/en/supervised-tutorial.html) or [SageMaker text classification](https://docs.aws.amazon.com/sagemaker/latest/dg/sms-text-classification-multilabel.html).
+We could try NLP techniques for associating subjects with regulation sections, such as [Fasttext text classification](https://fasttext.cc/docs/en/supervised-tutorial.html), [SageMaker multi-label text classification](https://docs.aws.amazon.com/sagemaker/latest/dg/sms-text-classification-multilabel.html) (limited to 50 categories), or [Comprehend multi-label text classification](https://docs.aws.amazon.com/comprehend/latest/dg/prep-classifier-data-multi-label.html) (limited to 100 categories).
 
 We're not expecting to be able to classify documents fully automatically at high quality - to ensure accuracy, classification will always require SME review - but it might be good enough for sidebars.
 

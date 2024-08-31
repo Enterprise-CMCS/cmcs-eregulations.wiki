@@ -21,6 +21,10 @@ This diagram shows fictitious but realistic examples of complex relationships be
 
 ![2024-07 EREGCSC-2727 Documenting FR behavior](https://github.com/user-attachments/assets/cd8206e9-a66f-4674-b52c-646ce06977f2)
 
+## How we import FR links
+
+See [[Resources linking system: Federal Register links|Resources-linking-system#federal-register-links]] and [[New regulation part checklist]].
+
 ## How we display organized FR links
 Simplified explanation of how the application displays FR links in organized lists (regulation sidebars and homepage):
 

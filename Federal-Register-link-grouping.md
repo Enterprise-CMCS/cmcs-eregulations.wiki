@@ -1,8 +1,10 @@
 ## Purpose of this feature
 ### Problem
-Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules; we usually call them FR links) that changed (or proposed to change) to the regulations that they’re reading.
+Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules) that changed (or proposed to change) to the regulations that they’re reading.
 
-Some regulation sections end with a list of citations to Final Rules that changed them, but many of those lists only include recent history, and it takes work to dig up related NPRMs and corrections. You can easily miss something, which is not good if you're doing serious policy analysis. Example of citations as shown on eCFR ([42 CFR 438.3](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A/section-438.3)):
+Some regulation sections end with a list of citations to Final Rules that changed them, but it takes tedious work to dig up related NPRMs and corrections. Some regulation sections only include citations to Final Rules from the past 10 or 20 years, and other sections don't have any citations. You can easily miss something, which is not good if you're doing policy analysis.
+
+Example of citations as shown on eCFR ([42 CFR 438.3](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A/section-438.3)):
 
 <img width="632" alt="Screenshot 2024-08-30 at 6 50 45 PM" src="https://github.com/user-attachments/assets/afae4ef8-d983-4416-bcbf-aaf1ae2699c8">
 
@@ -31,7 +33,7 @@ This diagram shows fictitious but realistic examples of complex relationships be
 
 ## How we import FR links
 
-See [[Resources linking system: Federal Register links|Resources-linking-system#federal-register-links]] and [[New regulation part checklist]].
+This system uses our comprehensive database of rules related to Medicaid and CHIP. See [[Resources linking system: Federal Register links|Resources-linking-system#federal-register-links]] and [[New regulation part checklist]].
 
 ## How we display organized FR links
 Simplified explanation of how the application displays FR links in organized lists (regulation sidebars and homepage):

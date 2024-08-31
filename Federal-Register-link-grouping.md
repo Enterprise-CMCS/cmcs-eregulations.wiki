@@ -20,7 +20,7 @@ FR links have relationships to each other, so it’s not sufficient to provide a
 
 #### Design
 
-For 438.3, this sidebar provides easy access to NPRMs and corrections that are not in the end-of-section citations:
+This sidebar for 438.3 provides easy access to NPRMs and corrections that are not in the end-of-section citations:
 
 <img width="280" alt="Screenshot 2024-08-30 at 6 54 44 PM" src="https://github.com/user-attachments/assets/65ced9aa-7196-4295-b4ec-cfd695ef8ffa">
 

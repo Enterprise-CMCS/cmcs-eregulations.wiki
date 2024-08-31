@@ -1,6 +1,10 @@
 ## Purpose of this feature
 ### Problem
-Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules; we usually call them FR links) that changed (or proposed to change) to the regulations that they’re reading. Some regulation sections end with a list of citations to Final Rules that changed them, but many of those lists only include recent history, and it takes work to dig up related NPRMs. You can easily miss something, which is not good if you're doing serious policy analysis.
+Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules; we usually call them FR links) that changed (or proposed to change) to the regulations that they’re reading. Some regulation sections end with a list of citations to Final Rules that changed them, but many of those lists only include recent history, and it takes work to dig up related NPRMs and corrections. You can easily miss something, which is not good if you're doing serious policy analysis.
+
+Example of citations as shown on eCFR ([42 CFR 438.3](https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-A/section-438.3)):
+
+<img width="632" alt="Screenshot 2024-08-30 at 6 50 45 PM" src="https://github.com/user-attachments/assets/afae4ef8-d983-4416-bcbf-aaf1ae2699c8">
 
 #### Example user needs
 - I want to see the most recent NPRMs and Final Rules for **all parts in scope**, ordered by the most recent publication date of any document.
@@ -16,7 +20,9 @@ FR links have relationships to each other, so it’s not sufficient to provide a
 
 #### Design
 
-<img width="305" alt="Screenshot 2024-07-21 at 11 58 11 AM" src="https://github.com/user-attachments/assets/d166bfd0-f524-4f9f-ace1-b1292915b94c">
+For 438.3, this sidebar provides easy access to NPRMs and corrections that are not in the end-of-section citations:
+
+<img width="280" alt="Screenshot 2024-08-30 at 6 54 44 PM" src="https://github.com/user-attachments/assets/65ced9aa-7196-4295-b4ec-cfd695ef8ffa">
 
 ### Examples
 This diagram shows fictitious but realistic examples of complex relationships between FR links. Our users need to navigate these relationships while doing policy research. This is why we needed to build a robust system for displaying FR links instead of simply sorting them in chronological order.

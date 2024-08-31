@@ -18,7 +18,7 @@ Our system automatically pulls in new documents via the FederalRegister.gov API,
 
 By default, we only pull in documents that are marked in the FR doc metadata as associated with our parts in scope. So, for example, if a FR doc is only related to 42 CFR 413, we won't pull it in, since that's not a part in our scope. (See "Configuration of subpart and section info" below for more details.)
 
-Our system groups FR documents as [[described in this page|Federal-Register-link-grouping]].
+Our system groups FR documents as described in [[Federal Register link grouping]].
 
 The FR API includes most Medicaid-and-CHIP-related FR documents from 1994 to the present. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing citations. We also corrected a lot of the "groups" by hand.
 
@@ -72,12 +72,12 @@ Each resource item can have the following fields:
     - Internal document category: OGC Opinions
         - Internal document subcategory: OGC Informal Guidance
     - *Example edge case: Some ARA Memos are public and some are not. We have a public subcategory for “Associate Regional Administrator (ARA) Memo” and an internal category for “Memos/Letters to States”.*
-    - See our [[page about categorizing resources|Categorizing-resources]] for more details.
+    - See our [[Categorizing resources]] for more details.
 - **Subjects** – Creates the answer to "if I'm trying to look up information about a subject, what documents should I see?" Hand-curated. You can add as many as you want. Examples:
     - Dentures
     - COVID-19
     - Sufficiency
-    - See our [[page about categorizing resources|Categorizing-resources]] for more details.
+    - See our [[Categorizing resources]] for more details.
 - **Regulation citations** – Creates the answer to "when I’m looking at a regulation section or subpart, what documents should I see for reference?"
     - For Federal Register links, this is automatically generated – it’s the list of sections that the document changed (or proposed to change)
     - For other documents, this information is hand-curated
@@ -108,7 +108,7 @@ Django defaults to logging admin panel actions. This data hasn’t been importan
 ### Special fields for Federal Register documents
 
 - **Docket Number** – This comes from the document. Automated, corrected by hand as needed. See [[Federal Register docket number structure|Federal-Register-docket-number-structure]] for more details.
-- **Document Groups** – We automatically generate the initial piece of information, using the docket number prefixes, to group together documents that impacted each other. We correct, and can expand, this by hand as needed. See our [[page about FR link grouping|Federal-Register-link-grouping]] for more details.
+- **Document Groups** – We automatically generate the initial piece of information, using the docket number prefixes, to group together documents that impacted each other. We correct, and can expand, this by hand as needed. See our [[Federal Register link grouping]] for more details.
 - **Document Number** – This comes from the document. Automated, corrected by hand as needed.
 - **Action type**: NPRM, Final, or RFI. Automated, corrected by hand as needed. All of these documents belong to the category “Proposed and Final Rules”, but we use this additional detail as a special kind of subcategory.
     - **Correction or withdrawal** – Checkboxes – not automated, we edit these by hand as needed.
@@ -139,7 +139,7 @@ Regulation sidebars display each designated category, or category that contains 
 
 ![image](https://github.com/user-attachments/assets/2dec2d17-fdc5-4ce4-a9f1-441f9912af42)
 
-Subcategories display first, followed by items that are not in a subcategory. Federal Register links are displayed in groups, as described in our [[page about FR link grouping|Federal-Register-link-grouping]]. Categories and subcategories are collapsed by default, and expand when clicked to show resources in them.
+Subcategories display first, followed by items that are not in a subcategory. Federal Register links are displayed in groups, as described in [[Federal Register link grouping]]. Categories and subcategories are collapsed by default, and expand when clicked to show resources in them.
 
 ![image](https://github.com/user-attachments/assets/c1d12c2a-4800-4c3d-ad64-44ce8ebe340e)
 
@@ -161,7 +161,7 @@ We haven’t yet displayed file type icons for public resources, but will do tha
 
 ## Sorting of resources
 
-Resources on **subject pages, regulation sidebars, and homepage recent lists** (with the exception of grouped FR links, [[as described in this page|Federal-Register-link-grouping]]) are sorted according to this algorithm:
+Resources on **subject pages, regulation sidebars, and homepage recent lists** (with the exception of grouped FR links - see [[Federal Register link grouping]]) are sorted according to this algorithm:
 
 1. All items with dates are sorted in reverse-chronological order (most recent first) by date.
     1. If multiple items have the same date, use the next step to order.

@@ -9,7 +9,7 @@ Our readers want to find Federal Register documents (Final Rules and Notices of 
 - I want to see all NPRMs and Final Rules that changed (or proposed to change) **any section** in this subpart.
 - I want to see all NPRMs and Final Rules that changed (or proposed to change) **this section**.
 
-#### Solution
+### Solution
 To help our readers find rules relevant to the regulations they are researching, we provide subpart-by-subpart and section-by-section lists of relevant FR links in a sidebar next to the regulation text.
 
 FR links have relationships to each other, so it’s not sufficient to provide a list of FR links sorted by most recent date. Our readers often need to find an NPRM associated with a Final Rule that changed the subpart or section they are researching. In regulation sidebars, we provide **groups** of relevant Federal Register documents so they can easily find the NPRM (or other document) that they need, without having to dig around the Federal Register.

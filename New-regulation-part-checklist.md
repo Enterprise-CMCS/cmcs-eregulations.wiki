@@ -46,7 +46,7 @@ Let's say you just checked all three checkboxes. These things should happen over
    * Add subjects to the new documents.
    * For any corrections or withdrawals, check the relevant checkboxes - this marking doesn't happen automatically.
    * Correct any data entry errors. Sometimes older docs have incomplete data in the FR database.
-   * Check the automated grouping (for background info see [[Federal Register link grouping]]). Do you need to update document metadata to make something part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
+   * Check the automated grouping (for background info see [[Federal Register link grouping]]). Do you need to update a rule's metadata to make it part of a group of related documents? You can also check by going to the new subparts and looking at their sidebars to find any groupings that look too broad, or ungrouped documents that should be grouped.
 * The FR API only has data back to about 1994. Is this regulation part older than approximately 2000? If yes, somebody needs to research and add in all relevant older FR rules and NPRMs.
    * If any 1990s rules are imported, check them and fill in any missing metadata. May need to do this for the early 2000s rules as well.
    * You can add more older rules but clicking section footer links to Final Rules and ensuring that we have those docs in our sidebars, along with their NPRMs (a Final Rule will mention any associated NPRMs in its preamble).

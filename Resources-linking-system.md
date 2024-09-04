@@ -165,7 +165,7 @@ Resources on **subject pages, regulation sidebars, and homepage recent lists** (
 
 1. All items with dates are sorted in reverse-chronological order (most recent first) by date.
     1. If multiple items have the same date, use the next step to order.
-1. Then all items without dates but with document IDs are sorted in alphanumeric order by Document ID. (For an example of alphanumeric order, see [call numbers in a library](https://lib.arizona.edu/call-number-tutorial).)
+1. Then all items without dates but with document IDs are sorted in order by Document ID. (Alphabetical order and numeric order.)
     1. If multiple items have the same document ID, use the next step to order.
 1. Then all items without dates or document IDs are sorted in alphanumeric order by title.
     1. If multiple items have the same title, sort them in any order. Doesn't matter at that point.

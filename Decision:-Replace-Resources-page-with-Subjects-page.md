@@ -108,7 +108,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Refactor the resources app [EREGCSC-2639](https://jiraent.cms.gov/browse/EREGCSC-2639)
 1. ✅ Migrate and delete the file manager app [EREGCSC-2641](https://jiraent.cms.gov/browse/EREGCSC-2641)
 1. ✅ Refactor the content-search app [EREGCSC-2642](https://jiraent.cms.gov/browse/EREGCSC-2642)
-1. [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
+1. ✅ [Spike] Test ranking for combined reg + resources search and adjust weights if needed [EREGCSC-2567](https://jiraent.cms.gov/browse/EREGCSC-2567)
 
 **To build a good subject page experience, which will also become (in modified format) the combined search page, we need these steps:**
 1. ✅ [Design] Make "find by subject" consistent with combined search [EREGCSC-2305](https://jiraent.cms.gov/browse/EREGCSC-2305)

@@ -1,6 +1,6 @@
 ## Purpose of this feature
 ### Problem
-Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules) that changed (or proposed to change) to the regulations that they’re reading.
+Our readers want to find Federal Register documents (Final Rules and Notices of Proposed Rulemaking, known collectively as rules) that changed (or proposed to change) the regulations that they’re reading.
 
 Some regulation sections end with a list of citations to Final Rules that changed them, but it takes tedious work to dig up related NPRMs and corrections. Some regulation sections only include citations to Final Rules from the past 10 or 20 years, and other sections don't have any citations. You can easily miss something, which is not good if you're doing policy analysis.
 

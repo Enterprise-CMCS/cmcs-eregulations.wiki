@@ -2,7 +2,7 @@ _Purpose: These are suggested things to consider when you're working on an aspec
 
 ### Data
 
-**Experimental branch expected data:** When an experimental branch is created, it should have a relatively recent full copy of production data (users, links, files, etc.). This should be current as of the latest the data was manually refreshed to the dev environment, as of the date the experimental branch was created.
+**Experimental branch expected data:** When an experimental branch is created, it should have a relatively recent full copy of production data from the database (users, links, metadata about internal files, and other things you can see in the admin panel). This should be current as of the latest the data was manually refreshed to the dev environment, as of the date the experimental branch was created. New experimental branches do not have copies of internal files.
 
 ### Regulation text
 

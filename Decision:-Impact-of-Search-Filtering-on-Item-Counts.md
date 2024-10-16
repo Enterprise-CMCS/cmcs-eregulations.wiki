@@ -1,6 +1,6 @@
 | Thing | Info |
 |-|-|
-| Relevant features | Search and Subject pages |
+| Relevant features | Search and Subject page filters |
 | Date started | 2024-10-16 |
 | Date finished |  |
 | Decision status | Draft |

@@ -9,7 +9,7 @@
 ## Background/context
 
 On the search result and subject listing pages, users can see a list of regulation (only on search results),  public resources (on search results and subject listings) and/or internal resources (on search results and subject listings, but only for authenticated users). They can use filter elements to reduce the number of results they're looking at:
-* Prominent checkbox buttons for Regulations, Public Resources, and Internal Resources
+* Primary checkbox buttons for Regulations, Public Resources, and Internal Resources
 * Secondary dropdown for Subject (currently does not apply to Regulations)
 * Secondary dropdown for Category (does not apply to Regulations)
 

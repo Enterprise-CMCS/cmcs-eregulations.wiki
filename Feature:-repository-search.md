@@ -12,7 +12,7 @@ We need to show the following materials in our blended search results:
 
 ## User experience goals
 
-* Return relevant results in less than 5 seconds (ideally much less).
+* Return relevant results in less than 2 seconds.
 * Return meaningful highlighting of where your query term shows up in the document.
 * Provide a bit of interpretation instead of being 100% literal (such as applying stop words, stemming, etc.), but not so much that it prevents relevant results.
 

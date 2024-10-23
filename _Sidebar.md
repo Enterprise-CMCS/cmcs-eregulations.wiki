@@ -63,6 +63,7 @@
 * 2024
   * [[Replace Resources page with Subjects page|Decision: Replace Resources page with Subjects page]]
   * [[Regulation subjects|Decision: Regulation subjects]]
+  * [[Impact of filtering on item counts|Decision: Impact of Filtering on Item Counts]]
 
 ### User research
 * [[Medicaid and CHIP regulations user experience]]

@@ -136,11 +136,13 @@ We don't have an analytics report that could easily tell us whether people use t
 1. Re-enable admin and API features for search synonyms [EREGCSC-2804](https://jiraent.cms.gov/browse/EREGCSC-2804)
 1. Re-enable search synonyms on "combined search" page [EREGCSC-2732](https://jiraent.cms.gov/browse/EREGCSC-2732)
 1. Add "sort by" newest/oldest on subject pages - [EREGCSC-2681](https://jiraent.cms.gov/browse/EREGCSC-2681)
-1. Add "sort by" newest/oldest/relevance on "combined search" page - [TBD]
-1. Make the category options reflect the documents available from the entire set of results, with counts - [TBD]
-1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources) - [TBD]
-1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?) - [TBD]
-1. Figure out the analytics data we want to track, based on some combination of title change, custom events, and custom dimensions that correspond to URL changes and/or filters. - [TBD]
+1. Make the category options reflect the documents available from the entire set of results, with counts - [EREGCSC-2659](https://jiraent.cms.gov/browse/EREGCSC-2659)
+
+**Ideas:**
+
+1. Plan how we'd incorporate filter by title/part into "combined search" (this could cover regulations, internal resources, and public resources)
+1. Figure out what a revised "Download CSV" button would do if we built it for the "combined search" page (would it include metadata from regulation and internal resource results?)
+1. Figure out analytics data we want to track, based on some combination of title change, custom events, and custom dimensions that correspond to URL changes and/or filters
 
 ## Consequences
 

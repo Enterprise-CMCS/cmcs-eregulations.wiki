@@ -2,8 +2,8 @@
 |-|-|
 | Relevant features | Search and Subject page filters |
 | Date started | 2024-10-16 |
-| Date finished |  |
-| Decision status | Draft |
+| Date finished | 2024-10-25 |
+| Decision status | Complete |
 | Summary of outcome | Item counts that we display, both on primary checkbox buttons and on more secondary dropdowns, will show the full count of results based on the current search query, not a reduced count based on what other filters are active. |
 
 ## Background/context

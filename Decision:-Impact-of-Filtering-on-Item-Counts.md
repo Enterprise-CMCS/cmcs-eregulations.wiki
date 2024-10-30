@@ -21,12 +21,16 @@ What is the relationship of all filters, some of which may have already been int
 
 ## Decision
 
-* Item count is unchanged by interacting with the filters. It shows the count of results for the search query (or the subject) on the following elements:
+* Item count, once set, is unchanged by interacting with the filters. It shows the full count of results for the result set they are using – the search query if they have searched for something, or the subject if they are on a subject page without a search query – on the following elements:
     * Regulation button
     * Public resources button
     * Internal resources button (if authenticated)
-    * Subject dropdown (each subject will show how many public and internal resources it has, even if the user has already checked public or internal)
-    * Category dropdown (each category will show how many public and internal resources it has, even if the user has already checked public or internal)
+    * Subject dropdown (on search results, each subject in the dropdown will show how many public and internal resources it has, even if the user has already checked public or internal)
+    * Category dropdown (on search results and subject pages, each category will show how many public and internal resources it has, even if the user has already checked public or internal)
+
+The differences between item counts on search results and subject pages are:
+* A search result sets the item counts to the number of items in that search query, regardless of how it is filtered.
+* A subject page without a search query sets the item counts to the number of items associated with that subject, regardless of how it is filtered. This changes if a search query is entered on the subject page, because then the user is taken to the search result screen.
 
 ## Consequences
 

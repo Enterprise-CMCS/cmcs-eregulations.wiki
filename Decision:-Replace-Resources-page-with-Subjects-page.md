@@ -123,7 +123,7 @@ We don't have an analytics report that could easily tell us whether people use t
 
 1. ✅ Convert existing two-column "combined search" page to one column and enable filtering by document type (regs, internal docs, public docs) [EREGCSC-2657](https://jiraent.cms.gov/browse/EREGCSC-2657)
 1. ✅ Add filter by category to combined search - [EREGCSC-2659](https://jiraent.cms.gov/browse/EREGCSC-2659)
-1. Add filter by subject to combined search page - [EREGCSC-2658](https://jiraent.cms.gov/browse/EREGCSC-2658)
+1. ✅ Add filter by subject to combined search page - [EREGCSC-2658](https://jiraent.cms.gov/browse/EREGCSC-2658)
 
 **Can be delayed, but will be needed for sustainability:**
 

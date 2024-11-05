@@ -115,7 +115,7 @@ We don't have an analytics report that could easily tell us whether people use t
 1. ✅ Enable pagination for subject pages - [EREGCSC-2403](https://jiraent.cms.gov/browse/EREGCSC-2403)
 1. ✅ Add filter by category to subject pages - [EREGCSC-2352](https://jiraent.cms.gov/browse/EREGCSC-2352)
 1. ✅ Remove type filters from subject page sidebars and add them to centers of subject pages - [EREGCSC-2679](https://jiraent.cms.gov/browse/EREGCSC-2679)
-1. ▶️ Remove search box from subject page sidebars and add it to centers of subject pages - [EREGCSC-2685](https://jiraent.cms.gov/browse/EREGCSC-2685)
+1. ✅ Remove search box from subject page sidebars and add it to centers of subject pages - [EREGCSC-2685](https://jiraent.cms.gov/browse/EREGCSC-2685)
 1. Update the sidebar style [EREGCSC-2682](https://jiraent.cms.gov/browse/EREGCSC-2682)
 1. Update the subject homepage [EREGCSC-2881](https://jiraent.cms.gov/browse/EREGCSC-2881)
 

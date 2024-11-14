@@ -33,7 +33,7 @@
 * [[Content authoring|Feature: content authoring]]
   * [[Admin panel structure]]
   * [[Content editor user flows]]
-* [[Repository search|Feature: repository search]]
+* [[Search|Feature: repository search]]
 * [[Timeline|Feature: timeline]]
 * Not built
   * [[Definitions|Feature: definitions]]

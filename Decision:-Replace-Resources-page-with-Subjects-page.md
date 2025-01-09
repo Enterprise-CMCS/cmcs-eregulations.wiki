@@ -133,6 +133,7 @@ We don't have an analytics report that could easily tell us whether people use t
 
 **Nice to have:**
 
+1. Enable sorting search results by newest/oldest [EREGCSC-2909](https://jiraent.cms.gov/browse/EREGCSC-2909)
 1. Re-enable admin and API features for search synonyms [EREGCSC-2804](https://jiraent.cms.gov/browse/EREGCSC-2804)
 1. Re-enable search synonyms on "combined search" page [EREGCSC-2732](https://jiraent.cms.gov/browse/EREGCSC-2732)
 1. Add "sort by" newest/oldest on subject pages - [EREGCSC-2681](https://jiraent.cms.gov/browse/EREGCSC-2681)

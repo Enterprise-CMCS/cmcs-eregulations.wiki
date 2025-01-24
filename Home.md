@@ -11,7 +11,7 @@ The Center for Medicaid & CHIP Services started this project in September 2020 b
 
 Key ways that CMCS eRegulations is different from existing services and resources:
 * Brings many kinds of related policy resources into context with each other, instead of being the publisher of only a specific category of policy information
-* Focus on CMCS needs, not a general publisher of information that has to serve the basic needs of a wide range of agencies
+* Focus on validated CMCS requirements, not a general publisher of information that has to serve the basic needs of a wide range of agencies
 
 CMCS staff adopt eRegulations as part of their work because they decide it helps them find what they need.
 
@@ -26,7 +26,7 @@ This instance of eRegulations is based on [open source software developed by CFP
 
 ## What's on this wiki?
 
-Our team puts notes and documentation into this wiki to help us maintain a shared understanding of our work, including what we've done and why. It's public in case anything in here is helpful to other teams, including anyone who may be interested in reusing our code for other eRegulations projects.
+Our team puts notes and documentation into this wiki to help us maintain a shared understanding of our work, including what we've done and why. It's public in case anything in here is helpful to other teams, including anyone who may be interested in reusing this code.
 
 ## Previous versions of eRegulations
 

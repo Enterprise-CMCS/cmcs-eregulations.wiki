@@ -44,8 +44,7 @@ _For example: IT Developers_
 #### Managed Care Organizations
 #### Fee-for-Service Providers
 #### Congressional staff
-#### People in the broader public 
-_For example: Foundations & Nonprofits, Advocates, Journalists, Attorneys (especially Public Aid associations), Beneficiaries_
+#### People in the broader public
 
 ***
 

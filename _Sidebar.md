@@ -97,7 +97,6 @@
 * [[Authentication and authorization]]
   * [[Roles and permissions|https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Roles-and-permissions]]
   * [[Test users|https://github.com/Enterprise-CMCS/cmcs-eregulations/wiki/Test-users]]
-* [[Frontend caching]]
 * [[Validation checklist]]
 * Search
   * [[How search works|Feature: repository search]]
@@ -112,3 +111,4 @@
   * [[System structure|000 system structure]]
   * [[Django Lambda|000 django lambda]]
   * [[Certificate renewal]]
+  * [[Frontend caching]]

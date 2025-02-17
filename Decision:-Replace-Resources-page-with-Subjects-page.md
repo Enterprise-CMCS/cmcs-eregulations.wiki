@@ -2,7 +2,7 @@
 |-|-|
 | Relevant features | Resources page, internal documents, combined search |
 | Date started | 2024-01-26 |
-| Date finished | 2024-02-13 (implementation work completed 2024-12-04) |
+| Date finished | 2024-02-13 (implementation completed 2024-12-04) |
 | Decision status | Complete |
 | Summary of outcome | We'll replace the resources page with the "Find by Subject" page and upgrade our combined search page to use our better search index. Then we'll build the minimum viable filter/sort options on the search page to enable removing the duplicate search feature from "Find by Subject". |
 

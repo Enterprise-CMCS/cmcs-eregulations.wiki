@@ -2,7 +2,7 @@ In March 2022, we [implemented a simple caching mechanism](https://github.com/En
 
 In June 2024, we turned off caching to minimize confusion for team SMEs and staff editing content. It was helpful to them to be able to see their changes on the site right away. We had improved our efficiency in other ways, so the cache wasn't necessary anymore.
 
-In February 2025, we [removed this functionality](https://github.com/Enterprise-CMCS/cmcs-eregulations/pull/1555). We decided that if we want to reimplement it someday, we could use a more standard method of caching instead of this custom solution.
+In February 2025, we [removed this functionality](https://github.com/Enterprise-CMCS/cmcs-eregulations/pull/1555). If we need caching again someday, we could use a more standard method, such as Redis, instead of this custom solution.
 
 ## Retired functionality
 

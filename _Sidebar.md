@@ -33,7 +33,6 @@
 * [[Content authoring|Feature: content authoring]]
   * [[Admin panel structure]]
   * [[Content editor user flows]]
-* [[Search|Feature: repository search]]
 * [[Timeline|Feature: timeline]]
 * Not built
   * [[Definitions|Feature: definitions]]
@@ -101,14 +100,15 @@
 * [[Frontend caching]]
 * [[Validation checklist]]
 * Search
-  * [[Regulations Search|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md]]
-  * [[Text Extractor|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md]]
+  * [[How search works|Feature: repository search]]
+  * [[Regulations search|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/backend/regcore/search/readme.md]]
+  * [[Text extractor|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/text-extractor/README.md]]
 * Security tools
   * [[Gitleaks|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/SECRETSCANNING.md]]
   * [[Snyk|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/SnykReadMe.md]]
 * Tests and linting
-  * [[ESLint (JavaScript)|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/ui/regulations/README.md]]
+  * [[ESLint|https://github.com/Enterprise-CMCS/cmcs-eregulations/blob/main/solution/LINTING.md]]
 * Archive
   * [[System structure|000 system structure]]
   * [[Django Lambda|000 django lambda]]
-  * [[Certificate Renewal]]
+  * [[Certificate renewal]]

@@ -82,7 +82,7 @@ This user group has manually assigned permissions to create, read, update, and d
 
 ## EREGS_MANAGER
 
-Not using this one in practice.
+Not using this one.
 
 ## EREGS_ADMIN
 

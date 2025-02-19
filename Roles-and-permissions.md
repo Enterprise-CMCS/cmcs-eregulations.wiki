@@ -82,26 +82,7 @@ This user group has manually assigned permissions to create, read, update, and d
 
 ## EREGS_MANAGER
 
-Status: Active, Staff
-
-This user group is manually assigned all of the previous permissions from EREGS_EDITOR. Additionally, managers receive the following additional capabilities.
-
-### Base class: Resources for regulations
-
-#### Model: Resource Group
-It's possible that these capabilities will at some point be useful for EREGS_EDITOR users, but for now they are specific to EREGS_MANAGER and EREGS_ADMIN users.
-- Can add Resource Group
-- Can change Resource Group
-- Can delete Resource Group
-- Can view Resource Group
-
-### Base class: postgres based search for regulations
-
-#### Model: synonym
-- Can add synonym
-- Can change can change synonym
-- Can delete synonym
-- Can view synonym
+Not using this one in practice.
 
 ## EREGS_ADMIN
 

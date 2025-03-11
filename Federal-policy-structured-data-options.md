@@ -67,4 +67,3 @@ I don't know of any APIs for this other than ours.
 ## CRS reports
 
 * [Available from Congress.gov API](https://blogs.loc.gov/law/2025/03/improved-public-access-to-crs-reports-on-congress-gov/)
-* Search results can be downloaded as CSV: https://crsreports.congress.gov/search/#/?termsToSearch=&orderBy=Date

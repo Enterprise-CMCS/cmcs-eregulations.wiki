@@ -1,6 +1,7 @@
 What are options for APIs, XML downloads, and structured permalinks for US federal policy documents, available from official government websites?
 
-See also: https://usgpo.github.io/innovation/resources/
+See also: https://usgpo.github.io/innovation/resources/ + [Legislative Data Sources
+](https://docs.google.com/document/d/1paaZWIvupsK7OdqIwcdbah63AdU5U_RcuqXqFv9CcQ0/edit?tab=t.0) (linked from that page).
 
 ## Citation tools
 

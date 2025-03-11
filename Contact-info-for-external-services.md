@@ -14,4 +14,4 @@ If you find an error in a statute compilation file, the [Statute Compilations he
 
 ## House US Code
 
-The office that works on this site has [contact information posted here](https://uscode.house.gov/about_office.xhtml), including an email address. The email address only accepts messages under 84kb, so set Gmail to plain text mode and avoid including attachments. Include your phone number, because they may call you to ask for clarification about your inquiry.
+The office that works on this site has [contact information posted here](https://uscode.house.gov/about_office.xhtml), including an email address. The email address only accepts messages under 64kb, so set Gmail to plain text mode and avoid including attachments. Include your phone number, because they may call you to ask for clarification about your inquiry.

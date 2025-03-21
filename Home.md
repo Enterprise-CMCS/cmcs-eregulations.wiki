@@ -1,6 +1,6 @@
 # Business purpose
 
-eRegulations is a web application that reduces the time and effort required for Medicaid and CHIP staff to find, read, and analyze relevant statute, regulations, guidance, internal policy reference materials, and other policy information related to to Medicaid and CHIP. By providing a comprehensive and easy-to-use policy reference tool with powerful cross-referencing and search options, this application radically improves the speed and efficiency of work such as:
+eRegulations is a web application that reduces the time and effort required for Medicaid and CHIP staff to find, read, and analyze relevant statute, regulations, guidance, internal policy reference materials, and other policy information related to Medicaid and CHIP. By providing a comprehensive and easy-to-use policy reference tool with powerful cross-referencing and search options, this application radically improves the speed and efficiency of work such as:
 
 * Drafting and reviewing drafts of proposed rules, guidance, technical assistance, and other policy materials
 * Reviewing and responding to submissions from state Medicaid and CHIP agencies, such as State Plan Amendments

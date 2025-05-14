@@ -62,3 +62,20 @@ Titles:
 * Section 108 of Pub. L. 111-3, as amended by section 10203 of Pub. L. 111-148
 * Section 101(f) of Public Law 105-277
 * Section 212, Pub. L. 93–66 (July 9, 1973)
+
+## Statute citation structure
+
+* [Subsection](https://xml.house.gov/subsection.html) (a)
+  * Subsections are normally enumerated with a lowercased alpha character within parentheses (e.g., (a)). After reaching (z), subsections are enumerated with double letters (e.g., (aa), (bb), (cc), etc.).
+* [Paragraph](https://xml.house.gov/paragraph.html) (1)
+  * Paragraphs are normally enumerated with a numeric values within parentheses (e.g., (1)).
+* [Subparagraph](https://xml.house.gov/subparagraph.html) (A)
+  * Subparagraphs are normally enumerated with an uppercased alpha character within parentheses (e.g., (A)). After reaching (Z), subparagraphs are enumerated with double letters (e.g., (AA), (BB), (CC), etc.).
+* [Clause](https://xml.house.gov/clause.html) (ii)
+  * Clauses are normally enumerated with lowercased roman-numeral values within parentheses (e.g., (ii)).
+* [Subclause](https://xml.house.gov/subclause.html) (II)
+  * Subclauses are normally enumerated with uppercased roman-numeral values within parentheses (e.g., (II)).
+* [Item](https://xml.house.gov/item.html) (aa)
+  * Items are normally enumerated with lowercased double characters within parentheses (e.g., (aa)). Once reaching (zz), items are enumerated as (aaa), (bbb), etc..
+* [Subitem](https://xml.house.gov/subitem.html) (AA)
+  * Subitems are normally enumerated with uppercased double characters within parentheses (e.g., (AA)). Once reaching (ZZ), subitems are enumerated with triple letters (e.g., (AAA), (BBB), etc.).

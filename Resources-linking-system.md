@@ -48,6 +48,7 @@ Each resource item can have the following fields:
     - SMDL number
     - Federal Register citation number
     - State Medicaid Manual section number
+    - Sometimes we use this for supplemental info about the document, such as the name of the manual it comes from
 - **Title** – The answer to "what’s this document called?"
     - Typically the official title of the document
     - Sometimes the official title is terse and vague, so we may add a brief summary to the description as well
@@ -59,7 +60,7 @@ Each resource item can have the following fields:
             - Year (2021)
             - Year + month (2021-10)
             - Year + month + day (2021-10-18)
-    - For public documents, this is typically the publication date
+    - For public documents, this is typically the publication date or last-updated date
     - We leave this blank if unknown or not applicable
     - For internal documents, we expect this to be the created or published date. Examples:
         - Email: date the email was sent (or the send date of the most recent email, if it’s a saved chain of emails)
@@ -72,7 +73,7 @@ Each resource item can have the following fields:
     - Internal document category: OGC Opinions
         - Internal document subcategory: OGC Informal Guidance
     - *Example edge case: Some ARA Memos are public and some are not. We have a public subcategory for “Associate Regional Administrator (ARA) Memo” and an internal category for “Memos/Letters to States”.*
-    - See our [[Categorizing resources]] for more details.
+    - See [[Categorizing resources]] for more details.
 - **Subjects** – Creates the answer to "if I'm trying to look up information about a subject, what documents should I see?" Hand-curated. You can add as many as you want. Examples:
     - Dentures
     - COVID-19

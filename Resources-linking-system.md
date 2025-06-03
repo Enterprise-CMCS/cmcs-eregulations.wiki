@@ -20,19 +20,19 @@ By default, we only pull in documents that are marked in the FR doc metadata as 
 
 Our system groups FR documents as described in [[Federal Register link grouping]].
 
-The FR API includes most Medicaid-and-CHIP-related FR documents from 1994 to the present. Many of its records for items in the 1990s are incomplete, so we manually corrected them in our database, such as by adding missing citations. We also corrected a lot of the groups by hand.
+The FR API includes most Medicaid-and-CHIP-related FR documents from 1994 to the present. Many of its records for items in the 1990s are incomplete, so we manually correct them in our database, such as by adding missing citations. We also correct groups by hand as needed.
 
 #### Documents from before 1994
 
-We manually entered all the FR documents in our database dated before 1994, including citations. See the [[new regulation part checklist|New-regulation-part-checklist]] for details on how this data entry process works.
+We manually enter relevant FR documents before 1994, including citations. See the [[new regulation part checklist|New-regulation-part-checklist]] for details on how this data entry process works.
 
 ### Internal links
 
-These documents are links to CMCS destinations like Box, SharePoint, etc. Only logged-in users with access can see them, but authenticating to see the content is managed by those systems. These are entered by hand.
+These documents are links to CMCS destinations such as Box and SharePoint. Only logged-in users can see the links, but authentication to see the actual content is managed by those external systems. These links are entered by hand.
 
 ### Internal files
 
-These uploaded files are entered by hand in the admin panel. Only logged in users with access can see them.
+These uploaded files are entered by hand in the admin panel. Only logged-in users can see them.
 
 ## Structure and content of resources
 

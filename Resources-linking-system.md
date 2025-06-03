@@ -8,7 +8,7 @@ In eRegs, resources generally represent **a document** and **metadata about that
 
 This includes all public documents except Federal Register documents, such as links to related statutes, subregulatory guidance, technical assistance documents, etc.
 
-SMEs enter all of this information by hand in the admin panel. For determining how to associate related regulation citations, they use our [criteria whitepaper](https://docs.google.com/document/d/1GF4N12M0J_ijUgSzHra-qy4qAq9MPuUs/edit#heading=h.ytkcpymlr85f) as a guide (also linked on the live site for reader review).
+SMEs enter all of this information by hand in the admin panel. For determining how to associate related regulation citations, they use our [criteria whitepaper (team link)](https://docs.google.com/document/d/1GF4N12M0J_ijUgSzHra-qy4qAq9MPuUs/edit#heading=h.ytkcpymlr85f) as a guide.
 
 ### Federal Register links
 

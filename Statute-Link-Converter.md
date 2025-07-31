@@ -5,7 +5,7 @@ A lot of regulation text includes references to sections of the Social Security 
 Here’s how to make those citations within regulation text into convenient links to US Code web pages! We also use this information for our statute reference table.
 
 ## Why might I need to use this tool?
-Our initial set of SSA titles is [11](https://www.govinfo.gov/app/details/COMPS-8763/) (administrative topics), [16](https://www.govinfo.gov/app/details/COMPS-8766/) (SSI), [18](https://www.govinfo.gov/app/details/COMPS-8768/) (Medicare), [19](https://www.govinfo.gov/app/details/COMPS-8765/) (Medicaid), and [21](https://www.govinfo.gov/app/details/COMPS-8770/) (CHIP).
+Our current set of SSA titles is [4](https://www.govinfo.gov/app/details/COMPS-11001) (child welfare), [11](https://www.govinfo.gov/app/details/COMPS-8763/) (administrative topics), [16](https://www.govinfo.gov/app/details/COMPS-8766/) (SSI), [18](https://www.govinfo.gov/app/details/COMPS-8768/) (Medicare), [19](https://www.govinfo.gov/app/details/COMPS-8765/) (Medicaid), and [21](https://www.govinfo.gov/app/details/COMPS-8770/) (CHIP).
 
 Reasons you may need to do more imports:
 
@@ -26,7 +26,7 @@ Reasons you may need to do more imports:
   1. Type in the common name of the statute, such as “Social Security Act” or “Affordable Care Act”, that is used in regulation text (for example, as part of statements like “Section XYZ of the Social Security Act”).
   1. Click the **“Import Conversions”** button.
 1. If it tells you that some items were imported but have no name or title, **open those links in new tabs so that you can fill out the missing info** based on a copy of the title.
-1. Briefly check the rest of the list against a copy of the title and make sure it’s not missing any sections. (One way to check is to copy that XML link, open it in your browser, and review the information.) If it’s missing something that you expected, tell the team.
+1. Briefly check the rest of the list against an authoritative copy of the title (such as the PDF compilation version) and make sure it’s not missing any sections. If it’s missing something that you expected, tell the team.
 1. Now you can click **“Return”**. You’re done!
 
 ## How to add a single section

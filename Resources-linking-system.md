@@ -88,6 +88,7 @@ Each resource item can have the following fields:
     - This is hand-curated.
 - **Editor notes** – While the contents of this field are not displayed outside the admin panel, it can be useful to provide information for other editors
 - **Document Status** – A checkbox for whether the document is approved for display on eRegulations
+- **Extracted text** - Plain text copy of the document
 
 We can automatically detect:
 - **File type** – Such as web page, PDF, Word doc, Outlook message, etc.

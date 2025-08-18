@@ -6,9 +6,6 @@ Potential analyses we could do to help us prioritize parts:
 * Which out-of-scope regulation parts are most frequently referenced in the text of our current in-scope regulations?
 * Which out-of-scope regulation parts are most frequently listed as locations for our in-scope resources, especially Federal Register documents?
 
-For State Officers and other DSS staff:
-* 45 CFR 75 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards
-
 To support Basic Health Program:
 * 45 CFR 144 - Requirements Relating to Health Insurance Coverage
 
@@ -60,6 +57,7 @@ In priority order for supplemental content:
 
 45:
 
+* 45 CFR 75 - Uniform Administrative Requirements, Cost Principles, and Audit Requirements for HHS Awards
 * 45 CFR 95 - General Administration - Grant Programs (Public Assistance, Medical Assistance and State Children's Health Insurance Programs)
 * 45 CFR 155 - Exchange Establishment Standards and Other Related Standards Under the Affordable Care Act
 * 45 CFR 156 - Health Insurance Issuer Standards Under the Affordable Care Act, Including Standards Related to Exchanges

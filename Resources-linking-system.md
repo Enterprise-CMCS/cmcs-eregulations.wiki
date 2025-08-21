@@ -6,7 +6,7 @@ In eRegs, resources generally represent **a document** and **metadata about that
 
 ### Public links
 
-This includes all public documents except Federal Register documents, such as links to related statutes, subregulatory guidance, technical assistance documents, etc.
+This includes all public documents except Federal Register documents, such as links to related statutes (typically on house.uscode.gov), subregulatory guidance (such as on medicaid.gov and cms.gov), technical assistance documents, and many other kinds of links, mostly to PDFs and HTML pages on government websites.
 
 SMEs enter all of this information by hand in the admin panel. For determining how to associate related regulation citations, they use our [criteria whitepaper (team link)](https://docs.google.com/document/d/1GF4N12M0J_ijUgSzHra-qy4qAq9MPuUs/edit#heading=h.ytkcpymlr85f) as a guide.
 
